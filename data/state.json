@@ -1,5 +1,5 @@
 {
- "offset": 789490524,
+ "offset": 789490531,
  "posts": {
   "206": {
    "id": 206,
@@ -843,7 +843,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1795886126308
+   "checkedAt": 1795889156145
   },
   "3819": {
    "id": 3819,
@@ -867,7 +867,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1795886126101,
+   "checkedAt": 1795889155885,
    "deleted": true
   },
   "4063": {
@@ -900,7 +900,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1795886125977,
+   "checkedAt": 1795889155705,
    "group": "14184536292568618",
    "caption_id": 4063,
    "deleted": true
@@ -933,7 +933,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1795886125662,
+   "checkedAt": 1795889155292,
    "group": "14184540779096258",
    "caption_id": 4067,
    "deleted": true
@@ -960,7 +960,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1795886125538
+   "checkedAt": 1795889155103
   },
   "4080": {
    "id": 4080,
@@ -982,7 +982,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1795886125320,
+   "checkedAt": 1795889154831,
    "deleted": true
   },
   "4245": {
@@ -1007,7 +1007,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1795886125196
+   "checkedAt": 1795889154654
   },
   "4471": {
    "id": 4471,
@@ -1031,7 +1031,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1795886125007
+   "checkedAt": 1795889154401
   },
   "4506": {
    "id": 4506,
@@ -1053,7 +1053,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1795886124798
+   "checkedAt": 1795889154131
   },
   "4529": {
    "id": 4529,
@@ -1075,7 +1075,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1795886124602
+   "checkedAt": 1795889153851
   },
   "4541": {
    "id": 4541,
@@ -1097,7 +1097,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1795886124417
+   "checkedAt": 1795889153604
   },
   "4945": {
    "id": 4945,
@@ -1121,7 +1121,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1795886124197
+   "checkedAt": 1795889153358
   },
   "4962": {
    "id": 4962,
@@ -1143,7 +1143,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1795886123998
+   "checkedAt": 1795889153073
   },
   "4967": {
    "id": 4967,
@@ -1165,7 +1165,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1795886123671
+   "checkedAt": 1795889152641
   },
   "4985": {
    "id": 4985,
@@ -1186,7 +1186,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1795885534424,
+   "checkedAt": 1795889152144,
    "deleted": true
   },
   "4987": {
@@ -1211,7 +1211,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1795885534305
+   "checkedAt": 1795889151966
   },
   "5037": {
    "id": 5037,
@@ -1233,7 +1233,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1795885534129
+   "checkedAt": 1795889151675
   },
   "5061": {
    "id": 5061,
@@ -1255,7 +1255,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1795885533919
+   "checkedAt": 1795889151387
   },
   "5107": {
    "id": 5107,
@@ -1269,7 +1269,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1795885533734
+   "checkedAt": 1795889151116
   },
   "5127": {
    "id": 5127,
@@ -1291,7 +1291,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1795885533566
+   "checkedAt": 1795889150876
   },
   "5166": {
    "id": 5166,
@@ -1315,7 +1315,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1795885533184
+   "checkedAt": 1795889150313
   },
   "5257": {
    "id": 5257,
@@ -1333,7 +1333,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1795885532999
+   "checkedAt": 1795889150041
   },
   "5286": {
    "id": 5286,
@@ -1355,7 +1355,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1795885532793
+   "checkedAt": 1795889149799
   },
   "5292": {
    "id": 5292,
@@ -1377,7 +1377,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1795885532637
+   "checkedAt": 1795889149527
   },
   "5311": {
    "id": 5311,
@@ -1399,7 +1399,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1795885532255
+   "checkedAt": 1795889148976
   },
   "5326": {
    "id": 5326,
@@ -1421,7 +1421,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1795885532085
+   "checkedAt": 1795889148704
   },
   "5334": {
    "id": 5334,
@@ -1443,7 +1443,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1795885531894
+   "checkedAt": 1795889148421
   },
   "5386": {
    "id": 5386,
@@ -1467,7 +1467,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1795885531730
+   "checkedAt": 1795889148163
   },
   "5394": {
    "id": 5394,
@@ -1489,7 +1489,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1795885531550
+   "checkedAt": 1795889147872
   },
   "5403": {
    "id": 5403,
@@ -1513,7 +1513,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1795885531374
+   "checkedAt": 1795889147628
   },
   "5415": {
    "id": 5415,
@@ -1535,7 +1535,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1795885531129
+   "checkedAt": 1795889147347
   },
   "5440": {
    "id": 5440,
@@ -1557,7 +1557,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1795885530925
+   "checkedAt": 1795889147106
   },
   "5445": {
    "id": 5445,
@@ -1579,7 +1579,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1795885530695
+   "checkedAt": 1795889146837
   },
   "5453": {
    "id": 5453,
@@ -1601,7 +1601,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1795885530489
+   "checkedAt": 1795889146556
   },
   "5458": {
    "id": 5458,
@@ -1623,7 +1623,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1795885530293
+   "checkedAt": 1795889146284
   },
   "5463": {
    "id": 5463,
@@ -1645,7 +1645,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1795885530092
+   "checkedAt": 1795889146024
   },
   "5480": {
    "id": 5480,
@@ -1667,7 +1667,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1795885529893
+   "checkedAt": 1795889145762
   },
   "5486": {
    "id": 5486,
@@ -1689,7 +1689,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1795885529651
+   "checkedAt": 1795889145469
   },
   "5493": {
    "id": 5493,
@@ -1711,7 +1711,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1795885529451
+   "checkedAt": 1795889145195
   },
   "5498": {
    "id": 5498,
@@ -1725,7 +1725,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1795885529252
+   "checkedAt": 1795889144923
   },
   "5508": {
    "id": 5508,
@@ -1749,7 +1749,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1795885528923
+   "checkedAt": 1795889144463
   },
   "5514": {
    "id": 5514,
@@ -1771,7 +1771,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1795885528612
+   "checkedAt": 1795889144028
   },
   "5526": {
    "id": 5526,
@@ -1793,7 +1793,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1795885528374
+   "checkedAt": 1795889143748
   },
   "5566": {
    "id": 5566,
@@ -1815,7 +1815,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1795885528180
+   "checkedAt": 1795889143489
   },
   "5572": {
    "id": 5572,
@@ -1829,7 +1829,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1795885527617
+   "checkedAt": 1795889142708
   },
   "5585": {
    "id": 5585,
@@ -1851,7 +1851,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1795885527464
+   "checkedAt": 1795889142475
   },
   "5590": {
    "id": 5590,
@@ -1865,7 +1865,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1795885527271
+   "checkedAt": 1795889142220
   },
   "5639": {
    "id": 5639,
@@ -1887,7 +1887,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1795885527103
+   "checkedAt": 1795889142008
   },
   "5649": {
    "id": 5649,
@@ -1909,7 +1909,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1795885526898
+   "checkedAt": 1795889141765
   },
   "5677": {
    "id": 5677,
@@ -7050,7 +7050,7 @@
    ],
    "group": "14345592461679610",
    "caption_id": 8427,
-   "checkedAt": 1795885528735,
+   "checkedAt": 1795889144204,
    "deleted": true
   },
   "8431": {
@@ -7480,7 +7480,7 @@
   "8483": {
    "id": 8483,
    "date": "2026-11-03",
-   "text": "Готовимся к зиме! ❄️ 🆕\nПуховик #MassimoDutti ✔️✔️✔️✔️✔️\n\nНаполнение: пух-перо \nРазмер: S\n▪️26900₽\n\nЗаписаться на примерку",
+   "text": "Готовимся к зиме! ❄️ 🆕\nПуховик #MassimoDutti ✔️✔️✔️✔️✔️\n\nНаполнение: пух-перо \nРазмер: S, L\n▪️26900₽\n\nЗаписаться на примерку",
    "struck": [],
    "media": [
     {
@@ -7524,7 +7524,7 @@
    ],
    "group": "14349643869436522",
    "caption_id": 8483,
-   "checkedAt": 1795887938785
+   "checkedAt": 1795889141492
   },
   "8489": {
    "id": 8489,
@@ -7590,7 +7590,7 @@
    ],
    "group": "14349730564501954",
    "caption_id": 8491,
-   "checkedAt": 1795886123795,
+   "checkedAt": 1795889152817,
    "deleted": true
   },
   "8496": {
@@ -7693,7 +7693,7 @@
    ],
    "group": "14350206899939554",
    "caption_id": 8504,
-   "checkedAt": 1795885532425
+   "checkedAt": 1795889149249
   },
   "8509": {
    "id": 8509,
@@ -7774,7 +7774,7 @@
    ],
    "group": "14351266348587418",
    "caption_id": 8514,
-   "checkedAt": 1795885527986
+   "checkedAt": 1795889143214
   },
   "8521": {
    "id": 8521,
@@ -8053,7 +8053,7 @@
    ],
    "group": "14356038458285378",
    "caption_id": 8547,
-   "checkedAt": 1795885533387
+   "checkedAt": 1795889150589
   },
   "8552": {
    "id": 8552,
@@ -8096,7 +8096,7 @@
    ],
    "group": "14356633996034658",
    "caption_id": 8552,
-   "checkedAt": 1795886125854
+   "checkedAt": 1795889155520
   },
   "8557": {
    "id": 8557,
@@ -8454,7 +8454,7 @@
    ],
    "group": "14358109759617858",
    "caption_id": 8592,
-   "checkedAt": 1795885527808
+   "checkedAt": 1795889142966
   },
   "8597": {
    "id": 8597,
@@ -8526,7 +8526,7 @@
    ],
    "group": "14358739121011154",
    "caption_id": 8601,
-   "checkedAt": 1795885534606
+   "checkedAt": 1795889152377
   },
   "8605": {
    "id": 8605,
@@ -9072,7 +9072,52 @@
    ],
    "group": "14366412607433882",
    "caption_id": 8665,
-   "checkedAt": 1795885529086
+   "checkedAt": 1795889144689
+  },
+  "8669": {
+   "id": 8669,
+   "date": "2026-11-28",
+   "text": "Готовимся к зиме! ❄️\nПуховик #Massimo Dutti ✔️✔️✔️✔️✔️\n\nНаполнение: пух-перо \nРазмер: L\n▪️27900₽\n\nЗаписаться на примерку",
+   "struck": [],
+   "media": [
+    {
+     "type": "video",
+     "file_id": "BAACAgIAAyEFAASMTn9iAAIh3WsLFocsPEXiL8imj7WlEINs16uMAAKPrQACw8dYSIEasUhVn0ViPQQ",
+     "thumb": "AAMCAgADIQUABIxOf2IAAiHdawsWhyw8ReIvyKaPtaUQg2zXq4wAAo-tAALDx1hIgRqxSFWfRWIBAAdtAAM9BA",
+     "size": 3528445,
+     "msg_id": 8669,
+     "key": "8669_0"
+    },
+    {
+     "type": "video",
+     "file_id": "BAACAgIAAyEFAASMTn9iAAIh3msLFodRZAsFz2bgWkHoYS_Np30FAAKQrQACw8dYSC-YnOc4_DRbPQQ",
+     "thumb": "AAMCAgADIQUABIxOf2IAAiHeawsWh1FkCwXPZuBaQehhL82nfQUAApCtAALDx1hIL5ic5zj8NFsBAAdtAAM9BA",
+     "size": 5292245,
+     "msg_id": 8670,
+     "key": "8669_1"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIh32sLFoeE_yzQIFfNAAHMVIKoN1KDpQACLiRrG8PHWEgDIlAdobLhkAEAAwIAA3kAAz0E",
+     "msg_id": 8671,
+     "key": "8669_2"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIh4GsLFoc_ZANnerePoxBGG8GsRgvQAAIvJGsbw8dYSIsOEPI8QwHsAQADAgADeQADPQQ",
+     "msg_id": 8672,
+     "key": "8669_3"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIh4WsLFoezZMnj0BQ5qAvMq1o231abAAIwJGsbw8dYSMYPVhMMmhAAAQEAAwIAA3kAAz0E",
+     "msg_id": 8673,
+     "key": "8669_4"
+    }
+   ],
+   "group": "14367110204534146",
+   "caption_id": 8669,
+   "checkedAt": 1795889141252
   }
  },
  "groups": {
@@ -10455,7 +10500,7 @@
     8487,
     8488
    ],
-   "text": "Готовимся к зиме! ❄️ 🆕\nПуховик #MassimoDutti ✔️✔️✔️✔️✔️\n\nНаполнение: пух-перо \nРазмер: S\n▪️26900₽\n\nЗаписаться на примерку",
+   "text": "Готовимся к зиме! ❄️ 🆕\nПуховик #MassimoDutti ✔️✔️✔️✔️✔️\n\nНаполнение: пух-перо \nРазмер: S, L\n▪️26900₽\n\nЗаписаться на примерку",
    "struck": [],
    "media": [
     {
@@ -12018,6 +12063,50 @@
    ],
    "date": "2026-11-27",
    "caption_id": 8665
+  },
+  "14367110204534146": {
+   "ids": [
+    8669,
+    8670,
+    8671,
+    8672,
+    8673
+   ],
+   "text": "Готовимся к зиме! ❄️\nПуховик #Massimo Dutti ✔️✔️✔️✔️✔️\n\nНаполнение: пух-перо \nРазмер: L\n▪️27900₽\n\nЗаписаться на примерку",
+   "struck": [],
+   "media": [
+    {
+     "type": "video",
+     "file_id": "BAACAgIAAyEFAASMTn9iAAIh3WsLFocsPEXiL8imj7WlEINs16uMAAKPrQACw8dYSIEasUhVn0ViPQQ",
+     "thumb": "AAMCAgADIQUABIxOf2IAAiHdawsWhyw8ReIvyKaPtaUQg2zXq4wAAo-tAALDx1hIgRqxSFWfRWIBAAdtAAM9BA",
+     "size": 3528445,
+     "msg_id": 8669
+    },
+    {
+     "type": "video",
+     "file_id": "BAACAgIAAyEFAASMTn9iAAIh3msLFodRZAsFz2bgWkHoYS_Np30FAAKQrQACw8dYSC-YnOc4_DRbPQQ",
+     "thumb": "AAMCAgADIQUABIxOf2IAAiHeawsWh1FkCwXPZuBaQehhL82nfQUAApCtAALDx1hIL5ic5zj8NFsBAAdtAAM9BA",
+     "size": 5292245,
+     "msg_id": 8670
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIh32sLFoeE_yzQIFfNAAHMVIKoN1KDpQACLiRrG8PHWEgDIlAdobLhkAEAAwIAA3kAAz0E",
+     "msg_id": 8671
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIh4GsLFoc_ZANnerePoxBGG8GsRgvQAAIvJGsbw8dYSIsOEPI8QwHsAQADAgADeQADPQQ",
+     "msg_id": 8672
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIh4WsLFoezZMnj0BQ5qAvMq1o231abAAIwJGsbw8dYSMYPVhMMmhAAAQEAAwIAA3kAAz0E",
+     "msg_id": 8673
+    }
+   ],
+   "date": "2026-11-28",
+   "caption_id": 8669
   }
  },
  "drafts": {},
