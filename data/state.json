@@ -1,5 +1,5 @@
 {
- "offset": 789490541,
+ "offset": 789490556,
  "posts": {
   "206": {
    "id": 206,
@@ -3186,7 +3186,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796205352044
+   "checkedAt": 1796207752448
   },
   "6946": {
    "id": 6946,
@@ -3208,7 +3208,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796205351598
+   "checkedAt": 1796207752135
   },
   "6951": {
    "id": 6951,
@@ -3230,7 +3230,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796205351369
+   "checkedAt": 1796207751981
   },
   "6959": {
    "id": 6959,
@@ -3252,7 +3252,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796205351145
+   "checkedAt": 1796207751831
   },
   "6989": {
    "id": 6989,
@@ -3274,7 +3274,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796205350913
+   "checkedAt": 1796207751674
   },
   "6994": {
    "id": 6994,
@@ -3298,7 +3298,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796205350685
+   "checkedAt": 1796207751519
   },
   "7010": {
    "id": 7010,
@@ -3320,7 +3320,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796205350467
+   "checkedAt": 1796207751345
   },
   "7015": {
    "id": 7015,
@@ -3342,7 +3342,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796205349903
+   "checkedAt": 1796207750961
   },
   "7029": {
    "id": 7029,
@@ -3364,7 +3364,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796205349670
+   "checkedAt": 1796207750811
   },
   "7033": {
    "id": 7033,
@@ -3388,7 +3388,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796205349461
+   "checkedAt": 1796207750659
   },
   "7038": {
    "id": 7038,
@@ -3410,7 +3410,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796204753488
+   "checkedAt": 1796207750494
   },
   "7043": {
    "id": 7043,
@@ -3434,7 +3434,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796204753274
+   "checkedAt": 1796207750326
   },
   "7053": {
    "id": 7053,
@@ -3458,7 +3458,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796204753059
+   "checkedAt": 1796207750157
   },
   "7063": {
    "id": 7063,
@@ -3482,7 +3482,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796204752859
+   "checkedAt": 1796207749994
   },
   "7068": {
    "id": 7068,
@@ -3506,7 +3506,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796204752641
+   "checkedAt": 1796207749742
   },
   "7072": {
    "id": 7072,
@@ -3530,7 +3530,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796204752431
+   "checkedAt": 1796207749572
   },
   "7077": {
    "id": 7077,
@@ -3554,7 +3554,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796204752026
+   "checkedAt": 1796207749254
   },
   "7085": {
    "id": 7085,
@@ -3578,7 +3578,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796204751817
+   "checkedAt": 1796207749076
   },
   "7095": {
    "id": 7095,
@@ -3600,7 +3600,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796204751296
+   "checkedAt": 1796207748672
   },
   "7100": {
    "id": 7100,
@@ -3624,7 +3624,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796204751082
+   "checkedAt": 1796207748503
   },
   "7108": {
    "id": 7108,
@@ -3646,7 +3646,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796204750855
+   "checkedAt": 1796207748324
   },
   "7126": {
    "id": 7126,
@@ -3668,7 +3668,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796204750646
+   "checkedAt": 1796207748161
   },
   "7142": {
    "id": 7142,
@@ -3690,7 +3690,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796204750451
+   "checkedAt": 1796207748007
   },
   "7205": {
    "id": 7205,
@@ -3714,7 +3714,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796204750250
+   "checkedAt": 1796207747846
   },
   "7209": {
    "id": 7209,
@@ -3738,7 +3738,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796204750027
+   "checkedAt": 1796207747689
   },
   "7236": {
    "id": 7236,
@@ -3760,7 +3760,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796204749788
+   "checkedAt": 1796207747511
   },
   "7240": {
    "id": 7240,
@@ -3784,7 +3784,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796204749165
+   "checkedAt": 1796207746982
   },
   "7245": {
    "id": 7245,
@@ -3808,7 +3808,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796204748935
+   "checkedAt": 1796207746818
   },
   "7267": {
    "id": 7267,
@@ -3832,7 +3832,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796204748697
+   "checkedAt": 1796207746646
   },
   "7276": {
    "id": 7276,
@@ -3850,7 +3850,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796204748466
+   "checkedAt": 1796207746488
   },
   "7297": {
    "id": 7297,
@@ -3872,7 +3872,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796204748251
+   "checkedAt": 1796207746324
   },
   "7302": {
    "id": 7302,
@@ -3896,7 +3896,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796204748032
+   "checkedAt": 1796207746157
   },
   "7307": {
    "id": 7307,
@@ -3921,7 +3921,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796204747389
+   "checkedAt": 1796207745676
   },
   "7374": {
    "id": 7374,
@@ -3946,7 +3946,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796204747146
+   "checkedAt": 1796207745519
   },
   "7379": {
    "id": 7379,
@@ -3970,7 +3970,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796204746915,
+   "checkedAt": 1796207745358,
    "group": "14286002750348218",
    "caption_id": 7379
   },
@@ -3997,7 +3997,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796204746710
+   "checkedAt": 1796207745196
   },
   "7398": {
    "id": 7398,
@@ -4018,7 +4018,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796204746449
+   "checkedAt": 1796207745000
   },
   "7401": {
    "id": 7401,
@@ -4042,7 +4042,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796204746232
+   "checkedAt": 1796207744844
   },
   "7404": {
    "id": 7404,
@@ -4066,7 +4066,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796204745818
+   "checkedAt": 1796207744520
   },
   "7407": {
    "id": 7407,
@@ -4090,7 +4090,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796204745607
+   "checkedAt": 1796207744366
   },
   "7427": {
    "id": 7427,
@@ -4104,7 +4104,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796204745372,
+   "checkedAt": 1796207744192,
    "deleted": true
   },
   "7433": {
@@ -4129,7 +4129,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796204744984
+   "checkedAt": 1796207743910
   },
   "7438": {
    "id": 7438,
@@ -4159,7 +4159,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796204744762,
+   "checkedAt": 1796207743748,
    "group": "14288787618823618",
    "caption_id": 7438
   },
@@ -4185,7 +4185,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796204744516,
+   "checkedAt": 1796207743569,
    "deleted": true
   },
   "7465": {
@@ -4200,7 +4200,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796204744141
+   "checkedAt": 1796207743286
   },
   "7481": {
    "id": 7481,
@@ -5902,7 +5902,7 @@
    ],
    "group": "14335213500016586",
    "caption_id": 8227,
-   "checkedAt": 1796204747786
+   "checkedAt": 1796207745970
   },
   "8234": {
    "id": 8234,
@@ -6447,7 +6447,7 @@
    ],
    "group": "14344199618442778",
    "caption_id": 8352,
-   "checkedAt": 1796204747545,
+   "checkedAt": 1796207745796,
    "deleted": true
   },
   "8359": {
@@ -6736,7 +6736,7 @@
    ],
    "group": "14345591139805538",
    "caption_id": 8388,
-   "checkedAt": 1796205352204,
+   "checkedAt": 1796207752561,
    "deleted": true
   },
   "8394": {
@@ -7015,7 +7015,7 @@
    ],
    "group": "14345592318806802",
    "caption_id": 8422,
-   "checkedAt": 1796204745215
+   "checkedAt": 1796207744079
   },
   "8427": {
    "id": 8427,
@@ -7382,7 +7382,7 @@
    ],
    "group": "14349072779063082",
    "caption_id": 8467,
-   "checkedAt": 1796204751610,
+   "checkedAt": 1796207748900,
    "deleted": true
   },
   "8472": {
@@ -7474,7 +7474,7 @@
    ],
    "group": "14349074514847466",
    "caption_id": 8476,
-   "checkedAt": 1796204751452,
+   "checkedAt": 1796207748788,
    "deleted": true
   },
   "8483": {
@@ -8183,7 +8183,7 @@
    ],
    "group": "14356645456003698",
    "caption_id": 8563,
-   "checkedAt": 1796204746021
+   "checkedAt": 1796207744679
   },
   "8566": {
    "id": 8566,
@@ -8212,7 +8212,7 @@
    ],
    "group": "14357236955760986",
    "caption_id": 8566,
-   "checkedAt": 1796204752226
+   "checkedAt": 1796207749409
   },
   "8569": {
    "id": 8569,
@@ -8408,7 +8408,7 @@
    ],
    "group": "14358107739276266",
    "caption_id": 8587,
-   "checkedAt": 1796205350064,
+   "checkedAt": 1796207751074,
    "deleted": true
   },
   "8592": {
@@ -8618,7 +8618,7 @@
    ],
    "group": "14359411040283034",
    "caption_id": 8612,
-   "checkedAt": 1796204744358
+   "checkedAt": 1796207743455
   },
   "8616": {
    "id": 8616,
@@ -8986,7 +8986,7 @@
    ],
    "group": "14366306124790706",
    "caption_id": 8656,
-   "checkedAt": 1796205351796
+   "checkedAt": 1796207752292
   },
   "8660": {
    "id": 8660,
@@ -9017,7 +9017,7 @@
    ],
    "group": "14366410396968362",
    "caption_id": 8660,
-   "checkedAt": 1796204749562
+   "checkedAt": 1796207747349
   },
   "8663": {
    "id": 8663,
@@ -9042,7 +9042,7 @@
    ],
    "group": "14366411587248506",
    "caption_id": 8663,
-   "checkedAt": 1796204749361
+   "checkedAt": 1796207747139
   },
   "8665": {
    "id": 8665,
@@ -9147,7 +9147,7 @@
    ],
    "group": "14368500909092834",
    "caption_id": 8675,
-   "checkedAt": 1796205350226,
+   "checkedAt": 1796207751186,
    "deleted": true
   },
   "8678": {
@@ -9200,6 +9200,63 @@
    "group": "14369657816970634",
    "caption_id": 8679,
    "checkedAt": 1796207345540
+  },
+  "8683": {
+   "id": 8683,
+   "date": "2026-12-02",
+   "text": "Двусторонний бомбер с эко-мехом #Zara ✔️✔️✔️✔️✔️\n\nРазмер: М, L\n▪️10000₽\n\nЗаписаться на примерку - @tatianamoseuro",
+   "struck": [],
+   "media": [
+    {
+     "type": "video",
+     "file_id": "BAACAgIAAyEFAASMTn9iAAIh62sP80TkrPzs54wwUd6M-j3IBYDeAAKUqgACy4OBSB2UFSQojgyWPQQ",
+     "thumb": "AAMCAgADIQUABIxOf2IAAiHraw_zROSs_OznjDBR3oz6PcgFgN4AApSqAALLg4FIHZQVJCiODJYBAAdtAAM9BA",
+     "size": 8207688,
+     "msg_id": 8683,
+     "key": "8683_0"
+    },
+    {
+     "type": "video",
+     "file_id": "BAACAgIAAyEFAASMTn9iAAIh7GsP80QUMEV3MTR-QfpvKxn5YbikAAKWqgACy4OBSDG3SCZFbp2-PQQ",
+     "thumb": "AAMCAgADIQUABIxOf2IAAiHsaw_zRBQwRXcxNH5B-m8rGflhuKQAApaqAALLg4FIMbdIJkVunb4BAAdtAAM9BA",
+     "size": 14400860,
+     "msg_id": 8684,
+     "key": "8683_1"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIh7WsP80QMzh-IPMw5QHi6jjmqUHxwAALuKGsby4OBSJGBnBnHcHYQAQADAgADeQADPQQ",
+     "msg_id": 8685,
+     "key": "8683_2"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIh7msP80RQNx6Hau7KrCoibLBHJB_4AALvKGsby4OBSBv-BDblL8NZAQADAgADeQADPQQ",
+     "msg_id": 8686,
+     "key": "8683_3"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIh72sP80RGX2Nb-hTJ8MvbosyDhTNzAALwKGsby4OBSFzBT8BLeEXWAQADAgADeQADPQQ",
+     "msg_id": 8687,
+     "key": "8683_4"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIh8GsP80SffeM_W-av0jRYCV05ICtnAALxKGsby4OBSOa6Ih1PFdMLAQADAgADeQADPQQ",
+     "msg_id": 8688,
+     "key": "8683_5"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIh8WsP80T6rKViHtTWrgdHVINwXbLGAALyKGsby4OBSHn0qEEVYp1qAQADAgADeQADPQQ",
+     "msg_id": 8689,
+     "key": "8683_6"
+    }
+   ],
+   "group": "14369659425940978",
+   "caption_id": 8683,
+   "checkedAt": 1796207743140
   }
  },
  "groups": {
@@ -12251,6 +12308,62 @@
    ],
    "date": "2026-12-02",
    "caption_id": 8679
+  },
+  "14369659425940978": {
+   "ids": [
+    8683,
+    8684,
+    8685,
+    8686,
+    8687,
+    8688,
+    8689
+   ],
+   "text": "Двусторонний бомбер с эко-мехом #Zara ✔️✔️✔️✔️✔️\n\nРазмер: М, L\n▪️10000₽\n\nЗаписаться на примерку - @tatianamoseuro",
+   "struck": [],
+   "media": [
+    {
+     "type": "video",
+     "file_id": "BAACAgIAAyEFAASMTn9iAAIh62sP80TkrPzs54wwUd6M-j3IBYDeAAKUqgACy4OBSB2UFSQojgyWPQQ",
+     "thumb": "AAMCAgADIQUABIxOf2IAAiHraw_zROSs_OznjDBR3oz6PcgFgN4AApSqAALLg4FIHZQVJCiODJYBAAdtAAM9BA",
+     "size": 8207688,
+     "msg_id": 8683
+    },
+    {
+     "type": "video",
+     "file_id": "BAACAgIAAyEFAASMTn9iAAIh7GsP80QUMEV3MTR-QfpvKxn5YbikAAKWqgACy4OBSDG3SCZFbp2-PQQ",
+     "thumb": "AAMCAgADIQUABIxOf2IAAiHsaw_zRBQwRXcxNH5B-m8rGflhuKQAApaqAALLg4FIMbdIJkVunb4BAAdtAAM9BA",
+     "size": 14400860,
+     "msg_id": 8684
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIh7WsP80QMzh-IPMw5QHi6jjmqUHxwAALuKGsby4OBSJGBnBnHcHYQAQADAgADeQADPQQ",
+     "msg_id": 8685
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIh7msP80RQNx6Hau7KrCoibLBHJB_4AALvKGsby4OBSBv-BDblL8NZAQADAgADeQADPQQ",
+     "msg_id": 8686
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIh72sP80RGX2Nb-hTJ8MvbosyDhTNzAALwKGsby4OBSFzBT8BLeEXWAQADAgADeQADPQQ",
+     "msg_id": 8687
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIh8GsP80SffeM_W-av0jRYCV05ICtnAALxKGsby4OBSOa6Ih1PFdMLAQADAgADeQADPQQ",
+     "msg_id": 8688
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIh8WsP80T6rKViHtTWrgdHVINwXbLGAALyKGsby4OBSHn0qEEVYp1qAQADAgADeQADPQQ",
+     "msg_id": 8689
+    }
+   ],
+   "date": "2026-12-02",
+   "caption_id": 8683
   }
  },
  "drafts": {},
