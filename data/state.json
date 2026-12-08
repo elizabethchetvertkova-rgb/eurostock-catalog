@@ -1,5 +1,5 @@
 {
- "offset": 789490626,
+ "offset": 789490707,
  "posts": {
   "206": {
    "id": 206,
@@ -941,7 +941,7 @@
   "4072": {
    "id": 4072,
    "date": "2026-03-09",
-   "text": "Пуховик #MassimoDutti ✔️✔️✔️✔️✔️\n\nНаполнитель: пух-перо\nРазмер: XS, S, M, L\n▪️24900₽\n\nЗаписаться на примеру",
+   "text": "Пуховик #MassimoDutti ✔️✔️✔️✔️✔️\n\nНаполнитель: пух-перо\nРазмер: XS, S, M, L\n▪️20900₽\n\nЗаписаться на примеру",
    "struck": [
     "M, L"
    ],
@@ -957,10 +957,20 @@
     {
      "type": "photo",
      "key": "4072_2"
+    },
+    {
+     "type": "video",
+     "file_id": "BAACAgIAAyEFAASMTn9iAAIP6GsYA-BZ_w0nbmB6A_XN6aFS9AZJAALplAACY-Z4STvorcV_GZi5PQQ",
+     "thumb": "AAMCAgADIQUABIxOf2IAAg_oaxgD4Fn_DSduYHoD9c3poVL0BkkAAumUAAJj5nhJO-itxX8ZmLkBAAdtAAM9BA",
+     "size": 14311169,
+     "msg_id": 4072,
+     "key": "4072_0"
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796734544710
+   "checkedAt": 1796734544710,
+   "group": "14184541766929226",
+   "caption_id": 4072
   },
   "4080": {
    "id": 4080,
@@ -4000,7 +4010,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796732732824
+   "checkedAt": 1796736367154
   },
   "7398": {
    "id": 7398,
@@ -4021,7 +4031,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796732732605
+   "checkedAt": 1796736366991
   },
   "7401": {
    "id": 7401,
@@ -4045,7 +4055,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796732732404
+   "checkedAt": 1796736366841
   },
   "7404": {
    "id": 7404,
@@ -4069,7 +4079,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796732732007
+   "checkedAt": 1796736366537
   },
   "7407": {
    "id": 7407,
@@ -4093,7 +4103,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796732731806
+   "checkedAt": 1796736366378
   },
   "7427": {
    "id": 7427,
@@ -4107,7 +4117,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796732731596,
+   "checkedAt": 1796736366225,
    "deleted": true
   },
   "7433": {
@@ -4132,7 +4142,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796732731198
+   "checkedAt": 1796736365854
   },
   "7438": {
    "id": 7438,
@@ -4162,7 +4172,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796732730999,
+   "checkedAt": 1796736365695,
    "group": "14288787618823618",
    "caption_id": 7438
   },
@@ -4188,7 +4198,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796732730777,
+   "checkedAt": 1796736365514,
    "deleted": true
   },
   "7465": {
@@ -4203,7 +4213,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796732730421
+   "checkedAt": 1796736365288
   },
   "7481": {
    "id": 7481,
@@ -4225,7 +4235,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796732730238
+   "checkedAt": 1796736365146
   },
   "7507": {
    "id": 7507,
@@ -4247,7 +4257,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796732729887
+   "checkedAt": 1796736364873
   },
   "7542": {
    "id": 7542,
@@ -4269,7 +4279,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796732729686
+   "checkedAt": 1796736364621
   },
   "7545": {
    "id": 7545,
@@ -4293,7 +4303,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796732729486
+   "checkedAt": 1796736364473
   },
   "7562": {
    "id": 7562,
@@ -4315,7 +4325,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796732729277
+   "checkedAt": 1796736364314
   },
   "7565": {
    "id": 7565,
@@ -4340,7 +4350,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796732728763,
+   "checkedAt": 1796736363941,
    "deleted": true
   },
   "7583": {
@@ -4365,7 +4375,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796732728602
+   "checkedAt": 1796736363827
   },
   "7603": {
    "id": 7603,
@@ -4387,7 +4397,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796732728402
+   "checkedAt": 1796736363677
   },
   "7620": {
    "id": 7620,
@@ -4411,7 +4421,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796732725342
+   "checkedAt": 1796736361404
   },
   "7624": {
    "id": 7624,
@@ -4433,7 +4443,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796732725138
+   "checkedAt": 1796736361255
   },
   "7630": {
    "id": 7630,
@@ -4455,7 +4465,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796732724932
+   "checkedAt": 1796736361104
   },
   "7634": {
    "id": 7634,
@@ -4473,7 +4483,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796732724726
+   "checkedAt": 1796736360945
   },
   "7637": {
    "id": 7637,
@@ -4487,7 +4497,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796732724519
+   "checkedAt": 1796736360794
   },
   "7640": {
    "id": 7640,
@@ -4509,7 +4519,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796732724326
+   "checkedAt": 1796736360645
   },
   "7646": {
    "id": 7646,
@@ -4531,7 +4541,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796732724121
+   "checkedAt": 1796736360492
   },
   "7653": {
    "id": 7653,
@@ -6079,7 +6089,7 @@
    ],
    "group": "14335979516635290",
    "caption_id": 8273,
-   "checkedAt": 1796732728922,
+   "checkedAt": 1796736364055,
    "deleted": true
   },
   "8281": {
@@ -6543,7 +6553,7 @@
    ],
    "group": "14345589747631490",
    "caption_id": 8365,
-   "checkedAt": 1796732728186
+   "checkedAt": 1796736363524
   },
   "8370": {
    "id": 8370,
@@ -6582,7 +6592,7 @@
    ],
    "group": "14345589910241218",
    "caption_id": 8370,
-   "checkedAt": 1796732727980,
+   "checkedAt": 1796736363368,
    "deleted": true
   },
   "8374": {
@@ -6638,7 +6648,7 @@
    ],
    "group": "14345590057282210",
    "caption_id": 8374,
-   "checkedAt": 1796732727828
+   "checkedAt": 1796736363252
   },
   "8381": {
    "id": 8381,
@@ -6693,7 +6703,7 @@
    ],
    "group": "14345590784437850",
    "caption_id": 8381,
-   "checkedAt": 1796732727458
+   "checkedAt": 1796736362984
   },
   "8388": {
    "id": 8388,
@@ -6782,7 +6792,7 @@
    ],
    "group": "14345591506152226",
    "caption_id": 8394,
-   "checkedAt": 1796732727243
+   "checkedAt": 1796736362826
   },
   "8399": {
    "id": 8399,
@@ -6825,7 +6835,7 @@
    ],
    "group": "14345591697582338",
    "caption_id": 8399,
-   "checkedAt": 1796732727037,
+   "checkedAt": 1796736362676,
    "deleted": true
   },
   "8404": {
@@ -6889,7 +6899,7 @@
    ],
    "group": "14345591849241426",
    "caption_id": 8404,
-   "checkedAt": 1796732726884
+   "checkedAt": 1796736362564
   },
   "8412": {
    "id": 8412,
@@ -6930,7 +6940,7 @@
    ],
    "group": "14345592024436954",
    "caption_id": 8412,
-   "checkedAt": 1796732726662
+   "checkedAt": 1796736362390
   },
   "8417": {
    "id": 8417,
@@ -6975,7 +6985,7 @@
    ],
    "group": "14345592193190034",
    "caption_id": 8417,
-   "checkedAt": 1796732726451,
+   "checkedAt": 1796736362223,
    "deleted": true
   },
   "8422": {
@@ -7019,7 +7029,7 @@
    ],
    "group": "14345592318806802",
    "caption_id": 8422,
-   "checkedAt": 1796732731424
+   "checkedAt": 1796736366113
   },
   "8427": {
    "id": 8427,
@@ -7486,7 +7496,7 @@
   "8483": {
    "id": 8483,
    "date": "2026-11-03",
-   "text": "Готовимся к зиме! ❄️ 🆕\nПуховик #MassimoDutti ✔️✔️✔️✔️✔️\n\nНаполнение: пух-перо \nРазмер: S, L\n▪️26900₽\n\nЗаписаться на примерку",
+   "text": "Готовимся к зиме! ❄️ 🆕\nПуховик #MassimoDutti ✔️✔️✔️✔️✔️\n\nНаполнение: пух-перо \nРазмер: S, М, L\n▪️26900₽\n\nЗаписаться на примерку",
    "struck": [
     "S"
    ],
@@ -7532,7 +7542,8 @@
    ],
    "group": "14349643869436522",
    "caption_id": 8483,
-   "checkedAt": 1796735131466
+   "checkedAt": 1796736360335,
+   "deleted": true
   },
   "8489": {
    "id": 8489,
@@ -7744,7 +7755,7 @@
    ],
    "group": "14351264320128538",
    "caption_id": 8509,
-   "checkedAt": 1796732729078,
+   "checkedAt": 1796736364167,
    "deleted": true
   },
   "8514": {
@@ -7855,7 +7866,7 @@
    ],
    "group": "14354719371258666",
    "caption_id": 8524,
-   "checkedAt": 1796732727613,
+   "checkedAt": 1796736363099,
    "deleted": true
   },
   "8529": {
@@ -7931,7 +7942,7 @@
    ],
    "group": "14355274373833234",
    "caption_id": 8532,
-   "checkedAt": 1796732726294,
+   "checkedAt": 1796736362112,
    "deleted": true
   },
   "8537": {
@@ -8191,7 +8202,7 @@
    ],
    "group": "14356645456003698",
    "caption_id": 8563,
-   "checkedAt": 1796732732204
+   "checkedAt": 1796736366685
   },
   "8566": {
    "id": 8566,
@@ -8464,7 +8475,7 @@
    ],
    "group": "14358109759617858",
    "caption_id": 8592,
-   "checkedAt": 1796732730041,
+   "checkedAt": 1796736364987,
    "deleted": true
   },
   "8597": {
@@ -8630,7 +8641,8 @@
    ],
    "group": "14359411040283034",
    "caption_id": 8612,
-   "checkedAt": 1796732730626
+   "checkedAt": 1796736365399,
+   "deleted": true
   },
   "8616": {
    "id": 8616,
@@ -8744,7 +8756,7 @@
    ],
    "group": "14360668279891018",
    "caption_id": 8626,
-   "checkedAt": 1796732726138
+   "checkedAt": 1796736362002
   },
   "8630": {
    "id": 8630,
@@ -8767,7 +8779,7 @@
    ],
    "group": "14360670562052226",
    "caption_id": 8630,
-   "checkedAt": 1796732725943
+   "checkedAt": 1796736361855
   },
   "8632": {
    "id": 8632,
@@ -9415,7 +9427,7 @@
    ],
    "group": "14370606243961218",
    "caption_id": 8700,
-   "checkedAt": 1796732725734
+   "checkedAt": 1796736361705
   },
   "8705": {
    "id": 8705,
@@ -9456,7 +9468,7 @@
    ],
    "group": "14370607329873242",
    "caption_id": 8705,
-   "checkedAt": 1796732725535
+   "checkedAt": 1796736361552
   },
   "8710": {
    "id": 8710,
@@ -9620,6 +9632,677 @@
    "text": "Девочки, важная информация! 🤍\n\nВсе примерки, запланированные сегодня на дневное время, к сожалению, переносим на вечер.\n\nВ бизнес-центре, где находится наш шоурум, возникли непредвиденные технические обстоятельства, из-за которых мы пока не можем принять вас в привычное время.\n\nЕсли у вас была запланирована примерка, пожалуйста свяжитесь с @tatianamoseuro для подбора удобного вечернего времени сегодня. \n\nПриносим извинения за изменения в планах и благодарим за понимание! 🤍",
    "struck": [],
    "media": []
+  },
+  "8731": {
+   "id": 8731,
+   "date": "2026-12-08",
+   "text": "Готовимся к зиме! ❄️\nПуховик #MassimoDutti ✔️✔️✔️✔️✔️\n\nНаполнение: пух-перо \nРазмер: S, М\n▪️24900₽\n\nЗаписаться на примерку",
+   "struck": [
+    "S"
+   ],
+   "media": [
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiG2sYA3RM4xdrzix92ZV9JZoNOaeQAAJEHmsbaSvwSneU8qBoMg3kAQADAgADeQADPQQ",
+     "msg_id": 8731,
+     "key": "8731_0"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiHGsYA3R2qcgivlTdqsJHHGi1A6RrAAJFHmsbaSvwSlDOJTmmJSHGAQADAgADeQADPQQ",
+     "msg_id": 8732,
+     "key": "8731_1"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiHWsYA3TgAAFPsUfEIgVUY805-Fjf0gACRh5rG2kr8EqcNQn85WNNGQEAAwIAA3kAAz0E",
+     "msg_id": 8733,
+     "key": "8731_2"
+    },
+    {
+     "type": "video",
+     "file_id": "BAACAgIAAyEFAASMTn9iAAIiHmsYA3SncCwk2g7crbXUV3FBMD07AAL_qAACaSvwSm9lo_4xo6OLPQQ",
+     "thumb": "AAMCAgADIQUABIxOf2IAAiIeaxgDdKdwLCTaDtyttdRXcUEwPTsAAv-oAAJpK_BKb2Wj_jGjo4sBAAdtAAM9BA",
+     "size": 5074509,
+     "msg_id": 8734,
+     "key": "8731_3"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiH2sYA3TzTCnEF2G1VWfvWIUJwoDhAAJIHmsbaSvwSroypCseyNoZAQADAgADeQADPQQ",
+     "msg_id": 8735,
+     "key": "8731_4"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiIGsYA3RA8bP2lY_HwEoI11VeJPh4AAJHHmsbaSvwSs2YMN3liQSpAQADAgADeQADPQQ",
+     "msg_id": 8736,
+     "key": "8731_5"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiIWsYA3QSfDPCEQ5y9NV290PAEZPoAAJJHmsbaSvwSiuLk-aexi6zAQADAgADeQADPQQ",
+     "msg_id": 8737,
+     "key": "8731_6"
+    }
+   ],
+   "group": "14373886886781930",
+   "caption_id": 8731,
+   "checkedAt": 1796736360218
+  },
+  "8738": {
+   "id": 8738,
+   "date": "2026-12-08",
+   "text": "Готовимся к зиме! ❄️\nПуховик #MassimoDutti ✔️✔️✔️✔️✔️\n\nНаполнение: пух-перо \nРазмер: XS, S, М\n▪️25900₽\n\nЗаписаться на примерку",
+   "struck": [
+    "S",
+    "М"
+   ],
+   "media": [
+    {
+     "type": "video",
+     "file_id": "BAACAgIAAyEFAASMTn9iAAIiImsYA4n5jMMw89Ct-dWTmZvqzwPvAAKhrwACPRSBSkgd6toOkWN3PQQ",
+     "thumb": "AAMCAgADIQUABIxOf2IAAiIiaxgDifmMwzDz0K351ZOZm-rPA-8AAqGvAAI9FIFKSB3q2g6RY3cBAAdtAAM9BA",
+     "size": 3878138,
+     "msg_id": 8738,
+     "key": "8738_0"
+    },
+    {
+     "type": "video",
+     "file_id": "BAACAgIAAyEFAASMTn9iAAIiI2sYA4n8odvU90gG6o8Sas29hMrUAAKirwACPRSBShFGWAqSVlNyPQQ",
+     "thumb": "AAMCAgADIQUABIxOf2IAAiIjaxgDifyh29T3SAbqjxJqzb2EytQAAqKvAAI9FIFKEUZYCpJWU3IBAAdtAAM9BA",
+     "size": 2157885,
+     "msg_id": 8739,
+     "key": "8738_1"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiJGsYA4l2NnfYaVdDsATZQ3zWCFVUAAJTI2sbPRSBSkwIy3Iqb5ERAQADAgADeQADPQQ",
+     "msg_id": 8740,
+     "key": "8738_2"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiJWsYA4kenB0ZyCuMuhPlA1VSDhlKAAJUI2sbPRSBSvGWBhtsrLwdAQADAgADeQADPQQ",
+     "msg_id": 8741,
+     "key": "8738_3"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiJmsYA4modqSoJFo7GCnZ4kzlaXg7AAJVI2sbPRSBSiMu5NuBbjxpAQADAgADeQADPQQ",
+     "msg_id": 8742,
+     "key": "8738_4"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiJ2sYA4lXYePIPdl6OnZonPO5Z50jAAJYI2sbPRSBSq1Q3Ga4GlvZAQADAgADeQADPQQ",
+     "msg_id": 8743,
+     "key": "8738_5"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiKGsYA4mw5BIqeY2rHhhGl2IK8TArAAJWI2sbPRSBSq6UfXiaJ2v3AQADAgADeQADPQQ",
+     "msg_id": 8744,
+     "key": "8738_6"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiKWsYA4kRdmZbCwObkpMbQGVxz4MBAAJXI2sbPRSBSj5O0gk9q_edAQADAgADeQADPQQ",
+     "msg_id": 8745,
+     "key": "8738_7"
+    }
+   ],
+   "group": "14373887053966626",
+   "caption_id": 8738,
+   "checkedAt": 1796736360032
+  },
+  "8746": {
+   "id": 8746,
+   "date": "2026-12-08",
+   "text": "Готовимся к зиме! 🆕\nПуховик #MassimoDutti ✔️✔️✔️✔️✔️\n\nНаполнение: пух-перо \nРазмер: XS, S, M, L\n▪️26900₽\n\nЗаписаться на примерку",
+   "struck": [],
+   "media": [
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiKmsYA6JiqzUhXsupNPE4W0vwLZt_AALsHmsbZalJS9BjT0SOB6yRAQADAgADeQADPQQ",
+     "msg_id": 8746,
+     "key": "8746_0"
+    },
+    {
+     "type": "video",
+     "file_id": "BAACAgIAAyEFAASMTn9iAAIiK2sYA6IzAAElcqqzqIge0xVgWYPOhQACba0AAmWpSUtSbF75QuTkuj0E",
+     "thumb": "AAMCAgADIQUABIxOf2IAAiIraxgDojMAASVyqrOoiB7TFWBZg86FAAJtrQACZalJS1JsXvlC5OS6AQAHbQADPQQ",
+     "size": 4236460,
+     "msg_id": 8747,
+     "key": "8746_1"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiLGsYA6IPrAgSZUS4v97E8eJ7H3dAAALtHmsbZalJS7HAM9MUrMWgAQADAgADeQADPQQ",
+     "msg_id": 8748,
+     "key": "8746_2"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiLWsYA6Kgeo3rsvzAPtKG5HsGzTO_AALuHmsbZalJS5g5iLaZKYUKAQADAgADeQADPQQ",
+     "msg_id": 8749,
+     "key": "8746_3"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiLmsYA6JNyEk3ZkxTWA-eu5ALA_szAALvHmsbZalJS1pfFGhYA4IqAQADAgADeQADPQQ",
+     "msg_id": 8750,
+     "key": "8746_4"
+    }
+   ],
+   "group": "14373887249291882",
+   "caption_id": 8746,
+   "checkedAt": 1796736359839
+  },
+  "8751": {
+   "id": 8751,
+   "date": "2026-12-08",
+   "text": "Готовимся к зиме! ❄️ 🆕\nПуховик #MassimoDutti ✔️✔️✔️✔️✔️\n\nНаполнение: пух-перо \nРазмер: XS, S, M, L\n▪️26900₽\n\nЗаписаться на примерку",
+   "struck": [
+    "S,"
+   ],
+   "media": [
+    {
+     "type": "video",
+     "file_id": "BAACAgIAAyEFAASMTn9iAAIiL2sYA7bq9ETIAAHesW-q2-_Sahar1gACI68AAj0UgUrAufwGdQRokT0E",
+     "thumb": "AAMCAgADIQUABIxOf2IAAiIvaxgDtur0RMgAAd6xb6rb79JqFqvWAAIjrwACPRSBSsC5_AZ1BGiRAQAHbQADPQQ",
+     "size": 4552107,
+     "msg_id": 8751,
+     "key": "8751_0"
+    },
+    {
+     "type": "video",
+     "file_id": "BAACAgIAAyEFAASMTn9iAAIiMGsYA7YAAffc5pqLi4OxpxOkFrxzjQACJK8AAj0UgUq640FRRjlSED0E",
+     "thumb": "AAMCAgADIQUABIxOf2IAAiIwaxgDtgAB99zmmouLg7GnE6QWvHONAAIkrwACPRSBSrrjQVFGOVIQAQAHbQADPQQ",
+     "size": 6114612,
+     "msg_id": 8752,
+     "key": "8751_1"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiMWsYA7atEdDhHfzfT92X840z3nVPAAKlImsbPRSBSqiCC_RNcsGQAQADAgADeQADPQQ",
+     "msg_id": 8753,
+     "key": "8751_2"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiMmsYA7ZfHhKmoZrPneJ9CZGtr49XAAKnImsbPRSBSmv3kdwZP-8zAQADAgADeQADPQQ",
+     "msg_id": 8754,
+     "key": "8751_3"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiM2sYA7bxIzW-C2tKwi-5IoY0tuikAAKoImsbPRSBSvnaX-2izTMGAQADAgADeQADPQQ",
+     "msg_id": 8755,
+     "key": "8751_4"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiNGsYA7ZlJxac67YOwWus2RF8oQuaAAKpImsbPRSBSiY3SeDsPP_uAQADAgADeQADPQQ",
+     "msg_id": 8756,
+     "key": "8751_5"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiNWsYA7Zhh7M0KSr2rMZODYRjsVbJAAKqImsbPRSBSkzIjtqgICwTAQADAgADeQADPQQ",
+     "msg_id": 8757,
+     "key": "8751_6"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiNmsYA7aiXuLwUjOduVMGGpbYi8jJAAKrImsbPRSBSouBYrs-KRibAQADAgADeQADPQQ",
+     "msg_id": 8758,
+     "key": "8751_7"
+    }
+   ],
+   "group": "14373887411919402",
+   "caption_id": 8751,
+   "checkedAt": 1796736359660
+  },
+  "8759": {
+   "id": 8759,
+   "date": "2026-12-08",
+   "text": "Пуховик #MassimoDutti ✔️✔️✔️✔️✔️\n\nНаполнитель: пух-перо\nРазмер: XS, S, M, L\n▪️20900₽\n\nЗаписаться на примеру",
+   "struck": [
+    "M, L"
+   ],
+   "media": [
+    {
+     "type": "video",
+     "file_id": "BAACAgIAAyEFAASMTn9iAAIP6GsYA-BZ_w0nbmB6A_XN6aFS9AZJAALplAACY-Z4STvorcV_GZi5PQQ",
+     "thumb": "AAMCAgADIQUABIxOf2IAAg_oaxgD4Fn_DSduYHoD9c3poVL0BkkAAumUAAJj5nhJO-itxX8ZmLkBAAdtAAM9BA",
+     "size": 14311169,
+     "msg_id": 8759,
+     "key": "8759_0"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiOGsYA-a4QUnpj9oFqmknVFkCsIPaAALCE2sbY-Z4STA4h60MOQskAQADAgADeQADPQQ",
+     "msg_id": 8760,
+     "key": "8759_1"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiOWsYA-YRkc6TuUyTdU2EFeNSKqmHAALDE2sbY-Z4SYYsIt3f4mPvAQADAgADeQADPQQ",
+     "msg_id": 8761,
+     "key": "8759_2"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiOmsYA-aBt0LvYRgMz7Z14WZ3d0exAALEE2sbY-Z4SWxrJJzSHjCEAQADAgADeQADPQQ",
+     "msg_id": 8762,
+     "key": "8759_3"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiO2sYA-bnAtclqgwahtvTkNTK4654AALFE2sbY-Z4SUyD8CCwlB5SAQADAgADeQADPQQ",
+     "msg_id": 8763,
+     "key": "8759_4"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiPGsYA-Z0zGeoEjlm-mcEkvOYafHMAALGE2sbY-Z4SYQDYP6o3sq_AQADAgADeQADPQQ",
+     "msg_id": 8764,
+     "key": "8759_5"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiPWsYA-awXn1SyZxaShxhz4ZYs_iZAALHE2sbY-Z4SXv8DD2kBX8dAQADAgADeQADPQQ",
+     "msg_id": 8765,
+     "key": "8759_6"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiPmsYA-ZicPhd0TaF2TW6TY00f-EIAALIE2sbY-Z4STZf3j5Tnxw-AQADAgADeQADPQQ",
+     "msg_id": 8766,
+     "key": "8759_7"
+    }
+   ],
+   "group": "14373887799705530",
+   "caption_id": 8759,
+   "checkedAt": 1796736359470
+  },
+  "8767": {
+   "id": 8767,
+   "date": "2026-12-08",
+   "text": "Пуховик #MassimoDutti ✔️✔️✔️✔️✔️\nЦвет серо-коричневый\n\n▪️30000₽ \nРазмер: XS, S, М\n\nЗаписаться на примерку",
+   "struck": [
+    "XS",
+    "М"
+   ],
+   "media": [
+    {
+     "type": "video",
+     "file_id": "BAACAgIAAyEFAASMTn9iAAIiP2sYA_-skLwSlpEOOutfDyKyZ8j3AAK9lAACY-Z4Sc9_bs9L57e6PQQ",
+     "thumb": "AAMCAgADIQUABIxOf2IAAiI_axgD_6yQvBKWkQ46618PIrJnyPcAAr2UAAJj5nhJz39uz0vnt7oBAAdtAAM9BA",
+     "size": 14052727,
+     "msg_id": 8767,
+     "key": "8767_0"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiQGsYA_9fsIJIo7Y7AaCBb0TzWupqAAKtE2sbY-Z4SUwAAYbEbeg9AgEAAwIAA3kAAz0E",
+     "msg_id": 8768,
+     "key": "8767_1"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiQWsYA_93aD0rXvS4i1IcK69LnmxWAAKuE2sbY-Z4STZF71TtsoFOAQADAgADeQADPQQ",
+     "msg_id": 8769,
+     "key": "8767_2"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiQmsYA_8mDqWLoX6F3nsf6A7KFzTjAAKvE2sbY-Z4SdgHATznqXLCAQADAgADeQADPQQ",
+     "msg_id": 8770,
+     "key": "8767_3"
+    }
+   ],
+   "group": "14373887991756242",
+   "caption_id": 8767,
+   "checkedAt": 1796736359279
+  },
+  "8771": {
+   "id": 8771,
+   "date": "2026-12-08",
+   "text": "Готовимся к зиме! ❄️ 🆕\nПуховик #MassimoDutti ✔️✔️✔️✔️✔️\n\nНаполнение: пух-перо \nРазмер: S, М, L\n▪️26900₽\n\nЗаписаться на примерку",
+   "struck": [
+    "S"
+   ],
+   "media": [
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIhI2sYA1YPVx-qRUePaBFbhmCY2VnjAAK_H2sbCXdRSzLzovuAI-XUAQADAgADeQADPQQ",
+     "msg_id": 8771,
+     "key": "8771_0"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiRGsYBHT5EEzxEqgXxls7XaIUBaUQAALAH2sbCXdRS8CoNrIO59idAQADAgADeQADPQQ",
+     "msg_id": 8772,
+     "key": "8771_1"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiRWsYBHSphnmIjD48jedebEDBynH7AALBH2sbCXdRS6Rxt8GUX-GfAQADAgADeQADPQQ",
+     "msg_id": 8773,
+     "key": "8771_2"
+    },
+    {
+     "type": "video",
+     "file_id": "BAACAgIAAyEFAASMTn9iAAIiRmsYBHTgTzfrkTgeeC5SjULuscDuAAIDrgACCXdRSxNkHfB8-LDsPQQ",
+     "thumb": "AAMCAgADIQUABIxOf2IAAiJGaxgEdOBPN-uROB54LlKNQu6xwO4AAgOuAAIJd1FLE2Qd8Hz4sOwBAAdtAAM9BA",
+     "size": 2414463,
+     "msg_id": 8774,
+     "key": "8771_3"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiR2sYBHRZ3mbRLWKiImy5U1whUZSbAALCH2sbCXdRSwABm5Cphsz62QEAAwIAA3kAAz0E",
+     "msg_id": 8775,
+     "key": "8771_4"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiSGsYBHTU-1njHgN_rEbXBJVYTJvDAALDH2sbCXdRSyDWb6pn6VU7AQADAgADeQADPQQ",
+     "msg_id": 8776,
+     "key": "8771_5"
+    }
+   ],
+   "group": "14373888922452754",
+   "caption_id": 8771,
+   "checkedAt": 1796736359103
+  },
+  "8777": {
+   "id": 8777,
+   "date": "2026-12-08",
+   "text": "Готовимся к зиме! ❄️ 🆕\nПуховик #MassimoDutti ✔️✔️✔️✔️✔️\n\nНаполнение: пух-перо \nРазмер: XS, S, M, L\n▪️26900₽\n\nЗаписаться на примерку",
+   "struck": [
+    "M"
+   ],
+   "media": [
+    {
+     "type": "video",
+     "file_id": "BAACAgIAAyEFAASMTn9iAAIiSWsYBHSKQlDkbQ36SoLDOJF7rcRoAAKFrQACZalJS_Fx6CMlRH4NPQQ",
+     "thumb": "AAMCAgADIQUABIxOf2IAAiJJaxgEdIpCUORtDfpKgsM4kXutxGgAAoWtAAJlqUlL8XHoIyVEfg0BAAdtAAM9BA",
+     "size": 4017857,
+     "msg_id": 8777,
+     "key": "8777_0"
+    },
+    {
+     "type": "video",
+     "file_id": "BAACAgIAAyEFAASMTn9iAAIiSmsYBHR9ZQKEFKLtjmziDrj3fL-dAAKGrQACZalJS9gX9sXQyMIrPQQ",
+     "thumb": "AAMCAgADIQUABIxOf2IAAiJKaxgEdH1lAoQUou2ObOIOuPd8v50AAoatAAJlqUlL2Bf2xdDIwisBAAdtAAM9BA",
+     "size": 2172815,
+     "msg_id": 8778,
+     "key": "8777_1"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiS2sYBHSM0gJoDbwgbZmyWu64sWfEAALzHmsbZalJS9Nj9Q1y0fNfAQADAgADeQADPQQ",
+     "msg_id": 8779,
+     "key": "8777_2"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiTGsYBHRztbJJuqjYzIvCXxFOByAfAAL1HmsbZalJS-iebEIl13oAAQEAAwIAA3kAAz0E",
+     "msg_id": 8780,
+     "key": "8777_3"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiTWsYBHRbwqKHaWqR6rrjMTXWL7fYAAL0HmsbZalJS5mQavKOdG88AQADAgADeQADPQQ",
+     "msg_id": 8781,
+     "key": "8777_4"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiTmsYBHSaSApOoim0aKRN4NZw2RehAAL2HmsbZalJSzCm-JQdpeolAQADAgADeQADPQQ",
+     "msg_id": 8782,
+     "key": "8777_5"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiT2sYBHRnX_91twHvjsEIlaHe6BEsAAJpIWsbCXdRS2mKv7gewBXxAQADAgADeQADPQQ",
+     "msg_id": 8783,
+     "key": "8777_6"
+    }
+   ],
+   "group": "14373888922452762",
+   "caption_id": 8777,
+   "checkedAt": 1796736358921
+  },
+  "8784": {
+   "id": 8784,
+   "date": "2026-12-08",
+   "text": "Готовимся к зиме! ❄️ 🆕\nПуховик #MassimoDutti ✔️✔️✔️✔️✔️\n\nНаполнение: пух-перо\nРазмер: M, L\n▪️26900₽\n\nЗаписаться на примерку - @tatianamoseuro",
+   "struck": [],
+   "media": [
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiUGsYBJ0dYKX4QnNjM2AFmHxVLwi_AAKpIGsbR97BS-AwHqO2r5REAQADAgADeQADPQQ",
+     "msg_id": 8784,
+     "key": "8784_0"
+    },
+    {
+     "type": "video",
+     "file_id": "BAACAgIAAyEFAASMTn9iAAIiUWsYBJ1GLU3GUBdmp9e1-bzGu60qAAJcqQACR97BSzPKmlFRoja5PQQ",
+     "thumb": "AAMCAgADIQUABIxOf2IAAiJRaxgEnUYtTcZQF2an17X5vMa7rSoAAlypAAJH3sFLM8qaUVGiNrkBAAdtAAM9BA",
+     "size": 4502211,
+     "msg_id": 8785,
+     "key": "8784_1"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiUmsYBJ3-Pk-C6EnUPlhb7XQVUQABSgACqiBrG0fewUvTGmgKk-Vs1wEAAwIAA3kAAz0E",
+     "msg_id": 8786,
+     "key": "8784_2"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiU2sYBJ2cMPfgN3UU4si15tUjGVrnAAKrIGsbR97BS1w3VxkUjJuAAQADAgADeQADPQQ",
+     "msg_id": 8787,
+     "key": "8784_3"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiVGsYBJ0o4KslzSjiBQXT1B9m6PZaAAKsIGsbR97BSyf6Nsk3jZyiAQADAgADeQADPQQ",
+     "msg_id": 8788,
+     "key": "8784_4"
+    }
+   ],
+   "group": "14373889255539682",
+   "caption_id": 8784,
+   "checkedAt": 1796736358735
+  },
+  "8789": {
+   "id": 8789,
+   "date": "2026-12-08",
+   "text": "Готовимся к зиме! ❄️ 🆕\nПуховик #MassimoDutti ✔️✔️✔️✔️✔️\n\nНаполнение: пух-перо\nРазмер: L\n▪️25900₽\n\nЗаписаться на примерку - @tatianamoseuro",
+   "struck": [],
+   "media": [
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiVWsYBJ2r-S0rYdfMAysymXDsNAn-AAJmH2sbm3HgS-dOkZgVWDU3AQADAgADeQADPQQ",
+     "msg_id": 8789,
+     "key": "8789_0"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiVmsYBJ2daanKwu1kJDcrcdgAARCLvQACZx9rG5tx4Euzp3gPI35RoQEAAwIAA3kAAz0E",
+     "msg_id": 8790,
+     "key": "8789_1"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiV2sYBJ3uSG4ivcm_QJmhQ5htg37zAAJoH2sbm3HgS9NuuzuTdDKOAQADAgADeQADPQQ",
+     "msg_id": 8791,
+     "key": "8789_2"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiWGsYBJ0_mgjh6W9NXSuVLIgr6EmOAAJpH2sbm3HgS4OuTcYzO6DaAQADAgADeQADPQQ",
+     "msg_id": 8792,
+     "key": "8789_3"
+    }
+   ],
+   "group": "14373889255539690",
+   "caption_id": 8789,
+   "checkedAt": 1796736358562
+  },
+  "8793": {
+   "id": 8793,
+   "date": "2026-12-08",
+   "text": "Готовимся к зиме! ❄️\nПуховик #Massimo Dutti ✔️✔️✔️✔️✔️\n\nНаполнение: пух-перо \nРазмер: XS, L\n▪️27900₽\n\nЗаписаться на примерку",
+   "struck": [],
+   "media": [
+    {
+     "type": "video",
+     "file_id": "BAACAgIAAyEFAASMTn9iAAIiWWsYBJ2pgOQxBOzqMTwzx_F-eUYvAAKPrQACw8dYSIEasUhVn0ViPQQ",
+     "thumb": "AAMCAgADIQUABIxOf2IAAiJZaxgEnamA5DEE7OoxPDPH8X55Ri8AAo-tAALDx1hIgRqxSFWfRWIBAAdtAAM9BA",
+     "size": 3528445,
+     "msg_id": 8793,
+     "key": "8793_0"
+    },
+    {
+     "type": "video",
+     "file_id": "BAACAgIAAyEFAASMTn9iAAIiWmsYBJ33ggJbcmDPfqUJ2RdoY9UQAAKQrQACw8dYSC-YnOc4_DRbPQQ",
+     "thumb": "AAMCAgADIQUABIxOf2IAAiJaaxgEnfeCAltyYM9-pQnZF2hj1RAAApCtAALDx1hIL5ic5zj8NFsBAAdtAAM9BA",
+     "size": 5292245,
+     "msg_id": 8794,
+     "key": "8793_1"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiW2sYBJ3AOySGkspFS57QGBQIwf7MAAIuJGsbw8dYSAMiUB2hsuGQAQADAgADeQADPQQ",
+     "msg_id": 8795,
+     "key": "8793_2"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiXGsYBJ30GNZLJCX-OLO2xQiAP6k4AAIvJGsbw8dYSIsOEPI8QwHsAQADAgADeQADPQQ",
+     "msg_id": 8796,
+     "key": "8793_3"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiXWsYBJ3k0qVfGx-gpjJQQqRPVQF-AAIwJGsbw8dYSMYPVhMMmhAAAQEAAwIAA3kAAz0E",
+     "msg_id": 8797,
+     "key": "8793_4"
+    }
+   ],
+   "group": "14373889255539698",
+   "caption_id": 8793,
+   "checkedAt": 1796736358398
+  },
+  "8798": {
+   "id": 8798,
+   "date": "2026-12-08",
+   "text": "Пуховик #HM 🛍️ Premium \nснова ✔️✔️✔️✔️✔️\n\nНаполнение: пух, перо \nРазмер: М\n▪️27900₽\n\nЗаписаться на примерку",
+   "struck": [],
+   "media": [
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiXmsYBN550sOfkb9du8ZZ9YfMZ7j5AAIhHWsbeZ5BS5ntv6oho3wtAQADAgADeQADPQQ",
+     "msg_id": 8798,
+     "key": "8798_0"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiX2sYBN4KmgP6nOA2Xz1NSsT5L9WGAAIiHWsbeZ5BS4n3eCLhCIo7AQADAgADeQADPQQ",
+     "msg_id": 8799,
+     "key": "8798_1"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiYGsYBN4ZC00IYo4xGjyeMtFh2YtUAAIjHWsbeZ5BS92lsnlKEmTGAQADAgADeQADPQQ",
+     "msg_id": 8800,
+     "key": "8798_2"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiYWsYBN4UZLUAASDPcwuzx_EUeIv7YQACJB1rG3meQUsv-z2k6zc9DwEAAwIAA3kAAz0E",
+     "msg_id": 8801,
+     "key": "8798_3"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiYmsYBN5RHDbM63LdjlPxsr7WDK_CAAIlHWsbeZ5BS60YPYiHYQYOAQADAgADeQADPQQ",
+     "msg_id": 8802,
+     "key": "8798_4"
+    }
+   ],
+   "group": "14373889774017850",
+   "caption_id": 8798,
+   "checkedAt": 1796736358220
+  },
+  "8803": {
+   "id": 8803,
+   "date": "2026-12-08",
+   "text": "Пуховик #HM 🛍️ Premium \n✔️✔️✔️✔️✔️\n\nНаполнение: пух, перо \nРазмер: XS\n▪️27900₽\n\nЗаписаться на примерку",
+   "struck": [],
+   "media": [
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiY2sYBN6rb6cnmr0xe3ofRUHkg3jFAAInHWsbeZ5BS5efe-feRGfOAQADAgADeQADPQQ",
+     "msg_id": 8803,
+     "key": "8803_0"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiZGsYBN4uxOIEDixyHR3D465g7_ZRAAIoHWsbeZ5BSxhW_ZJqFdjVAQADAgADeQADPQQ",
+     "msg_id": 8804,
+     "key": "8803_1"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiZWsYBN6GB189UGUNuWBjwOYldi4wAAIpHWsbeZ5BS-2uWxdctJLKAQADAgADeQADPQQ",
+     "msg_id": 8805,
+     "key": "8803_2"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiZmsYBN5hwRnxcxyxMdws-6bcrMSjAAIqHWsbeZ5BS0n-lPOK691tAQADAgADeQADPQQ",
+     "msg_id": 8806,
+     "key": "8803_3"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiZ2sYBN5C5509o1bsLefGgfrQyPOiAAIrHWsbeZ5BS2hXWlyo8hMEAQADAgADeQADPQQ",
+     "msg_id": 8807,
+     "key": "8803_4"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiaGsYBN5L5bgatLVnDoHJ5vQmpqzUAAIsHWsbeZ5BSzclAUIPVadGAQADAgADeQADPQQ",
+     "msg_id": 8808,
+     "key": "8803_5"
+    }
+   ],
+   "group": "14373889774017858",
+   "caption_id": 8803,
+   "checkedAt": 1796736358058
+  },
+  "8809": {
+   "id": 8809,
+   "date": "2026-12-08",
+   "text": "Кажется, мы перестарались…😄🌟\n\nВыбирайте интересующие товары и записывайтесь на примерку☝🏻\nпока не расхватали",
+   "struck": [],
+   "media": [
+    {
+     "type": "video",
+     "file_id": "BAACAgIAAyEFAASMTn9iAAIiaWsYBQ1D2GfBLLcSrTyV3gZZw1PrAALetAACqWk4SEXk3TzsnbBJPQQ",
+     "thumb": "AAMCAgADIQUABIxOf2IAAiJpaxgFDUPYZ8EstxKtPJXeBlnDU-sAAt60AAKpaThIReTdPOydsEkBAAdtAAM9BA",
+     "size": 18816823,
+     "msg_id": 8809,
+     "key": "8809_0"
+    }
+   ]
   }
  },
  "groups": {
@@ -11002,7 +11685,7 @@
     8487,
     8488
    ],
-   "text": "Готовимся к зиме! ❄️ 🆕\nПуховик #MassimoDutti ✔️✔️✔️✔️✔️\n\nНаполнение: пух-перо \nРазмер: S, L\n▪️26900₽\n\nЗаписаться на примерку",
+   "text": "Готовимся к зиме! ❄️ 🆕\nПуховик #MassimoDutti ✔️✔️✔️✔️✔️\n\nНаполнение: пух-перо \nРазмер: S, М, L\n▪️26900₽\n\nЗаписаться на примерку",
    "struck": [
     "S"
    ],
@@ -13071,6 +13754,655 @@
    ],
    "date": "2026-12-04",
    "caption_id": 8726
+  },
+  "14373886886781930": {
+   "ids": [
+    8731,
+    8732,
+    8733,
+    8734,
+    8735,
+    8736,
+    8737
+   ],
+   "text": "Готовимся к зиме! ❄️\nПуховик #MassimoDutti ✔️✔️✔️✔️✔️\n\nНаполнение: пух-перо \nРазмер: S, М\n▪️24900₽\n\nЗаписаться на примерку",
+   "struck": [
+    "S"
+   ],
+   "media": [
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiG2sYA3RM4xdrzix92ZV9JZoNOaeQAAJEHmsbaSvwSneU8qBoMg3kAQADAgADeQADPQQ",
+     "msg_id": 8731
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiHGsYA3R2qcgivlTdqsJHHGi1A6RrAAJFHmsbaSvwSlDOJTmmJSHGAQADAgADeQADPQQ",
+     "msg_id": 8732
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiHWsYA3TgAAFPsUfEIgVUY805-Fjf0gACRh5rG2kr8EqcNQn85WNNGQEAAwIAA3kAAz0E",
+     "msg_id": 8733
+    },
+    {
+     "type": "video",
+     "file_id": "BAACAgIAAyEFAASMTn9iAAIiHmsYA3SncCwk2g7crbXUV3FBMD07AAL_qAACaSvwSm9lo_4xo6OLPQQ",
+     "thumb": "AAMCAgADIQUABIxOf2IAAiIeaxgDdKdwLCTaDtyttdRXcUEwPTsAAv-oAAJpK_BKb2Wj_jGjo4sBAAdtAAM9BA",
+     "size": 5074509,
+     "msg_id": 8734
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiH2sYA3TzTCnEF2G1VWfvWIUJwoDhAAJIHmsbaSvwSroypCseyNoZAQADAgADeQADPQQ",
+     "msg_id": 8735
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiIGsYA3RA8bP2lY_HwEoI11VeJPh4AAJHHmsbaSvwSs2YMN3liQSpAQADAgADeQADPQQ",
+     "msg_id": 8736
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiIWsYA3QSfDPCEQ5y9NV290PAEZPoAAJJHmsbaSvwSiuLk-aexi6zAQADAgADeQADPQQ",
+     "msg_id": 8737
+    }
+   ],
+   "date": "2026-12-08",
+   "caption_id": 8731
+  },
+  "14373887053966626": {
+   "ids": [
+    8738,
+    8739,
+    8740,
+    8741,
+    8742,
+    8743,
+    8744,
+    8745
+   ],
+   "text": "Готовимся к зиме! ❄️\nПуховик #MassimoDutti ✔️✔️✔️✔️✔️\n\nНаполнение: пух-перо \nРазмер: XS, S, М\n▪️25900₽\n\nЗаписаться на примерку",
+   "struck": [
+    "S",
+    "М"
+   ],
+   "media": [
+    {
+     "type": "video",
+     "file_id": "BAACAgIAAyEFAASMTn9iAAIiImsYA4n5jMMw89Ct-dWTmZvqzwPvAAKhrwACPRSBSkgd6toOkWN3PQQ",
+     "thumb": "AAMCAgADIQUABIxOf2IAAiIiaxgDifmMwzDz0K351ZOZm-rPA-8AAqGvAAI9FIFKSB3q2g6RY3cBAAdtAAM9BA",
+     "size": 3878138,
+     "msg_id": 8738
+    },
+    {
+     "type": "video",
+     "file_id": "BAACAgIAAyEFAASMTn9iAAIiI2sYA4n8odvU90gG6o8Sas29hMrUAAKirwACPRSBShFGWAqSVlNyPQQ",
+     "thumb": "AAMCAgADIQUABIxOf2IAAiIjaxgDifyh29T3SAbqjxJqzb2EytQAAqKvAAI9FIFKEUZYCpJWU3IBAAdtAAM9BA",
+     "size": 2157885,
+     "msg_id": 8739
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiJGsYA4l2NnfYaVdDsATZQ3zWCFVUAAJTI2sbPRSBSkwIy3Iqb5ERAQADAgADeQADPQQ",
+     "msg_id": 8740
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiJWsYA4kenB0ZyCuMuhPlA1VSDhlKAAJUI2sbPRSBSvGWBhtsrLwdAQADAgADeQADPQQ",
+     "msg_id": 8741
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiJmsYA4modqSoJFo7GCnZ4kzlaXg7AAJVI2sbPRSBSiMu5NuBbjxpAQADAgADeQADPQQ",
+     "msg_id": 8742
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiJ2sYA4lXYePIPdl6OnZonPO5Z50jAAJYI2sbPRSBSq1Q3Ga4GlvZAQADAgADeQADPQQ",
+     "msg_id": 8743
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiKGsYA4mw5BIqeY2rHhhGl2IK8TArAAJWI2sbPRSBSq6UfXiaJ2v3AQADAgADeQADPQQ",
+     "msg_id": 8744
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiKWsYA4kRdmZbCwObkpMbQGVxz4MBAAJXI2sbPRSBSj5O0gk9q_edAQADAgADeQADPQQ",
+     "msg_id": 8745
+    }
+   ],
+   "date": "2026-12-08",
+   "caption_id": 8738
+  },
+  "14373887249291882": {
+   "ids": [
+    8746,
+    8747,
+    8748,
+    8749,
+    8750
+   ],
+   "text": "Готовимся к зиме! 🆕\nПуховик #MassimoDutti ✔️✔️✔️✔️✔️\n\nНаполнение: пух-перо \nРазмер: XS, S, M, L\n▪️26900₽\n\nЗаписаться на примерку",
+   "struck": [],
+   "media": [
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiKmsYA6JiqzUhXsupNPE4W0vwLZt_AALsHmsbZalJS9BjT0SOB6yRAQADAgADeQADPQQ",
+     "msg_id": 8746
+    },
+    {
+     "type": "video",
+     "file_id": "BAACAgIAAyEFAASMTn9iAAIiK2sYA6IzAAElcqqzqIge0xVgWYPOhQACba0AAmWpSUtSbF75QuTkuj0E",
+     "thumb": "AAMCAgADIQUABIxOf2IAAiIraxgDojMAASVyqrOoiB7TFWBZg86FAAJtrQACZalJS1JsXvlC5OS6AQAHbQADPQQ",
+     "size": 4236460,
+     "msg_id": 8747
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiLGsYA6IPrAgSZUS4v97E8eJ7H3dAAALtHmsbZalJS7HAM9MUrMWgAQADAgADeQADPQQ",
+     "msg_id": 8748
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiLWsYA6Kgeo3rsvzAPtKG5HsGzTO_AALuHmsbZalJS5g5iLaZKYUKAQADAgADeQADPQQ",
+     "msg_id": 8749
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiLmsYA6JNyEk3ZkxTWA-eu5ALA_szAALvHmsbZalJS1pfFGhYA4IqAQADAgADeQADPQQ",
+     "msg_id": 8750
+    }
+   ],
+   "date": "2026-12-08",
+   "caption_id": 8746
+  },
+  "14373887411919402": {
+   "ids": [
+    8751,
+    8752,
+    8753,
+    8754,
+    8755,
+    8756,
+    8757,
+    8758
+   ],
+   "text": "Готовимся к зиме! ❄️ 🆕\nПуховик #MassimoDutti ✔️✔️✔️✔️✔️\n\nНаполнение: пух-перо \nРазмер: XS, S, M, L\n▪️26900₽\n\nЗаписаться на примерку",
+   "struck": [
+    "S,"
+   ],
+   "media": [
+    {
+     "type": "video",
+     "file_id": "BAACAgIAAyEFAASMTn9iAAIiL2sYA7bq9ETIAAHesW-q2-_Sahar1gACI68AAj0UgUrAufwGdQRokT0E",
+     "thumb": "AAMCAgADIQUABIxOf2IAAiIvaxgDtur0RMgAAd6xb6rb79JqFqvWAAIjrwACPRSBSsC5_AZ1BGiRAQAHbQADPQQ",
+     "size": 4552107,
+     "msg_id": 8751
+    },
+    {
+     "type": "video",
+     "file_id": "BAACAgIAAyEFAASMTn9iAAIiMGsYA7YAAffc5pqLi4OxpxOkFrxzjQACJK8AAj0UgUq640FRRjlSED0E",
+     "thumb": "AAMCAgADIQUABIxOf2IAAiIwaxgDtgAB99zmmouLg7GnE6QWvHONAAIkrwACPRSBSrrjQVFGOVIQAQAHbQADPQQ",
+     "size": 6114612,
+     "msg_id": 8752
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiMWsYA7atEdDhHfzfT92X840z3nVPAAKlImsbPRSBSqiCC_RNcsGQAQADAgADeQADPQQ",
+     "msg_id": 8753
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiMmsYA7ZfHhKmoZrPneJ9CZGtr49XAAKnImsbPRSBSmv3kdwZP-8zAQADAgADeQADPQQ",
+     "msg_id": 8754
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiM2sYA7bxIzW-C2tKwi-5IoY0tuikAAKoImsbPRSBSvnaX-2izTMGAQADAgADeQADPQQ",
+     "msg_id": 8755
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiNGsYA7ZlJxac67YOwWus2RF8oQuaAAKpImsbPRSBSiY3SeDsPP_uAQADAgADeQADPQQ",
+     "msg_id": 8756
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiNWsYA7Zhh7M0KSr2rMZODYRjsVbJAAKqImsbPRSBSkzIjtqgICwTAQADAgADeQADPQQ",
+     "msg_id": 8757
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiNmsYA7aiXuLwUjOduVMGGpbYi8jJAAKrImsbPRSBSouBYrs-KRibAQADAgADeQADPQQ",
+     "msg_id": 8758
+    }
+   ],
+   "date": "2026-12-08",
+   "caption_id": 8751
+  },
+  "14184541766929226": {
+   "ids": [
+    4072
+   ],
+   "historical": 4072,
+   "date": "2026-03-09"
+  },
+  "14373887799705530": {
+   "ids": [
+    8759,
+    8760,
+    8761,
+    8762,
+    8763,
+    8764,
+    8765,
+    8766
+   ],
+   "text": "Пуховик #MassimoDutti ✔️✔️✔️✔️✔️\n\nНаполнитель: пух-перо\nРазмер: XS, S, M, L\n▪️20900₽\n\nЗаписаться на примеру",
+   "struck": [
+    "M, L"
+   ],
+   "media": [
+    {
+     "type": "video",
+     "file_id": "BAACAgIAAyEFAASMTn9iAAIP6GsYA-BZ_w0nbmB6A_XN6aFS9AZJAALplAACY-Z4STvorcV_GZi5PQQ",
+     "thumb": "AAMCAgADIQUABIxOf2IAAg_oaxgD4Fn_DSduYHoD9c3poVL0BkkAAumUAAJj5nhJO-itxX8ZmLkBAAdtAAM9BA",
+     "size": 14311169,
+     "msg_id": 8759
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiOGsYA-a4QUnpj9oFqmknVFkCsIPaAALCE2sbY-Z4STA4h60MOQskAQADAgADeQADPQQ",
+     "msg_id": 8760
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiOWsYA-YRkc6TuUyTdU2EFeNSKqmHAALDE2sbY-Z4SYYsIt3f4mPvAQADAgADeQADPQQ",
+     "msg_id": 8761
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiOmsYA-aBt0LvYRgMz7Z14WZ3d0exAALEE2sbY-Z4SWxrJJzSHjCEAQADAgADeQADPQQ",
+     "msg_id": 8762
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiO2sYA-bnAtclqgwahtvTkNTK4654AALFE2sbY-Z4SUyD8CCwlB5SAQADAgADeQADPQQ",
+     "msg_id": 8763
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiPGsYA-Z0zGeoEjlm-mcEkvOYafHMAALGE2sbY-Z4SYQDYP6o3sq_AQADAgADeQADPQQ",
+     "msg_id": 8764
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiPWsYA-awXn1SyZxaShxhz4ZYs_iZAALHE2sbY-Z4SXv8DD2kBX8dAQADAgADeQADPQQ",
+     "msg_id": 8765
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiPmsYA-ZicPhd0TaF2TW6TY00f-EIAALIE2sbY-Z4STZf3j5Tnxw-AQADAgADeQADPQQ",
+     "msg_id": 8766
+    }
+   ],
+   "date": "2026-12-08",
+   "caption_id": 8759
+  },
+  "14373887991756242": {
+   "ids": [
+    8767,
+    8768,
+    8769,
+    8770
+   ],
+   "text": "Пуховик #MassimoDutti ✔️✔️✔️✔️✔️\nЦвет серо-коричневый\n\n▪️30000₽ \nРазмер: XS, S, М\n\nЗаписаться на примерку",
+   "struck": [
+    "XS",
+    "М"
+   ],
+   "media": [
+    {
+     "type": "video",
+     "file_id": "BAACAgIAAyEFAASMTn9iAAIiP2sYA_-skLwSlpEOOutfDyKyZ8j3AAK9lAACY-Z4Sc9_bs9L57e6PQQ",
+     "thumb": "AAMCAgADIQUABIxOf2IAAiI_axgD_6yQvBKWkQ46618PIrJnyPcAAr2UAAJj5nhJz39uz0vnt7oBAAdtAAM9BA",
+     "size": 14052727,
+     "msg_id": 8767
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiQGsYA_9fsIJIo7Y7AaCBb0TzWupqAAKtE2sbY-Z4SUwAAYbEbeg9AgEAAwIAA3kAAz0E",
+     "msg_id": 8768
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiQWsYA_93aD0rXvS4i1IcK69LnmxWAAKuE2sbY-Z4STZF71TtsoFOAQADAgADeQADPQQ",
+     "msg_id": 8769
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiQmsYA_8mDqWLoX6F3nsf6A7KFzTjAAKvE2sbY-Z4SdgHATznqXLCAQADAgADeQADPQQ",
+     "msg_id": 8770
+    }
+   ],
+   "date": "2026-12-08",
+   "caption_id": 8767
+  },
+  "14373888922452754": {
+   "ids": [
+    8771,
+    8772,
+    8773,
+    8774,
+    8775,
+    8776
+   ],
+   "text": "Готовимся к зиме! ❄️ 🆕\nПуховик #MassimoDutti ✔️✔️✔️✔️✔️\n\nНаполнение: пух-перо \nРазмер: S, М, L\n▪️26900₽\n\nЗаписаться на примерку",
+   "struck": [
+    "S"
+   ],
+   "media": [
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIhI2sYA1YPVx-qRUePaBFbhmCY2VnjAAK_H2sbCXdRSzLzovuAI-XUAQADAgADeQADPQQ",
+     "msg_id": 8771
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiRGsYBHT5EEzxEqgXxls7XaIUBaUQAALAH2sbCXdRS8CoNrIO59idAQADAgADeQADPQQ",
+     "msg_id": 8772
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiRWsYBHSphnmIjD48jedebEDBynH7AALBH2sbCXdRS6Rxt8GUX-GfAQADAgADeQADPQQ",
+     "msg_id": 8773
+    },
+    {
+     "type": "video",
+     "file_id": "BAACAgIAAyEFAASMTn9iAAIiRmsYBHTgTzfrkTgeeC5SjULuscDuAAIDrgACCXdRSxNkHfB8-LDsPQQ",
+     "thumb": "AAMCAgADIQUABIxOf2IAAiJGaxgEdOBPN-uROB54LlKNQu6xwO4AAgOuAAIJd1FLE2Qd8Hz4sOwBAAdtAAM9BA",
+     "size": 2414463,
+     "msg_id": 8774
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiR2sYBHRZ3mbRLWKiImy5U1whUZSbAALCH2sbCXdRSwABm5Cphsz62QEAAwIAA3kAAz0E",
+     "msg_id": 8775
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiSGsYBHTU-1njHgN_rEbXBJVYTJvDAALDH2sbCXdRSyDWb6pn6VU7AQADAgADeQADPQQ",
+     "msg_id": 8776
+    }
+   ],
+   "date": "2026-12-08",
+   "caption_id": 8771
+  },
+  "14373888922452762": {
+   "ids": [
+    8777,
+    8778,
+    8779,
+    8780,
+    8781,
+    8782,
+    8783
+   ],
+   "text": "Готовимся к зиме! ❄️ 🆕\nПуховик #MassimoDutti ✔️✔️✔️✔️✔️\n\nНаполнение: пух-перо \nРазмер: XS, S, M, L\n▪️26900₽\n\nЗаписаться на примерку",
+   "struck": [
+    "M"
+   ],
+   "media": [
+    {
+     "type": "video",
+     "file_id": "BAACAgIAAyEFAASMTn9iAAIiSWsYBHSKQlDkbQ36SoLDOJF7rcRoAAKFrQACZalJS_Fx6CMlRH4NPQQ",
+     "thumb": "AAMCAgADIQUABIxOf2IAAiJJaxgEdIpCUORtDfpKgsM4kXutxGgAAoWtAAJlqUlL8XHoIyVEfg0BAAdtAAM9BA",
+     "size": 4017857,
+     "msg_id": 8777
+    },
+    {
+     "type": "video",
+     "file_id": "BAACAgIAAyEFAASMTn9iAAIiSmsYBHR9ZQKEFKLtjmziDrj3fL-dAAKGrQACZalJS9gX9sXQyMIrPQQ",
+     "thumb": "AAMCAgADIQUABIxOf2IAAiJKaxgEdH1lAoQUou2ObOIOuPd8v50AAoatAAJlqUlL2Bf2xdDIwisBAAdtAAM9BA",
+     "size": 2172815,
+     "msg_id": 8778
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiS2sYBHSM0gJoDbwgbZmyWu64sWfEAALzHmsbZalJS9Nj9Q1y0fNfAQADAgADeQADPQQ",
+     "msg_id": 8779
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiTGsYBHRztbJJuqjYzIvCXxFOByAfAAL1HmsbZalJS-iebEIl13oAAQEAAwIAA3kAAz0E",
+     "msg_id": 8780
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiTWsYBHRbwqKHaWqR6rrjMTXWL7fYAAL0HmsbZalJS5mQavKOdG88AQADAgADeQADPQQ",
+     "msg_id": 8781
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiTmsYBHSaSApOoim0aKRN4NZw2RehAAL2HmsbZalJSzCm-JQdpeolAQADAgADeQADPQQ",
+     "msg_id": 8782
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiT2sYBHRnX_91twHvjsEIlaHe6BEsAAJpIWsbCXdRS2mKv7gewBXxAQADAgADeQADPQQ",
+     "msg_id": 8783
+    }
+   ],
+   "date": "2026-12-08",
+   "caption_id": 8777
+  },
+  "14373889255539682": {
+   "ids": [
+    8784,
+    8785,
+    8786,
+    8787,
+    8788
+   ],
+   "text": "Готовимся к зиме! ❄️ 🆕\nПуховик #MassimoDutti ✔️✔️✔️✔️✔️\n\nНаполнение: пух-перо\nРазмер: M, L\n▪️26900₽\n\nЗаписаться на примерку - @tatianamoseuro",
+   "struck": [],
+   "media": [
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiUGsYBJ0dYKX4QnNjM2AFmHxVLwi_AAKpIGsbR97BS-AwHqO2r5REAQADAgADeQADPQQ",
+     "msg_id": 8784
+    },
+    {
+     "type": "video",
+     "file_id": "BAACAgIAAyEFAASMTn9iAAIiUWsYBJ1GLU3GUBdmp9e1-bzGu60qAAJcqQACR97BSzPKmlFRoja5PQQ",
+     "thumb": "AAMCAgADIQUABIxOf2IAAiJRaxgEnUYtTcZQF2an17X5vMa7rSoAAlypAAJH3sFLM8qaUVGiNrkBAAdtAAM9BA",
+     "size": 4502211,
+     "msg_id": 8785
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiUmsYBJ3-Pk-C6EnUPlhb7XQVUQABSgACqiBrG0fewUvTGmgKk-Vs1wEAAwIAA3kAAz0E",
+     "msg_id": 8786
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiU2sYBJ2cMPfgN3UU4si15tUjGVrnAAKrIGsbR97BS1w3VxkUjJuAAQADAgADeQADPQQ",
+     "msg_id": 8787
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiVGsYBJ0o4KslzSjiBQXT1B9m6PZaAAKsIGsbR97BSyf6Nsk3jZyiAQADAgADeQADPQQ",
+     "msg_id": 8788
+    }
+   ],
+   "date": "2026-12-08",
+   "caption_id": 8784
+  },
+  "14373889255539690": {
+   "ids": [
+    8789,
+    8790,
+    8791,
+    8792
+   ],
+   "text": "Готовимся к зиме! ❄️ 🆕\nПуховик #MassimoDutti ✔️✔️✔️✔️✔️\n\nНаполнение: пух-перо\nРазмер: L\n▪️25900₽\n\nЗаписаться на примерку - @tatianamoseuro",
+   "struck": [],
+   "media": [
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiVWsYBJ2r-S0rYdfMAysymXDsNAn-AAJmH2sbm3HgS-dOkZgVWDU3AQADAgADeQADPQQ",
+     "msg_id": 8789
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiVmsYBJ2daanKwu1kJDcrcdgAARCLvQACZx9rG5tx4Euzp3gPI35RoQEAAwIAA3kAAz0E",
+     "msg_id": 8790
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiV2sYBJ3uSG4ivcm_QJmhQ5htg37zAAJoH2sbm3HgS9NuuzuTdDKOAQADAgADeQADPQQ",
+     "msg_id": 8791
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiWGsYBJ0_mgjh6W9NXSuVLIgr6EmOAAJpH2sbm3HgS4OuTcYzO6DaAQADAgADeQADPQQ",
+     "msg_id": 8792
+    }
+   ],
+   "date": "2026-12-08",
+   "caption_id": 8789
+  },
+  "14373889255539698": {
+   "ids": [
+    8793,
+    8794,
+    8795,
+    8796,
+    8797
+   ],
+   "text": "Готовимся к зиме! ❄️\nПуховик #Massimo Dutti ✔️✔️✔️✔️✔️\n\nНаполнение: пух-перо \nРазмер: XS, L\n▪️27900₽\n\nЗаписаться на примерку",
+   "struck": [],
+   "media": [
+    {
+     "type": "video",
+     "file_id": "BAACAgIAAyEFAASMTn9iAAIiWWsYBJ2pgOQxBOzqMTwzx_F-eUYvAAKPrQACw8dYSIEasUhVn0ViPQQ",
+     "thumb": "AAMCAgADIQUABIxOf2IAAiJZaxgEnamA5DEE7OoxPDPH8X55Ri8AAo-tAALDx1hIgRqxSFWfRWIBAAdtAAM9BA",
+     "size": 3528445,
+     "msg_id": 8793
+    },
+    {
+     "type": "video",
+     "file_id": "BAACAgIAAyEFAASMTn9iAAIiWmsYBJ33ggJbcmDPfqUJ2RdoY9UQAAKQrQACw8dYSC-YnOc4_DRbPQQ",
+     "thumb": "AAMCAgADIQUABIxOf2IAAiJaaxgEnfeCAltyYM9-pQnZF2hj1RAAApCtAALDx1hIL5ic5zj8NFsBAAdtAAM9BA",
+     "size": 5292245,
+     "msg_id": 8794
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiW2sYBJ3AOySGkspFS57QGBQIwf7MAAIuJGsbw8dYSAMiUB2hsuGQAQADAgADeQADPQQ",
+     "msg_id": 8795
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiXGsYBJ30GNZLJCX-OLO2xQiAP6k4AAIvJGsbw8dYSIsOEPI8QwHsAQADAgADeQADPQQ",
+     "msg_id": 8796
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiXWsYBJ3k0qVfGx-gpjJQQqRPVQF-AAIwJGsbw8dYSMYPVhMMmhAAAQEAAwIAA3kAAz0E",
+     "msg_id": 8797
+    }
+   ],
+   "date": "2026-12-08",
+   "caption_id": 8793
+  },
+  "14373889774017850": {
+   "ids": [
+    8798,
+    8799,
+    8800,
+    8801,
+    8802
+   ],
+   "text": "Пуховик #HM 🛍️ Premium \nснова ✔️✔️✔️✔️✔️\n\nНаполнение: пух, перо \nРазмер: М\n▪️27900₽\n\nЗаписаться на примерку",
+   "struck": [],
+   "media": [
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiXmsYBN550sOfkb9du8ZZ9YfMZ7j5AAIhHWsbeZ5BS5ntv6oho3wtAQADAgADeQADPQQ",
+     "msg_id": 8798
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiX2sYBN4KmgP6nOA2Xz1NSsT5L9WGAAIiHWsbeZ5BS4n3eCLhCIo7AQADAgADeQADPQQ",
+     "msg_id": 8799
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiYGsYBN4ZC00IYo4xGjyeMtFh2YtUAAIjHWsbeZ5BS92lsnlKEmTGAQADAgADeQADPQQ",
+     "msg_id": 8800
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiYWsYBN4UZLUAASDPcwuzx_EUeIv7YQACJB1rG3meQUsv-z2k6zc9DwEAAwIAA3kAAz0E",
+     "msg_id": 8801
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiYmsYBN5RHDbM63LdjlPxsr7WDK_CAAIlHWsbeZ5BS60YPYiHYQYOAQADAgADeQADPQQ",
+     "msg_id": 8802
+    }
+   ],
+   "date": "2026-12-08",
+   "caption_id": 8798
+  },
+  "14373889774017858": {
+   "ids": [
+    8803,
+    8804,
+    8805,
+    8806,
+    8807,
+    8808
+   ],
+   "text": "Пуховик #HM 🛍️ Premium \n✔️✔️✔️✔️✔️\n\nНаполнение: пух, перо \nРазмер: XS\n▪️27900₽\n\nЗаписаться на примерку",
+   "struck": [],
+   "media": [
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiY2sYBN6rb6cnmr0xe3ofRUHkg3jFAAInHWsbeZ5BS5efe-feRGfOAQADAgADeQADPQQ",
+     "msg_id": 8803
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiZGsYBN4uxOIEDixyHR3D465g7_ZRAAIoHWsbeZ5BSxhW_ZJqFdjVAQADAgADeQADPQQ",
+     "msg_id": 8804
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiZWsYBN6GB189UGUNuWBjwOYldi4wAAIpHWsbeZ5BS-2uWxdctJLKAQADAgADeQADPQQ",
+     "msg_id": 8805
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiZmsYBN5hwRnxcxyxMdws-6bcrMSjAAIqHWsbeZ5BS0n-lPOK691tAQADAgADeQADPQQ",
+     "msg_id": 8806
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiZ2sYBN5C5509o1bsLefGgfrQyPOiAAIrHWsbeZ5BS2hXWlyo8hMEAQADAgADeQADPQQ",
+     "msg_id": 8807
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiaGsYBN5L5bgatLVnDoHJ5vQmpqzUAAIsHWsbeZ5BSzclAUIPVadGAQADAgADeQADPQQ",
+     "msg_id": 8808
+    }
+   ],
+   "date": "2026-12-08",
+   "caption_id": 8803
   }
  },
  "drafts": {},
