@@ -446,9 +446,9 @@
  "digest": {
   "channel": "@eurostockmoscow",
   "enabled": true,
-  "lastDate": "2026-12-08",
-  "coveredUntil": "2026-12-07T21:00:00.000Z",
-  "lastAt": "2026-12-08T06:06:29.765Z"
+  "lastDate": "2026-12-09",
+  "coveredUntil": "2026-12-08T21:00:00.000Z",
+  "lastAt": "2026-12-09T06:05:24.273Z"
  },
  "reel": {}
 }
