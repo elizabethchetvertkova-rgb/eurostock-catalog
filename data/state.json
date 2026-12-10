@@ -1,5 +1,5 @@
 {
- "offset": 789490713,
+ "offset": 789490715,
  "posts": {
   "206": {
    "id": 206,
@@ -2954,7 +2954,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796921738636
+   "checkedAt": 1796926541029
   },
   "6740": {
    "id": 6740,
@@ -2976,7 +2976,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796921738442
+   "checkedAt": 1796926540808
   },
   "6770": {
    "id": 6770,
@@ -3000,7 +3000,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796921738259
+   "checkedAt": 1796926540602
   },
   "6813": {
    "id": 6813,
@@ -3022,7 +3022,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796921738061
+   "checkedAt": 1796926540379
   },
   "6818": {
    "id": 6818,
@@ -3047,7 +3047,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796921737866
+   "checkedAt": 1796926540155
   },
   "6823": {
    "id": 6823,
@@ -3069,7 +3069,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796921737669
+   "checkedAt": 1796926539950
   },
   "6871": {
    "id": 6871,
@@ -3091,7 +3091,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796921737476
+   "checkedAt": 1796926539712
   },
   "6888": {
    "id": 6888,
@@ -3111,7 +3111,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796921737296
+   "checkedAt": 1796926539505
   },
   "6912": {
    "id": 6912,
@@ -3133,7 +3133,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796921737109
+   "checkedAt": 1796926539287
   },
   "6925": {
    "id": 6925,
@@ -3155,7 +3155,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796921736909
+   "checkedAt": 1796926539071
   },
   "6933": {
    "id": 6933,
@@ -3177,7 +3177,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796921736681
+   "checkedAt": 1796926538825
   },
   "6938": {
    "id": 6938,
@@ -3199,7 +3199,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796921736366
+   "checkedAt": 1796926538473
   },
   "6946": {
    "id": 6946,
@@ -3221,7 +3221,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796921735964
+   "checkedAt": 1796926538021
   },
   "6951": {
    "id": 6951,
@@ -3243,7 +3243,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796921735533
+   "checkedAt": 1796926537568
   },
   "6959": {
    "id": 6959,
@@ -3265,7 +3265,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796921735350
+   "checkedAt": 1796926537368
   },
   "6989": {
    "id": 6989,
@@ -3287,7 +3287,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796921735146
+   "checkedAt": 1796926537163
   },
   "6994": {
    "id": 6994,
@@ -3311,7 +3311,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796921734928
+   "checkedAt": 1796926536896
   },
   "7010": {
    "id": 7010,
@@ -3333,7 +3333,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796921734743
+   "checkedAt": 1796926536692
   },
   "7015": {
    "id": 7015,
@@ -3355,7 +3355,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796921734273
+   "checkedAt": 1796926536168
   },
   "7029": {
    "id": 7029,
@@ -3377,7 +3377,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796921734089
+   "checkedAt": 1796926535926
   },
   "7033": {
    "id": 7033,
@@ -3401,7 +3401,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796921733908
+   "checkedAt": 1796926535709
   },
   "7038": {
    "id": 7038,
@@ -3423,7 +3423,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796921733706
+   "checkedAt": 1796926535486
   },
   "7043": {
    "id": 7043,
@@ -3447,7 +3447,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796921733510
+   "checkedAt": 1796926535265
   },
   "7053": {
    "id": 7053,
@@ -3471,7 +3471,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796921733305
+   "checkedAt": 1796926535035
   },
   "7063": {
    "id": 7063,
@@ -3495,7 +3495,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796921733114
+   "checkedAt": 1796926534816
   },
   "7068": {
    "id": 7068,
@@ -3519,7 +3519,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796921732781
+   "checkedAt": 1796926534441
   },
   "7072": {
    "id": 7072,
@@ -3543,7 +3543,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796921732589
+   "checkedAt": 1796926534229
   },
   "7077": {
    "id": 7077,
@@ -3567,7 +3567,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796921732194
+   "checkedAt": 1796926533811
   },
   "7085": {
    "id": 7085,
@@ -3591,7 +3591,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796921732008
+   "checkedAt": 1796926533597
   },
   "7095": {
    "id": 7095,
@@ -3613,7 +3613,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796921731091
+   "checkedAt": 1796926532563
   },
   "7100": {
    "id": 7100,
@@ -3637,7 +3637,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796921735747
+   "checkedAt": 1796926537809
   },
   "7108": {
    "id": 7108,
@@ -3659,7 +3659,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796921730882
+   "checkedAt": 1796926532318
   },
   "7126": {
    "id": 7126,
@@ -3681,7 +3681,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796921730689
+   "checkedAt": 1796926532092
   },
   "7142": {
    "id": 7142,
@@ -3703,7 +3703,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796921730513,
+   "checkedAt": 1796926531882,
    "deleted": true
   },
   "7205": {
@@ -3728,7 +3728,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796921730386
+   "checkedAt": 1796926531737
   },
   "7209": {
    "id": 7209,
@@ -3752,7 +3752,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796921730200
+   "checkedAt": 1796926531524
   },
   "7236": {
    "id": 7236,
@@ -3774,7 +3774,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796921729991
+   "checkedAt": 1796926531297
   },
   "7240": {
    "id": 7240,
@@ -3798,7 +3798,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796921729444
+   "checkedAt": 1796926530640
   },
   "7245": {
    "id": 7245,
@@ -3822,7 +3822,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796921729243
+   "checkedAt": 1796926530415
   },
   "7267": {
    "id": 7267,
@@ -3846,7 +3846,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796921146873
+   "checkedAt": 1796926530188
   },
   "7276": {
    "id": 7276,
@@ -3864,7 +3864,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796921146711
+   "checkedAt": 1796926529970
   },
   "7297": {
    "id": 7297,
@@ -3886,7 +3886,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796921146552
+   "checkedAt": 1796926529767
   },
   "7302": {
    "id": 7302,
@@ -3910,7 +3910,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796921146382
+   "checkedAt": 1796926529551
   },
   "7307": {
    "id": 7307,
@@ -3935,7 +3935,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796921145904
+   "checkedAt": 1796926528942
   },
   "7374": {
    "id": 7374,
@@ -3960,7 +3960,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796921145729,
+   "checkedAt": 1796926528718,
    "deleted": true
   },
   "7379": {
@@ -5623,7 +5623,8 @@
    "date": "2026-10-07",
    "text": "Для всех любителей лео 🐆\nСпортивный костюм #Adidas ✔️✔️✔️✔️✔️\n\nТоп: S, М\n▪️6000₽\n\nЛеггинсы: XS, S, M\n▪️8000₽\n\nКупить в ТГ - @tatianamoseuro\nКупить в MAX - +7 963 994 7535",
    "struck": [
-    "S"
+    "S",
+    "XS, S,"
    ],
    "media": [
     {
@@ -5637,10 +5638,20 @@
     {
      "type": "photo",
      "key": "8147_2"
+    },
+    {
+     "type": "video",
+     "file_id": "BAACAgIAAyEFAASMTn9iAAIf02sa56730ULK72WK5d_nfn8LklQ3AAKKngAC2x8wSVKN6yUEN3sgPQQ",
+     "thumb": "AAMCAgADIQUABIxOf2IAAh_TaxrnrvfRQsrvZYrl3-d-fwuSVDcAAoqeAALbHzBJUo3rJQQ3eyABAAdtAAM9BA",
+     "size": 9895277,
+     "msg_id": 8147,
+     "key": "8147_0"
     }
    ],
    "source": "web-import",
-   "checkedAt": 1796924727798
+   "checkedAt": 1796924727798,
+   "group": "14330919863532690",
+   "caption_id": 8147
   },
   "8154": {
    "id": 8154,
@@ -5917,7 +5928,7 @@
    ],
    "group": "14335213500016586",
    "caption_id": 8227,
-   "checkedAt": 1796921146216
+   "checkedAt": 1796926529332
   },
   "8234": {
    "id": 8234,
@@ -6465,7 +6476,7 @@
    ],
    "group": "14344199618442778",
    "caption_id": 8352,
-   "checkedAt": 1796921146021,
+   "checkedAt": 1796926529088,
    "deleted": true
   },
   "8359": {
@@ -6754,7 +6765,7 @@
    ],
    "group": "14345591139805538",
    "caption_id": 8388,
-   "checkedAt": 1796921736492,
+   "checkedAt": 1796926538621,
    "deleted": true
   },
   "8394": {
@@ -7150,7 +7161,7 @@
    ],
    "group": "14348524872763522",
    "caption_id": 8435,
-   "checkedAt": 1796921731524,
+   "checkedAt": 1796926533079,
    "deleted": true
   },
   "8440": {
@@ -7198,7 +7209,7 @@
    ],
    "group": "14348525582577218",
    "caption_id": 8440,
-   "checkedAt": 1796921731393,
+   "checkedAt": 1796926532920,
    "deleted": true
   },
   "8446": {
@@ -7404,7 +7415,7 @@
    ],
    "group": "14349072779063082",
    "caption_id": 8467,
-   "checkedAt": 1796921731787,
+   "checkedAt": 1796926533374,
    "deleted": true
   },
   "8472": {
@@ -7497,7 +7508,7 @@
    ],
    "group": "14349074514847466",
    "caption_id": 8476,
-   "checkedAt": 1796921731653,
+   "checkedAt": 1796926533227,
    "deleted": true
   },
   "8483": {
@@ -8239,7 +8250,7 @@
    ],
    "group": "14357236955760986",
    "caption_id": 8566,
-   "checkedAt": 1796921732392
+   "checkedAt": 1796926534018
   },
   "8569": {
    "id": 8569,
@@ -8436,7 +8447,7 @@
    ],
    "group": "14358107739276266",
    "caption_id": 8587,
-   "checkedAt": 1796921734399,
+   "checkedAt": 1796926536314,
    "deleted": true
   },
   "8592": {
@@ -9021,7 +9032,7 @@
    ],
    "group": "14366306124790706",
    "caption_id": 8656,
-   "checkedAt": 1796921736142
+   "checkedAt": 1796926538231
   },
   "8660": {
    "id": 8660,
@@ -9052,7 +9063,7 @@
    ],
    "group": "14366410396968362",
    "caption_id": 8660,
-   "checkedAt": 1796921729800
+   "checkedAt": 1796926531063
   },
   "8663": {
    "id": 8663,
@@ -9077,7 +9088,7 @@
    ],
    "group": "14366411587248506",
    "caption_id": 8663,
-   "checkedAt": 1796921729624
+   "checkedAt": 1796926530845
   },
   "8665": {
    "id": 8665,
@@ -9153,7 +9164,7 @@
    ],
    "group": "14367110204534146",
    "caption_id": 8669,
-   "checkedAt": 1796921732907,
+   "checkedAt": 1796926534589,
    "deleted": true
   },
   "8675": {
@@ -9183,7 +9194,7 @@
    ],
    "group": "14368500909092834",
    "caption_id": 8675,
-   "checkedAt": 1796921734527,
+   "checkedAt": 1796926536462,
    "deleted": true
   },
   "8678": {
@@ -9522,7 +9533,7 @@
    ],
    "group": "14370608047551186",
    "caption_id": 8710,
-   "checkedAt": 1796921731265
+   "checkedAt": 1796926532774
   },
   "8715": {
    "id": 8715,
@@ -14497,6 +14508,13 @@
    ],
    "date": "2026-12-10",
    "caption_id": 8810
+  },
+  "14330919863532690": {
+   "ids": [
+    8147
+   ],
+   "historical": 8147,
+   "date": "2026-10-07"
   }
  },
  "drafts": {},
