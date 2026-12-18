@@ -1,5 +1,5 @@
 {
- "offset": 789490839,
+ "offset": 789490849,
  "posts": {
   "206": {
    "id": 206,
@@ -3379,7 +3379,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797582937497
+   "checkedAt": 1797586563133
   },
   "7033": {
    "id": 7033,
@@ -3403,7 +3403,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797582937270
+   "checkedAt": 1797586562746
   },
   "7038": {
    "id": 7038,
@@ -3425,7 +3425,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797582936946
+   "checkedAt": 1797586562262
   },
   "7043": {
    "id": 7043,
@@ -3449,7 +3449,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797582936394
+   "checkedAt": 1797586561967
   },
   "7053": {
    "id": 7053,
@@ -3473,7 +3473,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797582935911
+   "checkedAt": 1797586561543
   },
   "7063": {
    "id": 7063,
@@ -3497,7 +3497,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797582935664
+   "checkedAt": 1797586561011
   },
   "7068": {
    "id": 7068,
@@ -3521,7 +3521,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797582935219
+   "checkedAt": 1797586560500
   },
   "7072": {
    "id": 7072,
@@ -3545,7 +3545,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797582934980
+   "checkedAt": 1797586560052
   },
   "7077": {
    "id": 7077,
@@ -3569,7 +3569,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797582934296
+   "checkedAt": 1797586559235
   },
   "7085": {
    "id": 7085,
@@ -3593,7 +3593,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797582933508
+   "checkedAt": 1797586558920
   },
   "7095": {
    "id": 7095,
@@ -3615,7 +3615,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797582932527
+   "checkedAt": 1797586557626
   },
   "7100": {
    "id": 7100,
@@ -3661,7 +3661,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797582932155
+   "checkedAt": 1797586557346
   },
   "7126": {
    "id": 7126,
@@ -3683,7 +3683,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797582931922
+   "checkedAt": 1797586557009
   },
   "7142": {
    "id": 7142,
@@ -3705,7 +3705,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797582931724,
+   "checkedAt": 1797586556715,
    "deleted": true
   },
   "7205": {
@@ -3730,7 +3730,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797582931605
+   "checkedAt": 1797586556539
   },
   "7209": {
    "id": 7209,
@@ -3754,7 +3754,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797582931386
+   "checkedAt": 1797586556215
   },
   "7236": {
    "id": 7236,
@@ -3776,7 +3776,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797582930980
+   "checkedAt": 1797586555697
   },
   "7240": {
    "id": 7240,
@@ -3800,7 +3800,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797582930224
+   "checkedAt": 1797586554843
   },
   "7245": {
    "id": 7245,
@@ -3824,7 +3824,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797582929300
+   "checkedAt": 1797586553703
   },
   "7267": {
    "id": 7267,
@@ -3849,7 +3849,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797582929117,
+   "checkedAt": 1797586553351,
    "group": "14279193826680218",
    "caption_id": 7267
   },
@@ -3869,7 +3869,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797582928731
+   "checkedAt": 1797586552899
   },
   "7297": {
    "id": 7297,
@@ -3891,7 +3891,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797582928431,
+   "checkedAt": 1797586552267,
    "deleted": true
   },
   "7302": {
@@ -3916,7 +3916,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797582928321
+   "checkedAt": 1797586552056
   },
   "7307": {
    "id": 7307,
@@ -3941,7 +3941,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797582927514
+   "checkedAt": 1797586550915
   },
   "7374": {
    "id": 7374,
@@ -3966,7 +3966,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797582345799,
+   "checkedAt": 1797586550577,
    "deleted": true
   },
   "7379": {
@@ -3991,7 +3991,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797582345664,
+   "checkedAt": 1797586550403,
    "group": "14286002750348218",
    "caption_id": 7379
   },
@@ -4018,7 +4018,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797582345293
+   "checkedAt": 1797586550042
   },
   "7398": {
    "id": 7398,
@@ -4039,7 +4039,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797582344769
+   "checkedAt": 1797586549558
   },
   "7401": {
    "id": 7401,
@@ -4063,7 +4063,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797582344535
+   "checkedAt": 1797586548245
   },
   "7404": {
    "id": 7404,
@@ -4087,7 +4087,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797582344023
+   "checkedAt": 1797586547431
   },
   "7407": {
    "id": 7407,
@@ -4111,7 +4111,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797582343723
+   "checkedAt": 1797586547056
   },
   "7427": {
    "id": 7427,
@@ -4125,7 +4125,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797582341473,
+   "checkedAt": 1797586546706,
    "deleted": true
   },
   "7433": {
@@ -4150,7 +4150,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797582340829
+   "checkedAt": 1797586541545
   },
   "7438": {
    "id": 7438,
@@ -4180,7 +4180,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797582340528,
+   "checkedAt": 1797586540977,
    "group": "14288787618823618",
    "caption_id": 7438
   },
@@ -4206,7 +4206,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797582340111,
+   "checkedAt": 1797586540575,
    "deleted": true
   },
   "7465": {
@@ -4221,7 +4221,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797582339827
+   "checkedAt": 1797586540217
   },
   "7481": {
    "id": 7481,
@@ -4243,7 +4243,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797582339596
+   "checkedAt": 1797586539844
   },
   "7507": {
    "id": 7507,
@@ -4265,7 +4265,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797582339076
+   "checkedAt": 1797586539253
   },
   "7542": {
    "id": 7542,
@@ -4287,7 +4287,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797582338802
+   "checkedAt": 1797586538800
   },
   "7545": {
    "id": 7545,
@@ -4311,7 +4311,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797582338517
+   "checkedAt": 1797586538445
   },
   "7562": {
    "id": 7562,
@@ -5935,7 +5935,7 @@
    ],
    "group": "14335213500016586",
    "caption_id": 8227,
-   "checkedAt": 1797582928140
+   "checkedAt": 1797586551564
   },
   "8234": {
    "id": 8234,
@@ -6483,7 +6483,7 @@
    ],
    "group": "14344199618442778",
    "caption_id": 8352,
-   "checkedAt": 1797582927800,
+   "checkedAt": 1797586551096,
    "deleted": true
   },
   "8359": {
@@ -7052,7 +7052,7 @@
    ],
    "group": "14345592318806802",
    "caption_id": 8422,
-   "checkedAt": 1797582341097
+   "checkedAt": 1797586545642
   },
   "8427": {
    "id": 8427,
@@ -7169,7 +7169,7 @@
    ],
    "group": "14348524872763522",
    "caption_id": 8435,
-   "checkedAt": 1797582932863,
+   "checkedAt": 1797586558182,
    "deleted": true
   },
   "8440": {
@@ -7217,7 +7217,7 @@
    ],
    "group": "14348525582577218",
    "caption_id": 8440,
-   "checkedAt": 1797582932748,
+   "checkedAt": 1797586558009,
    "deleted": true
   },
   "8446": {
@@ -7423,7 +7423,7 @@
    ],
    "group": "14349072779063082",
    "caption_id": 8467,
-   "checkedAt": 1797582933116,
+   "checkedAt": 1797586558570,
    "deleted": true
   },
   "8472": {
@@ -7516,7 +7516,7 @@
    ],
    "group": "14349074514847466",
    "caption_id": 8476,
-   "checkedAt": 1797582932995,
+   "checkedAt": 1797586558397,
    "deleted": true
   },
   "8483": {
@@ -8231,7 +8231,7 @@
    ],
    "group": "14356645456003698",
    "caption_id": 8563,
-   "checkedAt": 1797582344239
+   "checkedAt": 1797586547915
   },
   "8566": {
    "id": 8566,
@@ -8260,7 +8260,7 @@
    ],
    "group": "14357236955760986",
    "caption_id": 8566,
-   "checkedAt": 1797582934566
+   "checkedAt": 1797586559580
   },
   "8569": {
    "id": 8569,
@@ -8506,7 +8506,7 @@
    ],
    "group": "14358109759617858",
    "caption_id": 8592,
-   "checkedAt": 1797582339226,
+   "checkedAt": 1797586539431,
    "deleted": true
   },
   "8597": {
@@ -8673,7 +8673,7 @@
    ],
    "group": "14359411040283034",
    "caption_id": 8612,
-   "checkedAt": 1797582339967,
+   "checkedAt": 1797586540395,
    "deleted": true
   },
   "8616": {
@@ -9076,7 +9076,7 @@
    ],
    "group": "14366410396968362",
    "caption_id": 8660,
-   "checkedAt": 1797582930710,
+   "checkedAt": 1797586555432,
    "deleted": true
   },
   "8663": {
@@ -9102,7 +9102,7 @@
    ],
    "group": "14366411587248506",
    "caption_id": 8663,
-   "checkedAt": 1797582930596
+   "checkedAt": 1797586555257
   },
   "8665": {
    "id": 8665,
@@ -9178,7 +9178,7 @@
    ],
    "group": "14367110204534146",
    "caption_id": 8669,
-   "checkedAt": 1797582935368,
+   "checkedAt": 1797586560681,
    "deleted": true
   },
   "8675": {
@@ -9548,7 +9548,7 @@
    ],
    "group": "14370608047551186",
    "caption_id": 8710,
-   "checkedAt": 1797582932640,
+   "checkedAt": 1797586557803,
    "deleted": true
   },
   "8715": {
@@ -10237,7 +10237,7 @@
    ],
    "group": "14373889255539698",
    "caption_id": 8793,
-   "checkedAt": 1797582929944
+   "checkedAt": 1797586554297
   },
   "8798": {
    "id": 8798,
@@ -10423,7 +10423,7 @@
    ],
    "group": "14375443072329450",
    "caption_id": 8815,
-   "checkedAt": 1797582341337
+   "checkedAt": 1797586546486
   },
   "8820": {
    "id": 8820,
@@ -10855,7 +10855,7 @@
    ],
    "group": "14378062729407522",
    "caption_id": 8867,
-   "checkedAt": 1797582929553
+   "checkedAt": 1797586553948
   },
   "8872": {
    "id": 8872,
@@ -10988,6 +10988,92 @@
    "group": "14380665140394290",
    "caption_id": 8882,
    "checkedAt": 1797583537406
+  },
+  "8887": {
+   "id": 8887,
+   "date": "2026-12-18",
+   "text": "Тёплый и уютный шарф из мохера и шерсти #OtherStories \n✔️✔️✔️✔️✔️\n\nМохер 70%, шерсть 30%\nРазмер: 198х30\n▪️13000₽\n\nКупить",
+   "struck": [],
+   "media": [
+    {
+     "type": "video",
+     "file_id": "BAACAgIAAyEFAASMTn9iAAIit2sk_dwyL-8SrjXQQNUIVhwnq7aOAALavAACaI4oSTqO1CYFAcCFPQQ",
+     "thumb": "AAMCAgADIQUABIxOf2IAAiK3ayT93DIv7xKuNdBA1QhWHCerto4AAtq8AAJojihJOo7UJgUBwIUBAAdtAAM9BA",
+     "size": 8784558,
+     "msg_id": 8887,
+     "key": "8887_0"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiuGsk_dwAAX5ghEvvv2RCvKMuEhq6xQACqC5rG2iOKEnvKDLNM24MIgEAAwIAA3kAAz0E",
+     "msg_id": 8888,
+     "key": "8887_1"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiuWsk_dwK5Z2BBLpuuK3xc0MISaRwAAKpLmsbaI4oSX8GvFOQk6BXAQADAgADeQADPQQ",
+     "msg_id": 8889,
+     "key": "8887_2"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiumsk_dw4oOhjXTkrtbBLTgYUObmBAAKqLmsbaI4oSYn_hP37RCkpAQADAgADeQADPQQ",
+     "msg_id": 8890,
+     "key": "8887_3"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiu2sk_dwWUHiriBu_7DoCWib1_P_kAAKrLmsbaI4oSeloirCKeGyYAQADAgADeQADPQQ",
+     "msg_id": 8891,
+     "key": "8887_4"
+    }
+   ],
+   "group": "14380691166989010",
+   "caption_id": 8887,
+   "checkedAt": 1797586538067
+  },
+  "8892": {
+   "id": 8892,
+   "date": "2026-12-18",
+   "text": "Кардиган #Zara ✔️✔️✔️✔️✔️\n\nРазмер: М\n▪️6900₽\n\nЗаписаться на примерку",
+   "struck": [],
+   "media": [
+    {
+     "type": "video",
+     "file_id": "BAACAgIAAyEFAASMTn9iAAIivGsk_lZDoh2EKQABMDP2lZ4FG1PsHAAC4bwAAmiOKEkAAWTalUzGlMM9BA",
+     "thumb": "AAMCAgADIQUABIxOf2IAAiK8ayT-VkOiHYQpAAEwM_aVngUbU-wcAALhvAACaI4oSQABZNqVTMaUwwEAB20AAz0E",
+     "size": 6139091,
+     "msg_id": 8892,
+     "key": "8892_0"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIivWsk_laUv4dol6iIoNPqe7BBq7DgAAK0LmsbaI4oSYLKkOOIRSDZAQADAgADeQADPQQ",
+     "msg_id": 8893,
+     "key": "8892_1"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIivmsk_lZ2QzV0-FGWAAG1BolP2-8OWAACtS5rG2iOKEm6YmdfoQdScAEAAwIAA3kAAz0E",
+     "msg_id": 8894,
+     "key": "8892_2"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiv2sk_lbXNLxvP6JjXgMrhNppbd2aAAK2LmsbaI4oSUIEztFZ9vDUAQADAgADeQADPQQ",
+     "msg_id": 8895,
+     "key": "8892_3"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiwGsk_laoF0Jvf0ZSXu13n_Ect4jUAAK3LmsbaI4oSRBmsgFItNJ6AQADAgADeQADPQQ",
+     "msg_id": 8896,
+     "key": "8892_4"
+    }
+   ],
+   "group": "14380692151252978",
+   "caption_id": 8892,
+   "checkedAt": 1797586537748
   }
  },
  "groups": {
@@ -15708,6 +15794,90 @@
    ],
    "date": "2026-12-18",
    "caption_id": 8882
+  },
+  "14380691166989010": {
+   "ids": [
+    8887,
+    8888,
+    8889,
+    8890,
+    8891
+   ],
+   "text": "Тёплый и уютный шарф из мохера и шерсти #OtherStories \n✔️✔️✔️✔️✔️\n\nМохер 70%, шерсть 30%\nРазмер: 198х30\n▪️13000₽\n\nКупить",
+   "struck": [],
+   "media": [
+    {
+     "type": "video",
+     "file_id": "BAACAgIAAyEFAASMTn9iAAIit2sk_dwyL-8SrjXQQNUIVhwnq7aOAALavAACaI4oSTqO1CYFAcCFPQQ",
+     "thumb": "AAMCAgADIQUABIxOf2IAAiK3ayT93DIv7xKuNdBA1QhWHCerto4AAtq8AAJojihJOo7UJgUBwIUBAAdtAAM9BA",
+     "size": 8784558,
+     "msg_id": 8887
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiuGsk_dwAAX5ghEvvv2RCvKMuEhq6xQACqC5rG2iOKEnvKDLNM24MIgEAAwIAA3kAAz0E",
+     "msg_id": 8888
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiuWsk_dwK5Z2BBLpuuK3xc0MISaRwAAKpLmsbaI4oSX8GvFOQk6BXAQADAgADeQADPQQ",
+     "msg_id": 8889
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiumsk_dw4oOhjXTkrtbBLTgYUObmBAAKqLmsbaI4oSYn_hP37RCkpAQADAgADeQADPQQ",
+     "msg_id": 8890
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiu2sk_dwWUHiriBu_7DoCWib1_P_kAAKrLmsbaI4oSeloirCKeGyYAQADAgADeQADPQQ",
+     "msg_id": 8891
+    }
+   ],
+   "date": "2026-12-18",
+   "caption_id": 8887
+  },
+  "14380692151252978": {
+   "ids": [
+    8892,
+    8893,
+    8894,
+    8895,
+    8896
+   ],
+   "text": "Кардиган #Zara ✔️✔️✔️✔️✔️\n\nРазмер: М\n▪️6900₽\n\nЗаписаться на примерку",
+   "struck": [],
+   "media": [
+    {
+     "type": "video",
+     "file_id": "BAACAgIAAyEFAASMTn9iAAIivGsk_lZDoh2EKQABMDP2lZ4FG1PsHAAC4bwAAmiOKEkAAWTalUzGlMM9BA",
+     "thumb": "AAMCAgADIQUABIxOf2IAAiK8ayT-VkOiHYQpAAEwM_aVngUbU-wcAALhvAACaI4oSQABZNqVTMaUwwEAB20AAz0E",
+     "size": 6139091,
+     "msg_id": 8892
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIivWsk_laUv4dol6iIoNPqe7BBq7DgAAK0LmsbaI4oSYLKkOOIRSDZAQADAgADeQADPQQ",
+     "msg_id": 8893
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIivmsk_lZ2QzV0-FGWAAG1BolP2-8OWAACtS5rG2iOKEm6YmdfoQdScAEAAwIAA3kAAz0E",
+     "msg_id": 8894
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiv2sk_lbXNLxvP6JjXgMrhNppbd2aAAK2LmsbaI4oSUIEztFZ9vDUAQADAgADeQADPQQ",
+     "msg_id": 8895
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIiwGsk_laoF0Jvf0ZSXu13n_Ect4jUAAK3LmsbaI4oSRBmsgFItNJ6AQADAgADeQADPQQ",
+     "msg_id": 8896
+    }
+   ],
+   "date": "2026-12-18",
+   "caption_id": 8892
   }
  },
  "drafts": {},
