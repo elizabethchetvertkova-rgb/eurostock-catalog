@@ -1,5 +1,5 @@
 {
- "offset": 789490883,
+ "offset": 789490893,
  "posts": {
   "206": {
    "id": 206,
@@ -1568,7 +1568,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797778547549
+   "checkedAt": 1797782184336
   },
   "5445": {
    "id": 5445,
@@ -1590,7 +1590,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797778547210
+   "checkedAt": 1797782183674
   },
   "5453": {
    "id": 5453,
@@ -1612,7 +1612,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797778546936
+   "checkedAt": 1797782183177
   },
   "5458": {
    "id": 5458,
@@ -1634,7 +1634,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797778546695
+   "checkedAt": 1797782182870
   },
   "5463": {
    "id": 5463,
@@ -1656,7 +1656,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797778544367
+   "checkedAt": 1797782182345
   },
   "5480": {
    "id": 5480,
@@ -1678,7 +1678,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797778543821
+   "checkedAt": 1797782181597
   },
   "5486": {
    "id": 5486,
@@ -1700,7 +1700,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797778543346
+   "checkedAt": 1797782181243
   },
   "5493": {
    "id": 5493,
@@ -1722,7 +1722,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797778542940
+   "checkedAt": 1797782180788
   },
   "5498": {
    "id": 5498,
@@ -1736,7 +1736,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797778542587
+   "checkedAt": 1797782180420
   },
   "5508": {
    "id": 5508,
@@ -1760,7 +1760,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797778539185
+   "checkedAt": 1797782176571
   },
   "5514": {
    "id": 5514,
@@ -1782,7 +1782,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797778537231
+   "checkedAt": 1797782173457
   },
   "5526": {
    "id": 5526,
@@ -1804,7 +1804,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797778536806
+   "checkedAt": 1797782173027
   },
   "5566": {
    "id": 5566,
@@ -1826,7 +1826,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797778536408
+   "checkedAt": 1797782172636
   },
   "5572": {
    "id": 5572,
@@ -1840,7 +1840,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797778535801
+   "checkedAt": 1797782171502
   },
   "5585": {
    "id": 5585,
@@ -1862,7 +1862,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797778533703
+   "checkedAt": 1797782171073
   },
   "5590": {
    "id": 5590,
@@ -1876,7 +1876,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797778533415
+   "checkedAt": 1797782170696
   },
   "5639": {
    "id": 5639,
@@ -1898,7 +1898,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797778531844
+   "checkedAt": 1797782170476
   },
   "5649": {
    "id": 5649,
@@ -1920,7 +1920,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797778531263
+   "checkedAt": 1797782170109
   },
   "5677": {
    "id": 5677,
@@ -1938,7 +1938,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797778530919
+   "checkedAt": 1797782169813
   },
   "5721": {
    "id": 5721,
@@ -1960,7 +1960,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797778530648,
+   "checkedAt": 1797782169270,
    "deleted": true
   },
   "5743": {
@@ -2007,7 +2007,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797778528338
+   "checkedAt": 1797782168906
   },
   "5810": {
    "id": 5810,
@@ -2029,7 +2029,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797778527929
+   "checkedAt": 1797782168417
   },
   "5814": {
    "id": 5814,
@@ -2051,7 +2051,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797778527363
+   "checkedAt": 1797782168041
   },
   "5822": {
    "id": 5822,
@@ -2073,7 +2073,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797778527042
+   "checkedAt": 1797782167699
   },
   "5840": {
    "id": 5840,
@@ -2095,7 +2095,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797778526756
+   "checkedAt": 1797782167367
   },
   "5868": {
    "id": 5868,
@@ -2119,7 +2119,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797778526341
+   "checkedAt": 1797782166640
   },
   "5873": {
    "id": 5873,
@@ -2137,7 +2137,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797778283415
+   "checkedAt": 1797782166161
   },
   "5883": {
    "id": 5883,
@@ -2159,7 +2159,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797778282957
+   "checkedAt": 1797782164371
   },
   "5897": {
    "id": 5897,
@@ -2181,7 +2181,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797778280243
+   "checkedAt": 1797782163854
   },
   "5926": {
    "id": 5926,
@@ -2203,7 +2203,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797778276781
+   "checkedAt": 1797782162055
   },
   "6069": {
    "id": 6069,
@@ -2225,7 +2225,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797778276428,
+   "checkedAt": 1797782161613,
    "deleted": true
   },
   "6090": {
@@ -2248,7 +2248,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797778275280
+   "checkedAt": 1797782161479
   },
   "6097": {
    "id": 6097,
@@ -2270,7 +2270,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797778274848
+   "checkedAt": 1797782160989
   },
   "6115": {
    "id": 6115,
@@ -2290,7 +2290,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797778274176
+   "checkedAt": 1797782159351
   },
   "6129": {
    "id": 6129,
@@ -2314,7 +2314,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797778273701
+   "checkedAt": 1797782158995
   },
   "6133": {
    "id": 6133,
@@ -2338,7 +2338,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797778273237
+   "checkedAt": 1797782158666
   },
   "6137": {
    "id": 6137,
@@ -2362,7 +2362,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797778272630
+   "checkedAt": 1797782158186
   },
   "6189": {
    "id": 6189,
@@ -2386,7 +2386,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797778272142
+   "checkedAt": 1797782157900
   },
   "6205": {
    "id": 6205,
@@ -2408,7 +2408,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797778271642
+   "checkedAt": 1797782157483
   },
   "6231": {
    "id": 6231,
@@ -2430,7 +2430,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797778271159
+   "checkedAt": 1797782156959
   },
   "6239": {
    "id": 6239,
@@ -2452,7 +2452,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797778270526
+   "checkedAt": 1797782156510
   },
   "6249": {
    "id": 6249,
@@ -2466,7 +2466,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797778269950
+   "checkedAt": 1797782156092
   },
   "6278": {
    "id": 6278,
@@ -2488,7 +2488,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797778269681
+   "checkedAt": 1797782155897
   },
   "6292": {
    "id": 6292,
@@ -2502,7 +2502,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797778269190
+   "checkedAt": 1797782155395
   },
   "6295": {
    "id": 6295,
@@ -2516,7 +2516,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797778267480
+   "checkedAt": 1797782152693
   },
   "6296": {
    "id": 6296,
@@ -2538,7 +2538,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797778266387
+   "checkedAt": 1797782150106
   },
   "6323": {
    "id": 6323,
@@ -2560,7 +2560,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797778265951
+   "checkedAt": 1797782148254
   },
   "6347": {
    "id": 6347,
@@ -2582,7 +2582,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797778265531
+   "checkedAt": 1797782146962
   },
   "6365": {
    "id": 6365,
@@ -6321,7 +6321,7 @@
    ],
    "group": "14343338987733618",
    "caption_id": 8330,
-   "checkedAt": 1797778272847,
+   "checkedAt": 1797782158341,
    "deleted": true
   },
   "8336": {
@@ -6379,7 +6379,7 @@
    ],
    "group": "14343340458161058",
    "caption_id": 8336,
-   "checkedAt": 1797778283628,
+   "checkedAt": 1797782166353,
    "deleted": true
   },
   "8343": {
@@ -7088,7 +7088,7 @@
    ],
    "group": "14345592461679610",
    "caption_id": 8427,
-   "checkedAt": 1797778538778,
+   "checkedAt": 1797782173936,
    "deleted": true
   },
   "8431": {
@@ -7822,7 +7822,7 @@
    ],
    "group": "14351266348587418",
    "caption_id": 8514,
-   "checkedAt": 1797778536092
+   "checkedAt": 1797782171916
   },
   "8521": {
    "id": 8521,
@@ -9011,7 +9011,7 @@
    ],
    "group": "14365479293445178",
    "caption_id": 8652,
-   "checkedAt": 1797778266876
+   "checkedAt": 1797782150574
   },
   "8656": {
    "id": 8656,
@@ -9134,7 +9134,7 @@
    ],
    "group": "14366412607433882",
    "caption_id": 8665,
-   "checkedAt": 1797778542358
+   "checkedAt": 1797782176949
   },
   "8669": {
    "id": 8669,
@@ -9901,7 +9901,7 @@
    ],
    "group": "14373887411919402",
    "caption_id": 8751,
-   "checkedAt": 1797778278813
+   "checkedAt": 1797782163338
   },
   "8759": {
    "id": 8759,
@@ -10384,7 +10384,7 @@
    ],
    "group": "14375378903493722",
    "caption_id": 8810,
-   "checkedAt": 1797778538411
+   "checkedAt": 1797782173806
   },
   "8815": {
    "id": 8815,
@@ -10767,7 +10767,7 @@
    ],
    "group": "14376863800801906",
    "caption_id": 8856,
-   "checkedAt": 1797778278319
+   "checkedAt": 1797782162299
   },
   "8860": {
    "id": 8860,
@@ -11272,6 +11272,100 @@
    "caption_id": 8916,
    "checkedAt": 1797779150909,
    "deleted": true
+  },
+  "8922": {
+   "id": 8922,
+   "date": "2026-12-20",
+   "text": "Приближается пора выбора подарков для себя и близких 🎄🎁\n\nПодготовили подборку украшений  ✔️✔️✔️✔️✔️",
+   "struck": [],
+   "media": []
+  },
+  "8923": {
+   "id": 8923,
+   "date": "2026-12-20",
+   "text": "Браслет #Valentino ✔️✔️✔️✔️✔️\n\n▪️25900₽\n\nКупить",
+   "struck": [],
+   "media": [
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIi22sn-Zhzk3Gul0AAAShJS9ehdzgkhQACovoxG3E1IUglzZQmf6S0hgEAAwIAA3kAAz0E",
+     "msg_id": 8923,
+     "key": "8923_0"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIi3Gsn-ZjJUy6SxqIHkxMMnwHlg_NpAAKj-jEbcTUhSITCfNnLgZvkAQADAgADeQADPQQ",
+     "msg_id": 8924,
+     "key": "8923_1"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIi3Wsn-ZjrlDpFHTPiPqaqhHlqC0uEAAKk-jEbcTUhSE3mWz4orJWVAQADAgADeQADPQQ",
+     "msg_id": 8925,
+     "key": "8923_2"
+    }
+   ],
+   "group": "14382255296335610",
+   "caption_id": 8923,
+   "checkedAt": 1797782145149
+  },
+  "8926": {
+   "id": 8926,
+   "date": "2026-12-20",
+   "text": "Серьги #Valentino ✔️✔️✔️✔️✔️\n\n▪️33900₽\n\nКупить",
+   "struck": [],
+   "media": [
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIi3msn-ZhWYn0YgV59caNwfBJcWIitAAKn-jEbcTUhSEkx0d_d2Gl6AQADAgADeQADPQQ",
+     "msg_id": 8926,
+     "key": "8926_0"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIi32sn-Zh0HSWQEiPLNmroA59KUXT9AAKo-jEbcTUhSO9kKDri-uBBAQADAgADeQADPQQ",
+     "msg_id": 8927,
+     "key": "8926_1"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIi4Gsn-ZjbbPVO-WAuaJYVpEgPuhzAAAKp-jEbcTUhSCSAUyA_Ig-vAQADAgADeQADPQQ",
+     "msg_id": 8928,
+     "key": "8926_2"
+    }
+   ],
+   "group": "14382255296335618",
+   "caption_id": 8926,
+   "checkedAt": 1797782144731
+  },
+  "8929": {
+   "id": 8929,
+   "date": "2026-12-20",
+   "text": "Серьги #LouisVuitton ✔️✔️✔️✔️✔️\n\n▪️54000₽\n\nКупить",
+   "struck": [],
+   "media": [
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIi4Wsn-ZiJAYinCLS1h8eY2iLOlO0XAALB-jEbcTUhSONpiZpQwcU1AQADAgADeQADPQQ",
+     "msg_id": 8929,
+     "key": "8929_0"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIi4msn-Zjb10OFYcHZ06XsqeCvan1aAALC-jEbcTUhSMUqaZbkstThAQADAgADeQADPQQ",
+     "msg_id": 8930,
+     "key": "8929_1"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIi42sn-ZjZu-_gbmB083bHVu3vmnH-AALD-jEbcTUhSISqp_ALgoE1AQADAgADeQADPQQ",
+     "msg_id": 8931,
+     "key": "8929_2"
+    }
+   ],
+   "group": "14382255296335626",
+   "caption_id": 8929,
+   "checkedAt": 1797782144522
   }
  },
  "groups": {
@@ -16267,6 +16361,90 @@
    ],
    "date": "2026-12-18",
    "caption_id": 8916
+  },
+  "14382255296335610": {
+   "ids": [
+    8923,
+    8924,
+    8925
+   ],
+   "text": "Браслет #Valentino ✔️✔️✔️✔️✔️\n\n▪️25900₽\n\nКупить",
+   "struck": [],
+   "media": [
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIi22sn-Zhzk3Gul0AAAShJS9ehdzgkhQACovoxG3E1IUglzZQmf6S0hgEAAwIAA3kAAz0E",
+     "msg_id": 8923
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIi3Gsn-ZjJUy6SxqIHkxMMnwHlg_NpAAKj-jEbcTUhSITCfNnLgZvkAQADAgADeQADPQQ",
+     "msg_id": 8924
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIi3Wsn-ZjrlDpFHTPiPqaqhHlqC0uEAAKk-jEbcTUhSE3mWz4orJWVAQADAgADeQADPQQ",
+     "msg_id": 8925
+    }
+   ],
+   "date": "2026-12-20",
+   "caption_id": 8923
+  },
+  "14382255296335618": {
+   "ids": [
+    8926,
+    8927,
+    8928
+   ],
+   "text": "Серьги #Valentino ✔️✔️✔️✔️✔️\n\n▪️33900₽\n\nКупить",
+   "struck": [],
+   "media": [
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIi3msn-ZhWYn0YgV59caNwfBJcWIitAAKn-jEbcTUhSEkx0d_d2Gl6AQADAgADeQADPQQ",
+     "msg_id": 8926
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIi32sn-Zh0HSWQEiPLNmroA59KUXT9AAKo-jEbcTUhSO9kKDri-uBBAQADAgADeQADPQQ",
+     "msg_id": 8927
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIi4Gsn-ZjbbPVO-WAuaJYVpEgPuhzAAAKp-jEbcTUhSCSAUyA_Ig-vAQADAgADeQADPQQ",
+     "msg_id": 8928
+    }
+   ],
+   "date": "2026-12-20",
+   "caption_id": 8926
+  },
+  "14382255296335626": {
+   "ids": [
+    8929,
+    8930,
+    8931
+   ],
+   "text": "Серьги #LouisVuitton ✔️✔️✔️✔️✔️\n\n▪️54000₽\n\nКупить",
+   "struck": [],
+   "media": [
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIi4Wsn-ZiJAYinCLS1h8eY2iLOlO0XAALB-jEbcTUhSONpiZpQwcU1AQADAgADeQADPQQ",
+     "msg_id": 8929
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIi4msn-Zjb10OFYcHZ06XsqeCvan1aAALC-jEbcTUhSMUqaZbkstThAQADAgADeQADPQQ",
+     "msg_id": 8930
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIi42sn-ZjZu-_gbmB083bHVu3vmnH-AALD-jEbcTUhSISqp_ALgoE1AQADAgADeQADPQQ",
+     "msg_id": 8931
+    }
+   ],
+   "date": "2026-12-20",
+   "caption_id": 8929
   }
  },
  "drafts": {},
