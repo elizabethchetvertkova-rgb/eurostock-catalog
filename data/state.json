@@ -1,5 +1,5 @@
 {
- "offset": 789490893,
+ "offset": 789490909,
  "posts": {
   "206": {
    "id": 206,
@@ -702,7 +702,7 @@
   "3601": {
    "id": 3601,
    "date": "2026-02-05",
-   "text": "Блокнот #LouisVuitton ✔️✔️✔️✔️✔️\n\nИдеальный статусный подарок 💄\n▪️13900₽\n\nКупить",
+   "text": "Блокнот #LouisVuitton ✔️✔️✔️✔️✔️\n\nИдеальный статусный подарок 💄\n▪️12500₽\n\nКупить",
    "struck": [],
    "media": [
     {
@@ -719,7 +719,9 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797782773918
+   "checkedAt": 1797782773918,
+   "group": "14162540020713850",
+   "caption_id": 3601
   },
   "3620": {
    "id": 3620,
@@ -2181,7 +2183,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797782163854
+   "checkedAt": 1797786408427
   },
   "5926": {
    "id": 5926,
@@ -2203,7 +2205,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797782162055
+   "checkedAt": 1797786407082
   },
   "6069": {
    "id": 6069,
@@ -2225,7 +2227,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797782161613,
+   "checkedAt": 1797786406450,
    "deleted": true
   },
   "6090": {
@@ -2248,7 +2250,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797782161479
+   "checkedAt": 1797786406261
   },
   "6097": {
    "id": 6097,
@@ -2270,7 +2272,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797782160989
+   "checkedAt": 1797786404078
   },
   "6115": {
    "id": 6115,
@@ -2290,7 +2292,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797782159351
+   "checkedAt": 1797786401226
   },
   "6129": {
    "id": 6129,
@@ -2314,7 +2316,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797782158995
+   "checkedAt": 1797786399377
   },
   "6133": {
    "id": 6133,
@@ -2338,7 +2340,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797782158666
+   "checkedAt": 1797786398967
   },
   "6137": {
    "id": 6137,
@@ -2362,7 +2364,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797782158186
+   "checkedAt": 1797786397298
   },
   "6189": {
    "id": 6189,
@@ -2386,7 +2388,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797782157900
+   "checkedAt": 1797786396778
   },
   "6205": {
    "id": 6205,
@@ -2408,7 +2410,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797782157483
+   "checkedAt": 1797786395647
   },
   "6231": {
    "id": 6231,
@@ -2430,7 +2432,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797782156959
+   "checkedAt": 1797786394175
   },
   "6239": {
    "id": 6239,
@@ -2452,7 +2454,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797782156510
+   "checkedAt": 1797786393204
   },
   "6249": {
    "id": 6249,
@@ -2466,7 +2468,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797782156092
+   "checkedAt": 1797786392332
   },
   "6278": {
    "id": 6278,
@@ -2488,7 +2490,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797782155897
+   "checkedAt": 1797786392091
   },
   "6292": {
    "id": 6292,
@@ -2502,7 +2504,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797782155395
+   "checkedAt": 1797786391528
   },
   "6295": {
    "id": 6295,
@@ -2516,7 +2518,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797782152693
+   "checkedAt": 1797786391177
   },
   "6296": {
    "id": 6296,
@@ -2538,7 +2540,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797782150106
+   "checkedAt": 1797786390129
   },
   "6323": {
    "id": 6323,
@@ -2560,7 +2562,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797782148254
+   "checkedAt": 1797786389653
   },
   "6347": {
    "id": 6347,
@@ -2582,7 +2584,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797782146962
+   "checkedAt": 1797786389024
   },
   "6365": {
    "id": 6365,
@@ -2593,7 +2595,7 @@
    ],
    "media": [],
    "source": "web-import",
-   "checkedAt": 1797781571503
+   "checkedAt": 1797786387555
   },
   "6411": {
    "id": 6411,
@@ -2607,7 +2609,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797781571266
+   "checkedAt": 1797786387333
   },
   "6490": {
    "id": 6490,
@@ -2629,7 +2631,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797781571047
+   "checkedAt": 1797786384667
   },
   "6498": {
    "id": 6498,
@@ -2651,7 +2653,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797781570754
+   "checkedAt": 1797786384299
   },
   "6577": {
    "id": 6577,
@@ -2673,7 +2675,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797781570446
+   "checkedAt": 1797786383777
   },
   "6594": {
    "id": 6594,
@@ -2695,7 +2697,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797781567604
+   "checkedAt": 1797786381214
   },
   "6607": {
    "id": 6607,
@@ -2717,7 +2719,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797781563045
+   "checkedAt": 1797786378374
   },
   "6612": {
    "id": 6612,
@@ -2739,7 +2741,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797781562732
+   "checkedAt": 1797786377695
   },
   "6623": {
    "id": 6623,
@@ -2761,7 +2763,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797781562180
+   "checkedAt": 1797786377318
   },
   "6638": {
    "id": 6638,
@@ -2783,7 +2785,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797781561672,
+   "checkedAt": 1797786376993,
    "deleted": true
   },
   "6670": {
@@ -2806,7 +2808,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797781561563
+   "checkedAt": 1797786375667
   },
   "6679": {
    "id": 6679,
@@ -2817,7 +2819,7 @@
    ],
    "media": [],
    "source": "web-import",
-   "checkedAt": 1797781556979
+   "checkedAt": 1797786373516
   },
   "6693": {
    "id": 6693,
@@ -2841,7 +2843,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797781554764
+   "checkedAt": 1797786372823
   },
   "6714": {
    "id": 6714,
@@ -2863,7 +2865,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797781554166
+   "checkedAt": 1797786372094
   },
   "6719": {
    "id": 6719,
@@ -2885,7 +2887,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797781553748
+   "checkedAt": 1797786371579
   },
   "6725": {
    "id": 6725,
@@ -2899,7 +2901,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797781552657
+   "checkedAt": 1797786371240
   },
   "6726": {
    "id": 6726,
@@ -2908,7 +2910,7 @@
    "struck": [],
    "media": [],
    "source": "web-import",
-   "checkedAt": 1797781552355,
+   "checkedAt": 1797786370538,
    "deleted": true
   },
   "6728": {
@@ -2931,7 +2933,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797781552013,
+   "checkedAt": 1797786369983,
    "deleted": true
   },
   "6731": {
@@ -2956,7 +2958,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797781551399
+   "checkedAt": 1797786368950
   },
   "6740": {
    "id": 6740,
@@ -2978,7 +2980,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797781550971
+   "checkedAt": 1797786365152
   },
   "6770": {
    "id": 6770,
@@ -3002,7 +3004,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797781550703
+   "checkedAt": 1797786364774
   },
   "6813": {
    "id": 6813,
@@ -6321,7 +6323,7 @@
    ],
    "group": "14343338987733618",
    "caption_id": 8330,
-   "checkedAt": 1797782158341,
+   "checkedAt": 1797786398558,
    "deleted": true
   },
   "8336": {
@@ -7128,7 +7130,7 @@
    ],
    "group": "14345592562962162",
    "caption_id": 8431,
-   "checkedAt": 1797781552137,
+   "checkedAt": 1797786370158,
    "deleted": true
   },
   "8435": {
@@ -7314,7 +7316,7 @@
    ],
    "group": "14349070596074066",
    "caption_id": 8454,
-   "checkedAt": 1797781565348,
+   "checkedAt": 1797786378537,
    "deleted": true
   },
   "8459": {
@@ -7593,7 +7595,7 @@
    ],
    "group": "14349666748941314",
    "caption_id": 8489,
-   "checkedAt": 1797781559637
+   "checkedAt": 1797786375249
   },
   "8491": {
    "id": 8491,
@@ -8639,7 +8641,7 @@
    ],
    "group": "14359262370407882",
    "caption_id": 8605,
-   "checkedAt": 1797781551902
+   "checkedAt": 1797786369820
   },
   "8612": {
    "id": 8612,
@@ -8723,7 +8725,7 @@
    ],
    "group": "14360216606657338",
    "caption_id": 8618,
-   "checkedAt": 1797781552244,
+   "checkedAt": 1797786370338,
    "deleted": true
   },
   "8623": {
@@ -9011,7 +9013,7 @@
    ],
    "group": "14365479293445178",
    "caption_id": 8652,
-   "checkedAt": 1797782150574
+   "checkedAt": 1797786390579
   },
   "8656": {
    "id": 8656,
@@ -9591,7 +9593,7 @@
    ],
    "group": "14370608486340938",
    "caption_id": 8715,
-   "checkedAt": 1797781567875,
+   "checkedAt": 1797786381892,
    "deleted": true
   },
   "8720": {
@@ -9639,7 +9641,7 @@
    ],
    "group": "14370608486340946",
    "caption_id": 8720,
-   "checkedAt": 1797781567717,
+   "checkedAt": 1797786381674,
    "deleted": true
   },
   "8726": {
@@ -9665,7 +9667,7 @@
    ],
    "group": "14371065458293434",
    "caption_id": 8726,
-   "checkedAt": 1797781555130
+   "checkedAt": 1797786373109
   },
   "8730": {
    "id": 8730,
@@ -9901,7 +9903,7 @@
    ],
    "group": "14373887411919402",
    "caption_id": 8751,
-   "checkedAt": 1797782163338
+   "checkedAt": 1797786408065
   },
   "8759": {
    "id": 8759,
@@ -10539,7 +10541,7 @@
    ],
    "group": "14376006859661834",
    "caption_id": 8829,
-   "checkedAt": 1797781554482
+   "checkedAt": 1797786372453
   },
   "8832": {
    "id": 8832,
@@ -10767,7 +10769,7 @@
    ],
    "group": "14376863800801906",
    "caption_id": 8856,
-   "checkedAt": 1797782162299
+   "checkedAt": 1797786407464
   },
   "8860": {
    "id": 8860,
@@ -11307,7 +11309,7 @@
    ],
    "group": "14382255296335610",
    "caption_id": 8923,
-   "checkedAt": 1797782145149
+   "checkedAt": 1797786388555
   },
   "8926": {
    "id": 8926,
@@ -11336,7 +11338,7 @@
    ],
    "group": "14382255296335618",
    "caption_id": 8926,
-   "checkedAt": 1797782144731
+   "checkedAt": 1797786388254
   },
   "8929": {
    "id": 8929,
@@ -11365,7 +11367,136 @@
    ],
    "group": "14382255296335626",
    "caption_id": 8929,
-   "checkedAt": 1797782144522
+   "checkedAt": 1797786387830
+  },
+  "8932": {
+   "id": 8932,
+   "date": "2026-12-20",
+   "text": "Блокнот #LouisVuitton ✔️✔️✔️✔️✔️\n\nИдеальный статусный подарок 💄\n▪️12500₽\n\nКупить",
+   "struck": [],
+   "media": [
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIOEWsoCovR3aq09XrP_qwF8dLxOaQSAAJ8DGsbP_0pSLLW4ppEb-x_AQADAgADeQADPQQ",
+     "msg_id": 8932,
+     "key": "8932_0"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIi5WsoCpRDSSVT6cdDIbbzkgABXt2wnwACfQxrGz_9KUiOBMObvESGWgEAAwIAA3kAAz0E",
+     "msg_id": 8933,
+     "key": "8932_1"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIi5msoCpTcVyClZgWngw8WbxEnZTz3AAJ-DGsbP_0pSL33x-h5dm4NAQADAgADeQADPQQ",
+     "msg_id": 8934,
+     "key": "8932_2"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIi52soCpRvNPqF1jnVK3M0tTNJpO0MAAJ_DGsbP_0pSKyQ6_CGfMs2AQADAgADeQADPQQ",
+     "msg_id": 8935,
+     "key": "8932_3"
+    }
+   ],
+   "group": "14382290085937634",
+   "caption_id": 8932,
+   "checkedAt": 1797786364351
+  },
+  "8936": {
+   "id": 8936,
+   "date": "2026-12-20",
+   "text": "Часы #JustCavalli 🕙\n✔️✔️✔️✔️✔️\n\n▪️16500₽\n\nКупить",
+   "struck": [],
+   "media": [
+    {
+     "type": "video",
+     "file_id": "BAACAgIAAyEFAASMTn9iAAIi6GsoCqrzRigKupdY7hkKhQpr1O-9AAI0pQACm3HgS_BVpWBvonXcPQQ",
+     "thumb": "AAMCAgADIQUABIxOf2IAAiLoaygKqvNGKAq6l1juGQqFCmvU770AAjSlAAKbceBL8FWlYG-iddwBAAdtAAM9BA",
+     "size": 7304043,
+     "msg_id": 8936,
+     "key": "8936_0"
+    },
+    {
+     "type": "video",
+     "file_id": "BAACAgIAAyEFAASMTn9iAAIi6WsoCqpjXfqPda1Uq0vfKrNcAvumAAI1pQACm3HgS2QuA_FzBdTQPQQ",
+     "thumb": "AAMCAgADIQUABIxOf2IAAiLpaygKqmNd-o91rVSrS98qs1wC-6YAAjWlAAKbceBLZC4D8XMF1NABAAdtAAM9BA",
+     "size": 4667025,
+     "msg_id": 8937,
+     "key": "8936_1"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIi6msoCqrs1DGFriEXYwYilf9gly0xAAI1HWsbm3HgS2zTy2i3cqKAAQADAgADeQADPQQ",
+     "msg_id": 8938,
+     "key": "8936_2"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIi62soCqo2wzitm7Yubo_FHqxnVQ5yAAI2HWsbm3HgS4aOylT2q4XLAQADAgADeQADPQQ",
+     "msg_id": 8939,
+     "key": "8936_3"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIi7GsoCqrOtc5_9Q14MHoV5c99Wa8KAAI4HWsbm3HgS4216M_twWGBAQADAgADeQADPQQ",
+     "msg_id": 8940,
+     "key": "8936_4"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIi7WsoCqqm3UJXkp1mD3mPaIKX9I5TAAI5HWsbm3HgS0zaZEMW1tEnAQADAgADeQADPQQ",
+     "msg_id": 8941,
+     "key": "8936_5"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIi7msoCqqbaTxReG0wipbaodYsjZFYAAI3HWsbm3HgS7xlLbEBeW-4AQADAgADeQADPQQ",
+     "msg_id": 8942,
+     "key": "8936_6"
+    }
+   ],
+   "group": "14382290258255650",
+   "caption_id": 8936,
+   "checkedAt": 1797786364042
+  },
+  "8943": {
+   "id": 8943,
+   "date": "2026-12-20",
+   "text": "Часы #Burker Diana Gold✨ \n✔️✔️✔️✔️✔️\n\nПоследние! 🔥\nБраслет в подарок 🎁\n🌟11500₽\n\nИдеально на подарок!\n\nКупить - @tatianamoseuro",
+   "struck": [],
+   "media": [
+    {
+     "type": "video",
+     "file_id": "BAACAgIAAyEFAASMTn9iAAIi72soCsQCBiYMHg4Co-UrA5dbP-xWAALWrgAC3uJoS2_tRtDbdYsoPQQ",
+     "thumb": "AAMCAgADIQUABIxOf2IAAiLvaygKxAIGJgweDgKj5SsDl1s_7FYAAtauAALe4mhLb-1G0Nt1iygBAAdtAAM9BA",
+     "size": 3822766,
+     "msg_id": 8943,
+     "key": "8943_0"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIi8GsoCsQqCW31pqtMoEFcoi0AAT7W3QACqx9rG97iaEtDDJPYXwjJPwEAAwIAA3kAAz0E",
+     "msg_id": 8944,
+     "key": "8943_1"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIi8WsoCsSZwiAZ0g950PXce8yx-o4cAAKsH2sb3uJoS2h18mIZE8zdAQADAgADeQADPQQ",
+     "msg_id": 8945,
+     "key": "8943_2"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIi8msoCsSEmN7HgYlP8HPT9sA8HLlWAAKtH2sb3uJoS1upNp9FlD8BAQADAgADeAADPQQ",
+     "msg_id": 8946,
+     "key": "8943_3"
+    }
+   ],
+   "group": "14382290468813058",
+   "caption_id": 8943,
+   "checkedAt": 1797786363728
   }
  },
  "groups": {
@@ -16445,6 +16576,139 @@
    ],
    "date": "2026-12-20",
    "caption_id": 8929
+  },
+  "14162540020713850": {
+   "ids": [
+    3601
+   ],
+   "historical": 3601,
+   "date": "2026-02-05"
+  },
+  "14382290085937634": {
+   "ids": [
+    8932,
+    8933,
+    8934,
+    8935
+   ],
+   "text": "Блокнот #LouisVuitton ✔️✔️✔️✔️✔️\n\nИдеальный статусный подарок 💄\n▪️12500₽\n\nКупить",
+   "struck": [],
+   "media": [
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIOEWsoCovR3aq09XrP_qwF8dLxOaQSAAJ8DGsbP_0pSLLW4ppEb-x_AQADAgADeQADPQQ",
+     "msg_id": 8932
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIi5WsoCpRDSSVT6cdDIbbzkgABXt2wnwACfQxrGz_9KUiOBMObvESGWgEAAwIAA3kAAz0E",
+     "msg_id": 8933
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIi5msoCpTcVyClZgWngw8WbxEnZTz3AAJ-DGsbP_0pSL33x-h5dm4NAQADAgADeQADPQQ",
+     "msg_id": 8934
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIi52soCpRvNPqF1jnVK3M0tTNJpO0MAAJ_DGsbP_0pSKyQ6_CGfMs2AQADAgADeQADPQQ",
+     "msg_id": 8935
+    }
+   ],
+   "date": "2026-12-20",
+   "caption_id": 8932
+  },
+  "14382290258255650": {
+   "ids": [
+    8936,
+    8937,
+    8938,
+    8939,
+    8940,
+    8941,
+    8942
+   ],
+   "text": "Часы #JustCavalli 🕙\n✔️✔️✔️✔️✔️\n\n▪️16500₽\n\nКупить",
+   "struck": [],
+   "media": [
+    {
+     "type": "video",
+     "file_id": "BAACAgIAAyEFAASMTn9iAAIi6GsoCqrzRigKupdY7hkKhQpr1O-9AAI0pQACm3HgS_BVpWBvonXcPQQ",
+     "thumb": "AAMCAgADIQUABIxOf2IAAiLoaygKqvNGKAq6l1juGQqFCmvU770AAjSlAAKbceBL8FWlYG-iddwBAAdtAAM9BA",
+     "size": 7304043,
+     "msg_id": 8936
+    },
+    {
+     "type": "video",
+     "file_id": "BAACAgIAAyEFAASMTn9iAAIi6WsoCqpjXfqPda1Uq0vfKrNcAvumAAI1pQACm3HgS2QuA_FzBdTQPQQ",
+     "thumb": "AAMCAgADIQUABIxOf2IAAiLpaygKqmNd-o91rVSrS98qs1wC-6YAAjWlAAKbceBLZC4D8XMF1NABAAdtAAM9BA",
+     "size": 4667025,
+     "msg_id": 8937
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIi6msoCqrs1DGFriEXYwYilf9gly0xAAI1HWsbm3HgS2zTy2i3cqKAAQADAgADeQADPQQ",
+     "msg_id": 8938
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIi62soCqo2wzitm7Yubo_FHqxnVQ5yAAI2HWsbm3HgS4aOylT2q4XLAQADAgADeQADPQQ",
+     "msg_id": 8939
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIi7GsoCqrOtc5_9Q14MHoV5c99Wa8KAAI4HWsbm3HgS4216M_twWGBAQADAgADeQADPQQ",
+     "msg_id": 8940
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIi7WsoCqqm3UJXkp1mD3mPaIKX9I5TAAI5HWsbm3HgS0zaZEMW1tEnAQADAgADeQADPQQ",
+     "msg_id": 8941
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIi7msoCqqbaTxReG0wipbaodYsjZFYAAI3HWsbm3HgS7xlLbEBeW-4AQADAgADeQADPQQ",
+     "msg_id": 8942
+    }
+   ],
+   "date": "2026-12-20",
+   "caption_id": 8936
+  },
+  "14382290468813058": {
+   "ids": [
+    8943,
+    8944,
+    8945,
+    8946
+   ],
+   "text": "Часы #Burker Diana Gold✨ \n✔️✔️✔️✔️✔️\n\nПоследние! 🔥\nБраслет в подарок 🎁\n🌟11500₽\n\nИдеально на подарок!\n\nКупить - @tatianamoseuro",
+   "struck": [],
+   "media": [
+    {
+     "type": "video",
+     "file_id": "BAACAgIAAyEFAASMTn9iAAIi72soCsQCBiYMHg4Co-UrA5dbP-xWAALWrgAC3uJoS2_tRtDbdYsoPQQ",
+     "thumb": "AAMCAgADIQUABIxOf2IAAiLvaygKxAIGJgweDgKj5SsDl1s_7FYAAtauAALe4mhLb-1G0Nt1iygBAAdtAAM9BA",
+     "size": 3822766,
+     "msg_id": 8943
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIi8GsoCsQqCW31pqtMoEFcoi0AAT7W3QACqx9rG97iaEtDDJPYXwjJPwEAAwIAA3kAAz0E",
+     "msg_id": 8944
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIi8WsoCsSZwiAZ0g950PXce8yx-o4cAAKsH2sb3uJoS2h18mIZE8zdAQADAgADeQADPQQ",
+     "msg_id": 8945
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIi8msoCsSEmN7HgYlP8HPT9sA8HLlWAAKtH2sb3uJoS1upNp9FlD8BAQADAgADeAADPQQ",
+     "msg_id": 8946
+    }
+   ],
+   "date": "2026-12-20",
+   "caption_id": 8943
   }
  },
  "drafts": {},
