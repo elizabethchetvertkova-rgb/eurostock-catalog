@@ -1,5 +1,5 @@
 {
- "offset": 789490909,
+ "offset": 789490911,
  "posts": {
   "206": {
    "id": 206,
@@ -175,7 +175,7 @@
    ],
    "group": "13961443997483026",
    "caption_id": 573,
-   "checkedAt": 1797788754457,
+   "checkedAt": 1797792983151,
    "deleted": true
   },
   "948": {
@@ -4593,7 +4593,7 @@
    ],
    "group": "14305369095718082",
    "caption_id": 7660,
-   "checkedAt": 1797788754115,
+   "checkedAt": 1797792982908,
    "deleted": true
   },
   "7665": {
@@ -4697,7 +4697,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797788756442,
+   "checkedAt": 1797792990977,
    "deleted": true
   },
   "7697": {
@@ -4720,7 +4720,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797788756038
+   "checkedAt": 1797792989297
   },
   "7702": {
    "id": 7702,
@@ -4729,7 +4729,7 @@
    "struck": [],
    "media": [],
    "source": "web-import",
-   "checkedAt": 1797788755623
+   "checkedAt": 1797792986812
   },
   "7704": {
    "id": 7704,
@@ -4751,7 +4751,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797788755251
+   "checkedAt": 1797792986123
   },
   "7707": {
    "id": 7707,
@@ -4773,7 +4773,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797788754870
+   "checkedAt": 1797792983584
   },
   "7750": {
    "id": 7750,
@@ -4795,7 +4795,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797788753432,
+   "checkedAt": 1797792981598,
    "deleted": true
   },
   "7755": {
@@ -4814,7 +4814,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797788753237,
+   "checkedAt": 1797792980634,
    "deleted": true
   },
   "7758": {
@@ -4829,7 +4829,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797788752893,
+   "checkedAt": 1797792980504,
    "deleted": true
   },
   "7761": {
@@ -4848,7 +4848,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797788752001,
+   "checkedAt": 1797792980222,
    "deleted": true
   },
   "7764": {
@@ -4871,7 +4871,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797788751637,
+   "checkedAt": 1797792979954,
    "deleted": true
   },
   "7768": {
@@ -4894,7 +4894,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797788751451
+   "checkedAt": 1797792977143
   },
   "7777": {
    "id": 7777,
@@ -4916,7 +4916,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797788750993
+   "checkedAt": 1797792976735
   },
   "7819": {
    "id": 7819,
@@ -4934,7 +4934,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797788750599,
+   "checkedAt": 1797792976260,
    "deleted": true
   },
   "7827": {
@@ -4957,7 +4957,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797788750424
+   "checkedAt": 1797792976130
   },
   "7843": {
    "id": 7843,
@@ -4975,7 +4975,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797788749561,
+   "checkedAt": 1797792974820,
    "deleted": true
   },
   "7848": {
@@ -4994,7 +4994,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797788749385
+   "checkedAt": 1797792974676
   },
   "7865": {
    "id": 7865,
@@ -5016,7 +5016,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797788748946,
+   "checkedAt": 1797792974208,
    "deleted": true
   },
   "7875": {
@@ -5055,7 +5055,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797788748762
+   "checkedAt": 1797792970735
   },
   "7882": {
    "id": 7882,
@@ -5064,7 +5064,7 @@
    "struck": [],
    "media": [],
    "source": "web-import",
-   "checkedAt": 1797788748201
+   "checkedAt": 1797792970397
   },
   "7889": {
    "id": 7889,
@@ -5086,7 +5086,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797788747710
+   "checkedAt": 1797792970020
   },
   "7906": {
    "id": 7906,
@@ -5104,7 +5104,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797788167712
+   "checkedAt": 1797792963245
   },
   "7908": {
    "id": 7908,
@@ -5126,7 +5126,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797788166502
+   "checkedAt": 1797792962383
   },
   "7917": {
    "id": 7917,
@@ -5148,7 +5148,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797788165216
+   "checkedAt": 1797792962023
   },
   "7923": {
    "id": 7923,
@@ -5198,7 +5198,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797788164767,
+   "checkedAt": 1797792960112,
    "group": "14319333142614634",
    "caption_id": 7927,
    "deleted": true
@@ -5223,7 +5223,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797788164661
+   "checkedAt": 1797792959976
   },
   "7941": {
    "id": 7941,
@@ -5245,7 +5245,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797788164072
+   "checkedAt": 1797792959009
   },
   "7946": {
    "id": 7946,
@@ -5267,7 +5267,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797788163235
+   "checkedAt": 1797792958487
   },
   "7992": {
    "id": 7992,
@@ -5281,7 +5281,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797788162889
+   "checkedAt": 1797792955919
   },
   "8019": {
    "id": 8019,
@@ -5299,7 +5299,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797788161123
+   "checkedAt": 1797792953058
   },
   "8023": {
    "id": 8023,
@@ -5321,7 +5321,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797788160595,
+   "checkedAt": 1797792952754,
    "deleted": true
   },
   "8028": {
@@ -5344,7 +5344,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797788160499,
+   "checkedAt": 1797792951729,
    "deleted": true
   },
   "8033": {
@@ -5354,7 +5354,7 @@
    "struck": [],
    "media": [],
    "source": "web-import",
-   "checkedAt": 1797788160089,
+   "checkedAt": 1797792951511,
    "deleted": true
   },
   "8041": {
@@ -5377,7 +5377,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797788159976,
+   "checkedAt": 1797792951372,
    "deleted": true
   },
   "8046": {
@@ -5402,7 +5402,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797788159863,
+   "checkedAt": 1797792949115,
    "deleted": true
   },
   "8051": {
@@ -5417,7 +5417,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797788159531
+   "checkedAt": 1797792948714
   },
   "8052": {
    "id": 8052,
@@ -5441,7 +5441,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797788159321,
+   "checkedAt": 1797792948473,
    "deleted": true
   },
   "8067": {
@@ -5464,7 +5464,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797788159222
+   "checkedAt": 1797792947811
   },
   "8092": {
    "id": 8092,
@@ -5494,7 +5494,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797788156424,
+   "checkedAt": 1797792946295,
    "group": "14327749700613602",
    "caption_id": 8092,
    "deleted": true
@@ -5519,7 +5519,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797788156220,
+   "checkedAt": 1797792945846,
    "deleted": true
   },
   "8111": {
@@ -5558,7 +5558,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797788156119
+   "checkedAt": 1797792944391
   },
   "8126": {
    "id": 8126,
@@ -5580,7 +5580,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797788155149,
+   "checkedAt": 1797792944057,
    "deleted": true
   },
   "8134": {
@@ -5603,7 +5603,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797788155051
+   "checkedAt": 1797792943418
   },
   "8141": {
    "id": 8141,
@@ -5625,7 +5625,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797788152065
+   "checkedAt": 1797792941565
   },
   "8147": {
    "id": 8147,
@@ -5658,7 +5658,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797788151605,
+   "checkedAt": 1797792940483,
    "group": "14330919863532690",
    "caption_id": 8147
   },
@@ -5682,7 +5682,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797788151271,
+   "checkedAt": 1797792939782,
    "deleted": true
   },
   "8157": {
@@ -5705,7 +5705,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797788151066
+   "checkedAt": 1797792939214
   },
   "8165": {
    "id": 8165,
@@ -6024,7 +6024,7 @@
    ],
    "group": "14335910927961106",
    "caption_id": 8251,
-   "checkedAt": 1797788752699,
+   "checkedAt": 1797792980366,
    "deleted": true
   },
   "8253": {
@@ -6423,7 +6423,7 @@
    ],
    "group": "14343341944830754",
    "caption_id": 8343,
-   "checkedAt": 1797788162326,
+   "checkedAt": 1797792953188,
    "deleted": true
   },
   "8351": {
@@ -7382,7 +7382,7 @@
    ],
    "group": "14349071454385466",
    "caption_id": 8459,
-   "checkedAt": 1797788151174,
+   "checkedAt": 1797792939351,
    "deleted": true
   },
   "8467": {
@@ -7467,7 +7467,7 @@
    ],
    "group": "14349073333515394",
    "caption_id": 8472,
-   "checkedAt": 1797788751821,
+   "checkedAt": 1797792980091,
    "deleted": true
   },
   "8476": {
@@ -7698,7 +7698,7 @@
    ],
    "group": "14349731147694226",
    "caption_id": 8496,
-   "checkedAt": 1797788167929,
+   "checkedAt": 1797792967028,
    "deleted": true
   },
   "8504": {
@@ -7929,7 +7929,7 @@
    ],
    "group": "14355270761909962",
    "caption_id": 8529,
-   "checkedAt": 1797788159762,
+   "checkedAt": 1797792948984,
    "deleted": true
   },
   "8532": {
@@ -8005,7 +8005,7 @@
    ],
    "group": "14355278857389578",
    "caption_id": 8537,
-   "checkedAt": 1797788159654,
+   "checkedAt": 1797792948848,
    "deleted": true
   },
   "8541": {
@@ -8902,7 +8902,7 @@
    ],
    "group": "14362758500327170",
    "caption_id": 8638,
-   "checkedAt": 1797788167812,
+   "checkedAt": 1797792966883,
    "deleted": true
   },
   "8643": {
@@ -9263,7 +9263,7 @@
    ],
    "group": "14369657816970634",
    "caption_id": 8679,
-   "checkedAt": 1797788747265,
+   "checkedAt": 1797792969605,
    "deleted": true
   },
   "8683": {
@@ -9731,7 +9731,7 @@
    ],
    "group": "14373886886781930",
    "caption_id": 8731,
-   "checkedAt": 1797788766322
+   "checkedAt": 1797792936423
   },
   "8738": {
    "id": 8738,
@@ -9903,7 +9903,7 @@
    ],
    "group": "14373887411919402",
    "caption_id": 8751,
-   "checkedAt": 1797790565985
+   "checkedAt": 1797792935957
   },
   "8759": {
    "id": 8759,
@@ -10058,7 +10058,7 @@
    ],
    "group": "14373888922452754",
    "caption_id": 8771,
-   "checkedAt": 1797788167478
+   "checkedAt": 1797792962799
   },
   "8777": {
    "id": 8777,
@@ -16718,133 +16718,9 @@
   "3195": "skip"
  },
  "digestCommandsSet": true,
- "digestOffset": 383323951,
+ "digestOffset": 383323980,
  "feed": {
   "items": {
-   "75517": {
-    "id": 75517,
-    "url": "https://t.me/eurostockmoscow/75517",
-    "date": 1796582185,
-    "text": "Смотрим шикарные горнолыжные костюмы от #Oysho 🧤\n\nСмотреть на сайте: https://www.oysho.com/es/en/",
-    "photos": [
-     "AgACAgIAAyEFAASRzT39AAEBJv1rFaspLmkC6LUw-IDXW6dLQruPUAACCCprG8yrsUhXWlyL2jMlsQEAAwIAA3cAAz0E",
-     "AgACAgIAAyEFAASRzT39AAEBJv5rFasp856xuapeqR7mTCtTL6MalAACQSdrG1QVqEjZJe2YmjGVCQEAAwIAA3cAAz0E",
-     "AgACAgIAAyEFAASRzT39AAEBJv9rFaspyOUnHvU3v6k1cYLDKJMQ1AAC6CprG1QVoEi-asrmoRQzNwEAAwIAA3cAAz0E",
-     "AgACAgIAAyEFAASRzT39AAEBJwABaxWrKQO74A4e-Xu2mWxBLLA-WgYAAvMqaxtUFaBIl1Misuy-2ywBAAMCAAN3AAM9BA"
-    ],
-    "videos": [],
-    "hashtagBrand": true,
-    "textId": 75517
-   },
-   "75521": {
-    "id": 75521,
-    "url": "https://t.me/eurostockmoscow/75521",
-    "date": 1796582325,
-    "text": "Утепляемся с #Oysho 🧤\n\n▪️26000₽\n\nЗаказать: \n🔔 @tatianamoseuro и @tunesheva",
-    "photos": [
-     "AgACAgIAAyEFAASRzT39AAEBJv9rFaspyOUnHvU3v6k1cYLDKJMQ1AAC6CprG1QVoEi-asrmoRQzNwEAAwIAA3cAAz0E",
-     "AgACAgIAAyEFAASRzT39AAEBJwNrFau1FWjyhEcFlQrYM8KtWtbc-wAC6SprG1QVoEhZE-ADkod0TQEAAwIAA3cAAz0E",
-     "AgACAgIAAyEFAASRzT39AAEBJwRrFau1rR2ODYH5pZCBgvxmw8hTqAAC6iprG1QVoEjDlLyppRgFdwEAAwIAA3cAAz0E",
-     "AgACAgIAAyEFAASRzT39AAEBJwVrFau1pQVNZAABIncqVW2z7leeyNMAAuwqaxtUFaBIklNntv5bo3YBAAMCAAN3AAM9BA",
-     "AgACAgIAAyEFAASRzT39AAEBJwZrFau1MgfsNWw6BobyXQu6P3JiBQAC7SprG1QVoEhgqh0TY1gQ4wEAAwIAA3cAAz0E"
-    ],
-    "videos": [
-     "BAACAgIAAyEFAASRzT39AAEBJwFrFau1FUFVzMtZBGjppNlMRXyGKgAChLMAAlQVoEij1dUXjPHGDD0E"
-    ],
-    "hashtagBrand": true,
-    "textId": 75521
-   },
-   "75527": {
-    "id": 75527,
-    "url": "https://t.me/eurostockmoscow/75527",
-    "date": 1796582325,
-    "text": "Утепляемся с #Oysho 🧤\n\n▪️26000₽\n\nЗаказать: \n🔔 @tatianamoseuro и @tunesheva",
-    "photos": [
-     "AgACAgIAAyEFAASRzT39AAEBJwABaxWrKQO74A4e-Xu2mWxBLLA-WgYAAvMqaxtUFaBIl1Misuy-2ywBAAMCAAN3AAM9BA",
-     "AgACAgIAAyEFAASRzT39AAEBJwlrFau11_ckMFZm3KOpsjQ4jF4bqAAC9CprG1QVoEiVDZTiFpBcIAEAAwIAA3cAAz0E",
-     "AgACAgIAAyEFAASRzT39AAEBJwprFau16WYAAT_wd_drbbojDhl_zN8AAvUqaxtUFaBIcs4TUXtLZo0BAAMCAAN3AAM9BA",
-     "AgACAgIAAyEFAASRzT39AAEBJwtrFau1hZfd7efPlR8JxzKaHmGajQAC9iprG1QVoEjSsrUCjKllewEAAwIAA3cAAz0E",
-     "AgACAgIAAyEFAASRzT39AAEBJwxrFau1Ac-C1ovGWaj4jI_1LmjOnAAC9yprG1QVoEgp7uO76eZ2GQEAAwIAA3cAAz0E"
-    ],
-    "videos": [
-     "BAACAgIAAyEFAASRzT39AAEBJwdrFau1c57yEuH5_MF2fVEvNYObnQACjrMAAlQVoEgNhOCvppB0gz0E"
-    ],
-    "hashtagBrand": true,
-    "textId": 75527
-   },
-   "75533": {
-    "id": 75533,
-    "url": "https://t.me/eurostockmoscow/75533",
-    "date": 1796582325,
-    "text": "Утепляемся с #Oysho 🧤\n\nЗаказать: \n🔔 @tatianamoseuro и @tunesheva",
-    "photos": [
-     "AgACAgIAAyEFAASRzT39AAEBJw1rFau1LYN2QwkrLREdRnl1Qve8BQAC-CprG1QVoEj021HvP8FiRwEAAwIAA3cAAz0E"
-    ],
-    "videos": [
-     "BAACAgIAAyEFAASRzT39AAEBJw5rFau1YdYqulYYiYwQiDSL-yVu5gACj7MAAlQVoEjjwqFH74K86D0E",
-     "BAACAgIAAyEFAASRzT39AAEBJw9rFau1O5SCj8Y4eBfB7Dh5Kx-dnAACkLMAAlQVoEgoilDMAj0O-T0E"
-    ],
-    "hashtagBrand": true,
-    "textId": 75533
-   },
-   "75536": {
-    "id": 75536,
-    "url": "https://t.me/eurostockmoscow/75536",
-    "date": 1796582326,
-    "text": "Утепляемся с #Oysho 🧤\n\n▪️куртка 24000₽\n▪️штаны 14400₽\n\nЗаказать: \n🔔 @tatianamoseuro и @tunesheva",
-    "photos": [
-     "AgACAgIAAyEFAASRzT39AAEBJv5rFasp856xuapeqR7mTCtTL6MalAACQSdrG1QVqEjZJe2YmjGVCQEAAwIAA3cAAz0E",
-     "AgACAgIAAyEFAASRzT39AAEBJxJrFau1X7BNZrgwlYMKkouU4_aDwgACQidrG1QVqEhDai8Et6USygEAAwIAA3cAAz0E",
-     "AgACAgIAAyEFAASRzT39AAEBJxNrFau17e7OKqDAKN8w7oQ-VXPywwACRydrG1QVqEjRJPe1fhmCAAEBAAMCAAN3AAM9BA",
-     "AgACAgIAAyEFAASRzT39AAEBJxRrFau1niYTjAGNsl5mPK3SeNwaTwACQydrG1QVqEiiicWH3GsgIgEAAwIAA3cAAz0E",
-     "AgACAgIAAyEFAASRzT39AAEBJxVrFau1K0XekDmPg32TDMdZfjXDyAACRCdrG1QVqEgZmRsUJ1P7dwEAAwIAA3cAAz0E",
-     "AgACAgIAAyEFAASRzT39AAEBJxZrFau1pZ_zUhZL7jgU6Lidogl9LgACRSdrG1QVqEgNj2qms9y2fgEAAwIAA3cAAz0E",
-     "AgACAgIAAyEFAASRzT39AAEBJxdrFau1pqtHv4QzKU8O0hQH7ge1swACRidrG1QVqEiFSNqRVwFbNAEAAwIAA3cAAz0E"
-    ],
-    "videos": [
-     "BAACAgIAAyEFAASRzT39AAEBJxBrFau1x8TkBKljQASsgDzxWqAlUQACEbUAAlQVqEhjuxw330tkYj0E"
-    ],
-    "hashtagBrand": true,
-    "textId": 75536
-   },
-   "75544": {
-    "id": 75544,
-    "url": "https://t.me/eurostockmoscow/75544",
-    "date": 1796582326,
-    "text": "Утепляемся с #Oysho 🧤\n\n▪️куртка 24000₽\n▪️штаны 12800₽\n\nЗаказать: \n🔔 @tatianamoseuro и @tunesheva",
-    "photos": [
-     "AgACAgIAAyEFAASRzT39AAEBJxlrFau1oghayMQcRbCdGu1qSZFG6wACSCdrG1QVqEjEouv7sgABOvcBAAMCAAN3AAM9BA",
-     "AgACAgIAAyEFAASRzT39AAEBJxprFau15GHCphmL-vXAZVIZOC-Q7gACSSdrG1QVqEjFq7UEJguUvQEAAwIAA3cAAz0E",
-     "AgACAgIAAyEFAASRzT39AAEBJxtrFau1qtrUYmexk7kw3g654OOxJwACSidrG1QVqEjV2exsx2fmGQEAAwIAA3cAAz0E",
-     "AgACAgIAAyEFAASRzT39AAEBJxxrFau1FFPL1RKKOWL8WPJ6YWniLAACSydrG1QVqEhnyPcktRQBqwEAAwIAA3cAAz0E",
-     "AgACAgIAAyEFAASRzT39AAEBJx1rFau1Rg-_R9_BOBj1BvyJmGB0dgACTCdrG1QVqEixiaIyRqOjpAEAAwIAA3cAAz0E",
-     "AgACAgIAAyEFAASRzT39AAEBJx5rFau1kf-6CFOu9gvRn6XG_QL0MwACTSdrG1QVqEgbeYnF1-7R4QEAAwIAA3cAAz0E"
-    ],
-    "videos": [
-     "BAACAgIAAyEFAASRzT39AAEBJxhrFau1qpv9PZWotjcrr5x2mgI16gACFrUAAlQVqEg9IPRqsmvFjz0E"
-    ],
-    "hashtagBrand": true,
-    "textId": 75544
-   },
-   "75551": {
-    "id": 75551,
-    "url": "https://t.me/eurostockmoscow/75551",
-    "date": 1796582327,
-    "text": "Утепляемся с #Oysho 🧤\n\n▪️куртка 19500₽\n▪️штаны 12800₽\n\nЗаказать: \n🔔 @tatianamoseuro и @tunesheva",
-    "photos": [
-     "AgACAgIAAyEFAASRzT39AAEBJyBrFau1ghoFtGS1aKrEr5LW-5V_HQACUSdrG1QVqEg_5AUvrG0AAVQBAAMCAAN3AAM9BA",
-     "AgACAgIAAyEFAASRzT39AAEBJv1rFaspLmkC6LUw-IDXW6dLQruPUAACCCprG8yrsUhXWlyL2jMlsQEAAwIAA3cAAz0E",
-     "AgACAgIAAyEFAASRzT39AAEBJyJrFau1PtLNEjKIG0zgBgGkZvhlugACUidrG1QVqEhJ3KJ9pWwiJQEAAwIAA3cAAz0E",
-     "AgACAgIAAyEFAASRzT39AAEBJyNrFau1XyTU4hQMl-7UONf4kQQb3wACVCdrG1QVqEjb3y9vAfUiYgEAAwIAA3cAAz0E",
-     "AgACAgIAAyEFAASRzT39AAEBJyRrFau1ZWHmLF8Y-Qp7rQkm4cQ4JgACVSdrG1QVqEiGsugtMtirJAEAAwIAA3cAAz0E",
-     "AgACAgIAAyEFAASRzT39AAEBJyVrFau1vMNATcSLAAESe9tkK6d4ZXgAAlYnaxtUFahICRDCcNtVCsUBAAMCAAN3AAM9BA"
-    ],
-    "videos": [
-     "BAACAgIAAyEFAASRzT39AAEBJx9rFau1l0OoPlD3zipCDiCt48NSUwACJLUAAlQVqEgewmpv21_7OT0E"
-    ],
-    "hashtagBrand": true,
-    "textId": 75551
-   },
    "75562": {
     "id": 75562,
     "url": "https://t.me/eurostockmoscow/75562",
@@ -26134,16 +26010,104 @@
     "videos": [],
     "hashtagBrand": true,
     "textId": 77965
+   },
+   "77971": {
+    "id": 77971,
+    "url": "https://t.me/eurostockmoscow/77971",
+    "date": 1797791765,
+    "text": "Чёрная пятница в #MassimoDutti закончилась, но мы успели ухватить для вас некоторые позиции со скидкой🤍\n\nВЫКУПЛЕНО! Скоро будет в Москве! \nРазмеры: S\n▪️28500₽ вместо 33500₽\n\nЗабронировать - @tatianamoseuro",
+    "photos": [
+     "AgACAgIAAyEFAASRzT39AAEBMJNrKCAVA6Lp3d89pi5GG9_pDGLXKQACwCtrG71rQUlPWc1G15IVNAEAAwIAA3kAAz0E",
+     "AgACAgIAAyEFAASRzT39AAEBMJRrKCAVcTK7EOozEr62GZg1BJ5hugACwStrG71rQUloLopAv-qIOQEAAwIAA3kAAz0E",
+     "AgACAgIAAyEFAASRzT39AAEBMJVrKCAV1bpH_g6h9j10dDTTHjgD7AACwitrG71rQUlmpxpJZ166AAEBAAMCAAN5AAM9BA",
+     "AgACAgIAAyEFAASRzT39AAEBMJZrKCAVAZDdieCpgBxfMjqYJ0AZDwACwytrG71rQUlENUANJ1DHcwEAAwIAA3kAAz0E",
+     "AgACAgIAAyEFAASRzT39AAEBMJdrKCAVUeGwL56-xhY5Qu2ZzMjbRgACxCtrG71rQUnrbSwubjbuuAEAAwIAA3kAAz0E"
+    ],
+    "videos": [],
+    "hashtagBrand": true,
+    "textId": 77971
+   },
+   "77976": {
+    "id": 77976,
+    "url": "https://t.me/eurostockmoscow/77976",
+    "date": 1797791843,
+    "text": "Чёрная пятница в #MassimoDutti закончилась, но мы успели ухватить для вас некоторые позиции со скидкой🤍\n\nВЫКУПЛЕНО! Скоро будет в Москве! \nРазмеры: S, M\n▪️28500₽ вместо 33500₽\n\nЗабронировать - @tatianamoseuro",
+    "photos": [
+     "AgACAgIAAyEFAASRzT39AAEBMJhrKCBjJMNLPkxM5CAbDR-1YRfClgACxitrG71rQUnPLZeTzf7I1QEAAwIAA3kAAz0E",
+     "AgACAgIAAyEFAASRzT39AAEBMJlrKCBjZSLEwtwBuOUYedDdhROKkwACxytrG71rQUmqMrcHuFnk0gEAAwIAA3kAAz0E",
+     "AgACAgIAAyEFAASRzT39AAEBMJprKCBjdf9DSaHfTxP8ex1bd_tnJgACyCtrG71rQUlo0EXFkVMdVQEAAwIAA3kAAz0E",
+     "AgACAgIAAyEFAASRzT39AAEBMJtrKCBjiaxIf6a5emJlI6l3-z2CyAACyStrG71rQUni7Zau-MVLeAEAAwIAA3kAAz0E",
+     "AgACAgIAAyEFAASRzT39AAEBMJxrKCBjRxjbCtMN_zUDKdTuRfZpiwACyitrG71rQUl07T83MLa_6AEAAwIAA3kAAz0E"
+    ],
+    "videos": [],
+    "hashtagBrand": true,
+    "textId": 77976
+   },
+   "77981": {
+    "id": 77981,
+    "url": "https://t.me/eurostockmoscow/77981",
+    "date": 1797791957,
+    "text": "Чёрная пятница в #MassimoDutti закончилась, но мы успели ухватить для вас некоторые позиции со скидкой🤍\n\nВЫКУПЛЕНО! Скоро будет в Москве! \nРазмеры: S\n▪️10500₽ вместо 12900₽\n\nЗабронировать - @tatianamoseuro",
+    "photos": [
+     "AgACAgIAAyEFAASRzT39AAEBMJ1rKCDVcjOa5YNq4txgVecOcflpbQAC0StrG71rQUnCkIT27MotXgEAAwIAA3kAAz0E",
+     "AgACAgIAAyEFAASRzT39AAEBMJ5rKCDVAsbJOoo7-ooxZlBAYELnNgAC0itrG71rQUkMlZJbsQKhwAEAAwIAA3kAAz0E",
+     "AgACAgIAAyEFAASRzT39AAEBMJ9rKCDVkth6ESoGAAHM2-o0FCJl_O4AAtMraxu9a0FJzVS5GD6blIoBAAMCAAN5AAM9BA",
+     "AgACAgIAAyEFAASRzT39AAEBMKBrKCDVKzm9pQhnhOcQ-WMR0QFy_wAC1CtrG71rQUkkxbJ3KUkiowEAAwIAA3kAAz0E",
+     "AgACAgIAAyEFAASRzT39AAEBMKFrKCDV2LbGS9gDCN_CfcKP9vuMvQAC1StrG71rQUlcjiCe1Et9_AEAAwIAA3kAAz0E"
+    ],
+    "videos": [],
+    "hashtagBrand": true,
+    "textId": 77981
+   },
+   "77986": {
+    "id": 77986,
+    "url": "https://t.me/eurostockmoscow/77986",
+    "date": 1797792137,
+    "text": "Чёрная пятница в #MassimoDutti закончилась, но мы успели ухватить для вас некоторые позиции со скидкой🤍\n\nВЫКУПЛЕНО! Скоро будет в Москве! \nСостав: 100% кашемир\n▪️7000₽ вместо 9900₽\n\nЗабронировать - @tatianamoseuro",
+    "photos": [
+     "AgACAgIAAyEFAASRzT39AAEBMJFrKB9jpoL0DSYsbgi3OUXlyXyFQwACuytrG71rQUlSxelafzMvewEAAwIAA3kAAz0E",
+     "AgACAgIAAyEFAASRzT39AAEBMJBrKB9jSyDgq1C35JmgozSlYUvfZQACuStrG71rQUn65kelib0V2QEAAwIAA3kAAz0E",
+     "AgACAgIAAyEFAASRzT39AAEBMJJrKB9j8mlWbh1FFYxYePFuD-QwCAACvCtrG71rQUn4t3ycjURA4AEAAwIAA3kAAz0E"
+    ],
+    "videos": [],
+    "hashtagBrand": true,
+    "textId": 77986
+   },
+   "77989": {
+    "id": 77989,
+    "url": "https://t.me/eurostockmoscow/77989",
+    "date": 1797792200,
+    "text": "Чёрная пятница в #MassimoDutti закончилась, но мы успели ухватить для вас некоторые позиции со скидкой🤍\n\nВЫКУПЛЕНО! Скоро будет в Москве! \nСостав: 100% кашемир\n▪️набор 14000₽ вместо 19900₽\n\nЗабронировать - @tatianamoseuro",
+    "photos": [
+     "AgACAgIAAyEFAASRzT39AAEBMI1rKB9jWZnME0lt6lE4mgpZZUAb8gACtitrG71rQUmx9Y6iXxzHgAEAAwIAA3kAAz0E",
+     "AgACAgIAAyEFAASRzT39AAEBMKZrKCHINBpiyEowQ4WdIAT_dg7tSgAC2CtrG71rQUmJuXYXISOB6wEAAwIAA3kAAz0E",
+     "AgACAgIAAyEFAASRzT39AAEBMI9rKB9jYAiT167hLXpnTDM1KxMc3gACuCtrG71rQUkGMWBy7ISbKAEAAwIAA3kAAz0E",
+     "AgACAgIAAyEFAASRzT39AAEBMKhrKCHIooP2YWW7GjxVuk_TC-AZSQAC2StrG71rQUmBEI9Et-RozQEAAwIAA3kAAz0E",
+     "AgACAgIAAyEFAASRzT39AAEBMKlrKCHIlGpLDINrQzIFh3iA9Gf-BgAC2itrG71rQUk80jX33h3OtAEAAwIAA3kAAz0E",
+     "AgACAgIAAyEFAASRzT39AAEBMKprKCHIIseF9Cj3LSrKGAN8CNYbjgAC2ytrG71rQUkDsQx4059-DAEAAwIAA3kAAz0E"
+    ],
+    "videos": [],
+    "hashtagBrand": true,
+    "textId": 77989
+   },
+   "77995": {
+    "id": 77995,
+    "url": "https://t.me/eurostockmoscow/77995",
+    "date": 1797792513,
+    "text": "Чёрная пятница в #MassimoDutti закончилась, но мы успели ухватить для вас некоторые позиции со скидкой🤍\n\nВЫКУПЛЕНО! Скоро будет в Москве! \nРазмер: М\n▪️18900₽ вместо 25900₽\n\nЗабронировать - @tatianamoseuro",
+    "photos": [
+     "AgACAgIAAyEFAASRzT39AAEBMKtrKCMBZtpcgEqJwy7zzUPZhxAVtQAC5ytrG71rQUkrzjqMrOIL0QEAAwIAA3kAAz0E",
+     "AgACAgIAAyEFAASRzT39AAEBMKxrKCMBg93hvDPRYUfdVcnIaM4ZYgAC4ytrG71rQUnC1tHlamQ_YgEAAwIAA3kAAz0E",
+     "AgACAgIAAyEFAASRzT39AAEBMK1rKCMBoHiIU_q1nnIWoZtU59cCowAC5CtrG71rQUmEf-ax_BOVCwEAAwIAA3kAAz0E",
+     "AgACAgIAAyEFAASRzT39AAEBMK5rKCMBsHb86pN6hsbNT7tJSKj1YwAC5StrG71rQUnZfr17zq9RDQEAAwIAA3kAAz0E",
+     "AgACAgIAAyEFAASRzT39AAEBMK9rKCMB0JOOOgSziaYFv6K6_i8nDAAC5itrG71rQUnx3fnS4H5LywEAAwIAA3kAAz0E"
+    ],
+    "videos": [],
+    "hashtagBrand": true,
+    "textId": 77995
    }
   },
   "groups": {
-   "14372657481531946": 75517,
-   "14372658601721226": 75521,
-   "14372658601721234": 75527,
-   "14372658601721242": 75533,
-   "14372658601721250": 75536,
-   "14372658601721258": 75544,
-   "14372658601721266": 75551,
    "14373111012095474": 75563,
    "14373111238538242": 75569,
    "14373111238538250": 75575,
@@ -26689,7 +26653,13 @@
    "14382329868158858": 77953,
    "14382329868158866": 77956,
    "14382331581598482": 77960,
-   "14382332702722586": 77965
+   "14382332702722586": 77965,
+   "14382334120861994": 77971,
+   "14382334747224746": 77976,
+   "14382335658906162": 77981,
+   "14382337098406722": 77986,
+   "14382337605928402": 77989,
+   "14382340106884866": 77995
   }
  }
 }
