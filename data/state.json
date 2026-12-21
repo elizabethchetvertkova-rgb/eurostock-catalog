@@ -1,5 +1,5 @@
 {
- "offset": 789491022,
+ "offset": 789491028,
  "posts": {
   "206": {
    "id": 206,
@@ -2675,7 +2675,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797884750848
+   "checkedAt": 1797888974903
   },
   "6594": {
    "id": 6594,
@@ -2697,7 +2697,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797884750272
+   "checkedAt": 1797888974349
   },
   "6607": {
    "id": 6607,
@@ -2719,7 +2719,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797884142004
+   "checkedAt": 1797888973928
   },
   "6612": {
    "id": 6612,
@@ -2741,7 +2741,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797884141788
+   "checkedAt": 1797888973708
   },
   "6623": {
    "id": 6623,
@@ -2763,7 +2763,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797884140902
+   "checkedAt": 1797888972829
   },
   "6638": {
    "id": 6638,
@@ -2785,7 +2785,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797884140679,
+   "checkedAt": 1797888972557,
    "deleted": true
   },
   "6670": {
@@ -2808,7 +2808,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797884140510
+   "checkedAt": 1797888972398
   },
   "6679": {
    "id": 6679,
@@ -2819,7 +2819,7 @@
    ],
    "media": [],
    "source": "web-import",
-   "checkedAt": 1797884140069
+   "checkedAt": 1797888971954
   },
   "6693": {
    "id": 6693,
@@ -2843,7 +2843,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797884139498
+   "checkedAt": 1797888971489
   },
   "6714": {
    "id": 6714,
@@ -2865,7 +2865,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797884139003
+   "checkedAt": 1797888971034
   },
   "6719": {
    "id": 6719,
@@ -2887,7 +2887,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797884138772
+   "checkedAt": 1797888970804
   },
   "6725": {
    "id": 6725,
@@ -2901,7 +2901,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797884138549
+   "checkedAt": 1797888970577
   },
   "6726": {
    "id": 6726,
@@ -2910,7 +2910,7 @@
    "struck": [],
    "media": [],
    "source": "web-import",
-   "checkedAt": 1797884138336,
+   "checkedAt": 1797888970380,
    "deleted": true
   },
   "6728": {
@@ -2933,7 +2933,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797884137870,
+   "checkedAt": 1797888969893,
    "deleted": true
   },
   "6731": {
@@ -2958,7 +2958,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797884137459
+   "checkedAt": 1797888969471
   },
   "6740": {
    "id": 6740,
@@ -2980,7 +2980,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797884137225
+   "checkedAt": 1797888969229
   },
   "6770": {
    "id": 6770,
@@ -3004,7 +3004,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797884137010
+   "checkedAt": 1797888969012
   },
   "6813": {
    "id": 6813,
@@ -3026,7 +3026,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797884135917
+   "checkedAt": 1797888967943
   },
   "6818": {
    "id": 6818,
@@ -3051,7 +3051,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797884135696
+   "checkedAt": 1797888967702
   },
   "6823": {
    "id": 6823,
@@ -3073,7 +3073,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797884135438
+   "checkedAt": 1797888967459
   },
   "6871": {
    "id": 6871,
@@ -3095,7 +3095,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797884135211
+   "checkedAt": 1797888967215
   },
   "6888": {
    "id": 6888,
@@ -3115,7 +3115,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797884134988
+   "checkedAt": 1797888966976
   },
   "6912": {
    "id": 6912,
@@ -3137,7 +3137,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797884134747
+   "checkedAt": 1797888966763
   },
   "6925": {
    "id": 6925,
@@ -3159,7 +3159,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797884134527
+   "checkedAt": 1797888966512
   },
   "6933": {
    "id": 6933,
@@ -3181,7 +3181,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797884133921
+   "checkedAt": 1797888965827
   },
   "6938": {
    "id": 6938,
@@ -3203,7 +3203,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797884133533
+   "checkedAt": 1797888965429
   },
   "6946": {
    "id": 6946,
@@ -3225,7 +3225,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797884133032
+   "checkedAt": 1797888964887
   },
   "6951": {
    "id": 6951,
@@ -3247,7 +3247,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797884132513
+   "checkedAt": 1797888964376
   },
   "6959": {
    "id": 6959,
@@ -3269,7 +3269,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797884132293
+   "checkedAt": 1797888964121
   },
   "6989": {
    "id": 6989,
@@ -3291,7 +3291,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797884132065
+   "checkedAt": 1797888963888
   },
   "6994": {
    "id": 6994,
@@ -3315,7 +3315,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797884131769
+   "checkedAt": 1797888963646
   },
   "7010": {
    "id": 7010,
@@ -3337,7 +3337,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797884131525
+   "checkedAt": 1797888963429
   },
   "7015": {
    "id": 7015,
@@ -3359,7 +3359,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797884130974
+   "checkedAt": 1797888962859
   },
   "7029": {
    "id": 7029,
@@ -3381,7 +3381,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797884130750
+   "checkedAt": 1797888962595
   },
   "7033": {
    "id": 7033,
@@ -3405,7 +3405,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797884130534
+   "checkedAt": 1797888962369
   },
   "7038": {
    "id": 7038,
@@ -3427,7 +3427,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797884130256
+   "checkedAt": 1797888962122
   },
   "7043": {
    "id": 7043,
@@ -3641,7 +3641,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1797884132816
+   "checkedAt": 1797888964651
   },
   "7108": {
    "id": 7108,
@@ -6776,7 +6776,7 @@
    ],
    "group": "14345591139805538",
    "caption_id": 8388,
-   "checkedAt": 1797884133687,
+   "checkedAt": 1797888965595,
    "deleted": true
   },
   "8394": {
@@ -7130,7 +7130,7 @@
    ],
    "group": "14345592562962162",
    "caption_id": 8431,
-   "checkedAt": 1797884138028,
+   "checkedAt": 1797888970063,
    "deleted": true
   },
   "8435": {
@@ -7316,7 +7316,7 @@
    ],
    "group": "14349070596074066",
    "caption_id": 8454,
-   "checkedAt": 1797884750007,
+   "checkedAt": 1797888974090,
    "deleted": true
   },
   "8459": {
@@ -7595,7 +7595,7 @@
    ],
    "group": "14349666748941314",
    "caption_id": 8489,
-   "checkedAt": 1797884140287
+   "checkedAt": 1797888972160
   },
   "8491": {
    "id": 8491,
@@ -8461,7 +8461,7 @@
    ],
    "group": "14358107739276266",
    "caption_id": 8587,
-   "checkedAt": 1797884131123,
+   "checkedAt": 1797888963019,
    "deleted": true
   },
   "8592": {
@@ -8641,7 +8641,7 @@
    ],
    "group": "14359262370407882",
    "caption_id": 8605,
-   "checkedAt": 1797884137720
+   "checkedAt": 1797888969733
   },
   "8612": {
    "id": 8612,
@@ -8725,7 +8725,7 @@
    ],
    "group": "14360216606657338",
    "caption_id": 8618,
-   "checkedAt": 1797884138180,
+   "checkedAt": 1797888970220,
    "deleted": true
   },
   "8623": {
@@ -9048,7 +9048,7 @@
    ],
    "group": "14366306124790706",
    "caption_id": 8656,
-   "checkedAt": 1797884133279
+   "checkedAt": 1797888965153
   },
   "8660": {
    "id": 8660,
@@ -9211,7 +9211,7 @@
    ],
    "group": "14368500909092834",
    "caption_id": 8675,
-   "checkedAt": 1797884131288,
+   "checkedAt": 1797888963180,
    "deleted": true
   },
   "8678": {
@@ -9593,7 +9593,7 @@
    ],
    "group": "14370608486340938",
    "caption_id": 8715,
-   "checkedAt": 1797884750600,
+   "checkedAt": 1797888974667,
    "deleted": true
   },
   "8720": {
@@ -9641,7 +9641,7 @@
    ],
    "group": "14370608486340946",
    "caption_id": 8720,
-   "checkedAt": 1797884750436,
+   "checkedAt": 1797888974509,
    "deleted": true
   },
   "8726": {
@@ -9667,7 +9667,7 @@
    ],
    "group": "14371065458293434",
    "caption_id": 8726,
-   "checkedAt": 1797884139821
+   "checkedAt": 1797888971709
   },
   "8730": {
    "id": 8730,
@@ -10542,7 +10542,7 @@
    ],
    "group": "14376006859661834",
    "caption_id": 8829,
-   "checkedAt": 1797884139212
+   "checkedAt": 1797888971256
   },
   "8832": {
    "id": 8832,
@@ -10692,7 +10692,7 @@
    ],
    "group": "14376860810578450",
    "caption_id": 8844,
-   "checkedAt": 1797884134236,
+   "checkedAt": 1797888966146,
    "deleted": true
   },
   "8851": {
@@ -10734,7 +10734,7 @@
    ],
    "group": "14376861735653730",
    "caption_id": 8851,
-   "checkedAt": 1797884134075,
+   "checkedAt": 1797888965985,
    "deleted": true
   },
   "8856": {
@@ -10992,7 +10992,7 @@
    ],
    "group": "14380665140394290",
    "caption_id": 8882,
-   "checkedAt": 1797884136166
+   "checkedAt": 1797888968155
   },
   "8887": {
    "id": 8887,
@@ -11403,7 +11403,7 @@
    ],
    "group": "14382290085937634",
    "caption_id": 8932,
-   "checkedAt": 1797884136770
+   "checkedAt": 1797888968770
   },
   "8936": {
    "id": 8936,
@@ -11460,7 +11460,7 @@
    ],
    "group": "14382290258255650",
    "caption_id": 8936,
-   "checkedAt": 1797884136562
+   "checkedAt": 1797888968569
   },
   "8943": {
    "id": 8943,
@@ -11497,7 +11497,7 @@
    ],
    "group": "14382290468813058",
    "caption_id": 8943,
-   "checkedAt": 1797884136354
+   "checkedAt": 1797888968362
   },
   "8947": {
    "id": 8947,
@@ -12213,7 +12213,7 @@
    ],
    "group": "14383037737384274",
    "caption_id": 9028,
-   "checkedAt": 1797884141522
+   "checkedAt": 1797888973456
   },
   "9032": {
    "id": 9032,
@@ -12272,7 +12272,7 @@
    ],
    "group": "14383039629791282",
    "caption_id": 9032,
-   "checkedAt": 1797884141311
+   "checkedAt": 1797888973250
   },
   "9040": {
    "id": 9040,
@@ -12301,7 +12301,7 @@
    ],
    "group": "14383041480518786",
    "caption_id": 9040,
-   "checkedAt": 1797884141108
+   "checkedAt": 1797888973035
   },
   "9043": {
    "id": 9043,
@@ -12378,6 +12378,43 @@
    "group": "14383048128800666",
    "caption_id": 9047,
    "checkedAt": 1797884762870
+  },
+  "9052": {
+   "id": 9052,
+   "date": "2026-12-21",
+   "text": "Свитер из тонкой шерсти #MassimoDutti ✔️✔️✔️✔️✔️\n\nРазмер: S\n▪️6000₽ вместо 8000₽\n\nЗаписаться на примерку",
+   "struck": [
+    "8000₽"
+   ],
+   "media": [
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIjXGspm4zy8VMGa8vfXgGgGPj2vuYFAALNLWsbEDVISSJraeJReQE-AQADAgADeAADPQQ",
+     "msg_id": 9052,
+     "key": "9052_0"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIjXWspm4x6EaQhzCLJ5wH4M-2gURG8AAIXLGsbwxxRSQPPsQez6-GdAQADAgADeAADPQQ",
+     "msg_id": 9053,
+     "key": "9052_1"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIjXmspm4wS9NTXYYUqoZOe44y6KyeMAALOLWsbEDVISdu-OXQrXN8HAQADAgADeAADPQQ",
+     "msg_id": 9054,
+     "key": "9052_2"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIjX2spm4wHRQhEITNYZw8gfUUsV06lAALPLWsbEDVISbg9XhGlwIhlAQADAgADeAADPQQ",
+     "msg_id": 9055,
+     "key": "9052_3"
+    }
+   ],
+   "group": "14383111267199490",
+   "caption_id": 9052,
+   "checkedAt": 1797888961867
   }
  },
  "groups": {
@@ -18442,9 +18479,51 @@
    ],
    "date": "2026-12-21",
    "caption_id": 9047
+  },
+  "14383111267199490": {
+   "ids": [
+    9052,
+    9053,
+    9054,
+    9055
+   ],
+   "text": "Свитер из тонкой шерсти #MassimoDutti ✔️✔️✔️✔️✔️\n\nРазмер: S\n▪️6000₽ вместо 8000₽\n\nЗаписаться на примерку",
+   "struck": [
+    "8000₽"
+   ],
+   "media": [
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIjXGspm4zy8VMGa8vfXgGgGPj2vuYFAALNLWsbEDVISSJraeJReQE-AQADAgADeAADPQQ",
+     "msg_id": 9052
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIjXWspm4x6EaQhzCLJ5wH4M-2gURG8AAIXLGsbwxxRSQPPsQez6-GdAQADAgADeAADPQQ",
+     "msg_id": 9053
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIjXmspm4wS9NTXYYUqoZOe44y6KyeMAALOLWsbEDVISdu-OXQrXN8HAQADAgADeAADPQQ",
+     "msg_id": 9054
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIjX2spm4wHRQhEITNYZw8gfUUsV06lAALPLWsbEDVISbg9XhGlwIhlAQADAgADeAADPQQ",
+     "msg_id": 9055
+    }
+   ],
+   "date": "2026-12-21",
+   "caption_id": 9052
   }
  },
- "drafts": {},
+ "drafts": {
+  "88958110": {
+   "text": "Все товары в наличии — в каталоге",
+   "photo": null,
+   "url": "https://t.me/eurostockshop_bot?startapp"
+  }
+ },
  "commandsSet": 6,
  "soldHandled": {
   "3195": "skip"
