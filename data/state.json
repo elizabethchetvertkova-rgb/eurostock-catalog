@@ -1,5 +1,5 @@
 {
- "offset": 789491117,
+ "offset": 789491121,
  "posts": {
   "206": {
    "id": 206,
@@ -2033,7 +2033,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798536343474
+   "checkedAt": 1798540555257
   },
   "5814": {
    "id": 5814,
@@ -2055,7 +2055,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798536343208
+   "checkedAt": 1798540555027
   },
   "5822": {
    "id": 5822,
@@ -2077,7 +2077,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798536342962
+   "checkedAt": 1798540554726
   },
   "5840": {
    "id": 5840,
@@ -2099,7 +2099,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798536342710
+   "checkedAt": 1798540554493
   },
   "5868": {
    "id": 5868,
@@ -2123,7 +2123,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798536342435
+   "checkedAt": 1798540554246
   },
   "5873": {
    "id": 5873,
@@ -2141,7 +2141,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798536341980
+   "checkedAt": 1798540553864
   },
   "5883": {
    "id": 5883,
@@ -2163,7 +2163,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798536341650
+   "checkedAt": 1798540553645
   },
   "5897": {
    "id": 5897,
@@ -2185,7 +2185,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798536341370
+   "checkedAt": 1798540553404
   },
   "5926": {
    "id": 5926,
@@ -2207,7 +2207,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798536341114
+   "checkedAt": 1798540553180
   },
   "6069": {
    "id": 6069,
@@ -2229,7 +2229,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798536340841,
+   "checkedAt": 1798540552943,
    "deleted": true
   },
   "6090": {
@@ -2252,7 +2252,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798536340648
+   "checkedAt": 1798540552776
   },
   "6097": {
    "id": 6097,
@@ -2274,7 +2274,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798536340127
+   "checkedAt": 1798540552307
   },
   "6115": {
    "id": 6115,
@@ -2294,7 +2294,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798536339846
+   "checkedAt": 1798540552030
   },
   "6129": {
    "id": 6129,
@@ -2318,7 +2318,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798536339565
+   "checkedAt": 1798540551804
   },
   "6133": {
    "id": 6133,
@@ -2342,7 +2342,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798536339261
+   "checkedAt": 1798540551570
   },
   "6137": {
    "id": 6137,
@@ -2366,7 +2366,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798536338818
+   "checkedAt": 1798540551208
   },
   "6189": {
    "id": 6189,
@@ -2390,7 +2390,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798536338561
+   "checkedAt": 1798540550936
   },
   "6205": {
    "id": 6205,
@@ -2412,7 +2412,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798536338312
+   "checkedAt": 1798540550706
   },
   "6231": {
    "id": 6231,
@@ -2434,7 +2434,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798536338055
+   "checkedAt": 1798540550417
   },
   "6239": {
    "id": 6239,
@@ -2456,7 +2456,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798536337620
+   "checkedAt": 1798540550165
   },
   "6249": {
    "id": 6249,
@@ -2470,7 +2470,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798536337316
+   "checkedAt": 1798540549847
   },
   "6278": {
    "id": 6278,
@@ -2492,7 +2492,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798536337084
+   "checkedAt": 1798540549653
   },
   "6292": {
    "id": 6292,
@@ -2506,7 +2506,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798536336790
+   "checkedAt": 1798540549403
   },
   "6295": {
    "id": 6295,
@@ -2520,7 +2520,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798536336317
+   "checkedAt": 1798540549180
   },
   "6296": {
    "id": 6296,
@@ -2542,7 +2542,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798536335800
+   "checkedAt": 1798540548762
   },
   "6323": {
    "id": 6323,
@@ -2564,7 +2564,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798536335507
+   "checkedAt": 1798540548541
   },
   "6347": {
    "id": 6347,
@@ -2586,7 +2586,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798536335239
+   "checkedAt": 1798540548304
   },
   "6365": {
    "id": 6365,
@@ -2597,7 +2597,7 @@
    ],
    "media": [],
    "source": "web-import",
-   "checkedAt": 1798536334247
+   "checkedAt": 1798540547485
   },
   "6411": {
    "id": 6411,
@@ -2611,7 +2611,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798536334036
+   "checkedAt": 1798540547312
   },
   "6490": {
    "id": 6490,
@@ -2633,7 +2633,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798536333819
+   "checkedAt": 1798540547117
   },
   "6498": {
    "id": 6498,
@@ -2655,7 +2655,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798536333559
+   "checkedAt": 1798540546897
   },
   "6577": {
    "id": 6577,
@@ -2677,7 +2677,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798536333307
+   "checkedAt": 1798540546643
   },
   "6594": {
    "id": 6594,
@@ -2699,7 +2699,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798536332668
+   "checkedAt": 1798540546090
   },
   "6607": {
    "id": 6607,
@@ -2721,7 +2721,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798536332208
+   "checkedAt": 1798540545704
   },
   "6612": {
    "id": 6612,
@@ -2743,7 +2743,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798536331943
+   "checkedAt": 1798540545458
   },
   "6623": {
    "id": 6623,
@@ -2765,7 +2765,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798536330810
+   "checkedAt": 1798540544475
   },
   "6638": {
    "id": 6638,
@@ -2787,7 +2787,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798536330517,
+   "checkedAt": 1798540544235,
    "deleted": true
   },
   "6670": {
@@ -2810,7 +2810,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798536330324
+   "checkedAt": 1798540544082
   },
   "6679": {
    "id": 6679,
@@ -2821,7 +2821,7 @@
    ],
    "media": [],
    "source": "web-import",
-   "checkedAt": 1798535788676
+   "checkedAt": 1798540543572
   },
   "6693": {
    "id": 6693,
@@ -2845,7 +2845,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798535788182
+   "checkedAt": 1798540543098
   },
   "6714": {
    "id": 6714,
@@ -2867,7 +2867,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798535785552
+   "checkedAt": 1798540542816
   },
   "6719": {
    "id": 6719,
@@ -2889,7 +2889,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798535785268
+   "checkedAt": 1798540542577
   },
   "6725": {
    "id": 6725,
@@ -2903,7 +2903,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798535784996
+   "checkedAt": 1798540542351
   },
   "6726": {
    "id": 6726,
@@ -2912,7 +2912,7 @@
    "struck": [],
    "media": [],
    "source": "web-import",
-   "checkedAt": 1798535784757,
+   "checkedAt": 1798540542091,
    "deleted": true
   },
   "6728": {
@@ -6338,7 +6338,7 @@
    ],
    "group": "14343338987733618",
    "caption_id": 8330,
-   "checkedAt": 1798536339003,
+   "checkedAt": 1798540551356,
    "deleted": true
   },
   "8336": {
@@ -6396,7 +6396,7 @@
    ],
    "group": "14343340458161058",
    "caption_id": 8336,
-   "checkedAt": 1798536342163,
+   "checkedAt": 1798540554021,
    "deleted": true
   },
   "8343": {
@@ -7331,7 +7331,7 @@
    ],
    "group": "14349070596074066",
    "caption_id": 8454,
-   "checkedAt": 1798536332395,
+   "checkedAt": 1798540545858,
    "deleted": true
   },
   "8459": {
@@ -7610,7 +7610,7 @@
    ],
    "group": "14349666748941314",
    "caption_id": 8489,
-   "checkedAt": 1798535789053
+   "checkedAt": 1798540543830
   },
   "8491": {
    "id": 8491,
@@ -9028,7 +9028,7 @@
    ],
    "group": "14365479293445178",
    "caption_id": 8652,
-   "checkedAt": 1798536336082
+   "checkedAt": 1798540548992
   },
   "8656": {
    "id": 8656,
@@ -9608,7 +9608,7 @@
    ],
    "group": "14370608486340938",
    "caption_id": 8715,
-   "checkedAt": 1798536333041,
+   "checkedAt": 1798540546388,
    "deleted": true
   },
   "8720": {
@@ -9656,7 +9656,7 @@
    ],
    "group": "14370608486340946",
    "caption_id": 8720,
-   "checkedAt": 1798536332858,
+   "checkedAt": 1798540546240,
    "deleted": true
   },
   "8726": {
@@ -9682,7 +9682,7 @@
    ],
    "group": "14371065458293434",
    "caption_id": 8726,
-   "checkedAt": 1798535788402
+   "checkedAt": 1798540543313
   },
   "8730": {
    "id": 8730,
@@ -10531,7 +10531,7 @@
    "date": "2026-12-11",
    "text": "Брюки #Uniqlo ✔️✔️✔️✔️✔️\nСамая нашумевшая модель 2026🔥\n\nСостав: 38% хлопка, 48% полиэстера, 14% вискоза\nРазмер: S, M, L\n▪️6900₽ \n\nЗаписаться на примерку",
    "struck": [
-    "M"
+    "M, L"
    ],
    "media": [
     {
@@ -10557,7 +10557,7 @@
    ],
    "group": "14376006859661834",
    "caption_id": 8829,
-   "checkedAt": 1798536336543
+   "checkedAt": 1798540541939
   },
   "8832": {
    "id": 8832,
@@ -11326,7 +11326,7 @@
    ],
    "group": "14382255296335610",
    "caption_id": 8923,
-   "checkedAt": 1798536334951
+   "checkedAt": 1798540548051
   },
   "8926": {
    "id": 8926,
@@ -11355,7 +11355,7 @@
    ],
    "group": "14382255296335618",
    "caption_id": 8926,
-   "checkedAt": 1798536334718
+   "checkedAt": 1798540547848
   },
   "8929": {
    "id": 8929,
@@ -11384,7 +11384,7 @@
    ],
    "group": "14382255296335626",
    "caption_id": 8929,
-   "checkedAt": 1798536334430,
+   "checkedAt": 1798540547637,
    "deleted": true
   },
   "8932": {
@@ -12233,7 +12233,7 @@
    ],
    "group": "14383037737384274",
    "caption_id": 9028,
-   "checkedAt": 1798536331648
+   "checkedAt": 1798540545218
   },
   "9032": {
    "id": 9032,
@@ -12292,7 +12292,7 @@
    ],
    "group": "14383039629791282",
    "caption_id": 9032,
-   "checkedAt": 1798536331349
+   "checkedAt": 1798540545005
   },
   "9040": {
    "id": 9040,
@@ -12321,7 +12321,7 @@
    ],
    "group": "14383041480518786",
    "caption_id": 9040,
-   "checkedAt": 1798536331061
+   "checkedAt": 1798540544724
   },
   "9043": {
    "id": 9043,
@@ -12788,7 +12788,7 @@
    ],
    "group": "14386368912730730",
    "caption_id": 9091,
-   "checkedAt": 1798536340360
+   "checkedAt": 1798540552501
   },
   "9096": {
    "id": 9096,
@@ -12971,6 +12971,36 @@
    "group": "14388309985366290",
    "caption_id": 9115,
    "checkedAt": 1798539342704
+  },
+  "9117": {
+   "id": 9117,
+   "date": "2026-12-29",
+   "text": "🇪🇸 Набор испанских деликатесов к вашему новогоднему столу! 🎄\n✔️✔️✔️✔️✔️\n\nСобрали настоящий гастрономический набор из Испании — для тех, кто хочет добавить празднику немного европейского вкуса.\n\nВнутри — испанские деликатесы, оливковое масло, тунец, паштеты, морепродукты, хамон, традиционные сладости, шоколад и многое другое. Всё, чтобы накрыть красивый праздничный стол или порадовать близких необычным подарком.\n\nКоличество наборов ограничено!\nКупить",
+   "struck": [],
+   "media": [
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIjnWszi6dS41kpEA-2FJhAaU38x6aQAALbI2sb-9ChSX2VbamdgI12AQADAgADeQADPQQ",
+     "msg_id": 9117,
+     "key": "9117_0"
+    },
+    {
+     "type": "video",
+     "file_id": "BAACAgIAAyEFAASMTn9iAAIjnmszi6fTUB5KbwJsNap7bDwCqZagAAI2sAAC-9ChSXPLQ1WJQxWWPQQ",
+     "thumb": "AAMCAgADIQUABIxOf2IAAiOeazOLp9NQHkpvAmw1qntsPAKplqAAAjawAAL70KFJc8tDVYlDFZYBAAdtAAM9BA",
+     "size": 2097203,
+     "msg_id": 9118,
+     "key": "9117_1"
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIjn2szi6cwMUwNg36vlTWkbdAZ8Lt_AALcI2sb-9ChSW6HEgzffgFEAQADAgADeQADPQQ",
+     "msg_id": 9119,
+     "key": "9117_2"
+    }
+   ],
+   "group": "14388321598259426",
+   "caption_id": 9117
   }
  },
  "groups": {
@@ -17245,7 +17275,7 @@
    ],
    "text": "Брюки #Uniqlo ✔️✔️✔️✔️✔️\nСамая нашумевшая модель 2026🔥\n\nСостав: 38% хлопка, 48% полиэстера, 14% вискоза\nРазмер: S, M, L\n▪️6900₽ \n\nЗаписаться на примерку",
    "struck": [
-    "M"
+    "M, L"
    ],
    "media": [
     {
@@ -19565,6 +19595,36 @@
    ],
    "date": "2026-12-29",
    "caption_id": 9115
+  },
+  "14388321598259426": {
+   "ids": [
+    9117,
+    9118,
+    9119
+   ],
+   "text": "🇪🇸 Набор испанских деликатесов к вашему новогоднему столу! 🎄\n✔️✔️✔️✔️✔️\n\nСобрали настоящий гастрономический набор из Испании — для тех, кто хочет добавить празднику немного европейского вкуса.\n\nВнутри — испанские деликатесы, оливковое масло, тунец, паштеты, морепродукты, хамон, традиционные сладости, шоколад и многое другое. Всё, чтобы накрыть красивый праздничный стол или порадовать близких необычным подарком.\n\nКоличество наборов ограничено!\nКупить",
+   "struck": [],
+   "media": [
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIjnWszi6dS41kpEA-2FJhAaU38x6aQAALbI2sb-9ChSX2VbamdgI12AQADAgADeQADPQQ",
+     "msg_id": 9117
+    },
+    {
+     "type": "video",
+     "file_id": "BAACAgIAAyEFAASMTn9iAAIjnmszi6fTUB5KbwJsNap7bDwCqZagAAI2sAAC-9ChSXPLQ1WJQxWWPQQ",
+     "thumb": "AAMCAgADIQUABIxOf2IAAiOeazOLp9NQHkpvAmw1qntsPAKplqAAAjawAAL70KFJc8tDVYlDFZYBAAdtAAM9BA",
+     "size": 2097203,
+     "msg_id": 9118
+    },
+    {
+     "type": "photo",
+     "file_id": "AgACAgIAAyEFAASMTn9iAAIjn2szi6cwMUwNg36vlTWkbdAZ8Lt_AALcI2sb-9ChSW6HEgzffgFEAQADAgADeQADPQQ",
+     "msg_id": 9119
+    }
+   ],
+   "date": "2026-12-29",
+   "caption_id": 9117
   }
  },
  "drafts": {},
@@ -19573,7 +19633,7 @@
   "3195": "skip"
  },
  "digestCommandsSet": true,
- "digestOffset": 383325423,
+ "digestOffset": 383325484,
  "feed": {
   "items": {
    "76874": {
@@ -29040,6 +29100,248 @@
     "videos": [],
     "hashtagBrand": true,
     "textId": 79463
+   },
+   "79469": {
+    "id": 79469,
+    "url": "https://t.me/eurostockmoscow/79469",
+    "date": 1798540225,
+    "text": "Девочки, и сегодня и завтра есть последние свободные окошки в этом году для примерки в нашем шоуруме 🤎\n\nКто хотел заглянуть и всё посмотреть вживую — пишите нам @tatianamoseuro, забронируем удобное время! ✨\n\nТакже если вы хотели бы забрать ваш заказ самовывозом - пишите и приезжайте сегодня и завтра!\n\nС Наступающим Новым годом!🎁🎅🏻",
+    "photos": [],
+    "videos": [],
+    "hashtagBrand": false,
+    "textId": 79469
+   },
+   "79470": {
+    "id": 79470,
+    "url": "https://t.me/eurostockmoscow/79470",
+    "date": 1798540225,
+    "text": "Сыр Тет де Муан ✔️✔️✔️✔️✔️\n\nУ новогоднему столу у нас есть замечательные испанские деликатесы!🇪🇸🍾\n\nТет де Муан (Tête de Moine, в переводе с французского — «голова монаха») — это знаменитый швейцарский полутвёрдый сыр с богатой историей и необычной подачей.\n▪️4500₽\n\n Купить",
+    "photos": [
+     "AgACAgIAAyEFAASRzT39AAEBNm9rM4vB7iqI8aeQznUULd9R11-DjQACtiNrG_vQoUlO2FabFPh6DwEAAwIAA3kAAz0E"
+    ],
+    "videos": [
+     "BAACAgIAAyEFAASRzT39AAEBNm5rM4vBd1irEhU1UUYAARVm37YQGHUAAgywAAL70KFJsuDqkC92QOw9BA"
+    ],
+    "hashtagBrand": false,
+    "textId": 79470
+   },
+   "79472": {
+    "id": 79472,
+    "url": "https://t.me/eurostockmoscow/79472",
+    "date": 1798540225,
+    "text": "🇪🇸 Набор испанских деликатесов к вашему новогоднему столу! 🎄\n✔️✔️✔️✔️✔️\n\nСобрали настоящий гастрономический набор из Испании — для тех, кто хочет добавить празднику немного европейского вкуса.\n\nВнутри — испанские деликатесы, оливковое масло, тунец, паштеты, морепродукты, хамон, традиционные сладости, шоколад и многое другое. Всё, чтобы накрыть красивый праздничный стол или порадовать близких необычным подарком.\n\nКоличество наборов ограничено!\nКупить",
+    "photos": [
+     "AgACAgIAAyEFAASRzT39AAEBNnBrM4vBjj67c3o4vU239gk1Y9b2wAAC2yNrG_vQoUkhyie5x0xMQwEAAwIAA3kAAz0E",
+     "AgACAgIAAyEFAASRzT39AAEBNnJrM4vB-rFEghi4Tm_1q_O7uA_sPAAC3CNrG_vQoUlffLrb_sWQawEAAwIAA3kAAz0E"
+    ],
+    "videos": [
+     "BAACAgIAAyEFAASRzT39AAEBNnFrM4vBHnaSi3eb6oGdbDeK5xi2CQACNrAAAvvQoUkNXvPDV03CAj0E"
+    ],
+    "hashtagBrand": false,
+    "textId": 79472
+   },
+   "79475": {
+    "id": 79475,
+    "url": "https://t.me/eurostockmoscow/79475",
+    "date": 1798540378,
+    "text": "Если вы в поиске подарков на Новый год — у нас есть кое-что интересное! 🎁\n\nСобрали подборку красивых и практичных подарков, которые приятно дарить и получать:\n\n✨ Тёплые аксессуары\n🕶️ Стильные очки\n👜 Сумки\n📓 Эстетичные блокноты\n☕ Красивая посуда\n💍 Украшения и многое другое\n\nВсе позиции уже в наличии — никаких ожиданий доставки! Можно выбрать подарок для близких или порадовать себя.\n\n📍 Ждём вас в нашем шоуруме в Москве, метро Воронцовская.\n\nЛистайте подборку, присматривайте понравившиеся позиции и пишите нам для покупки  💌",
+    "photos": [
+     "AgACAgIAAyEFAASRzT39AAEBNnNrM4xhGAL9XLXtN8TVvwy7sgKN7QAC6RxrG6lpMEhEL2gy8VgakgEAAwIAA3gAAz0E",
+     "AgACAgIAAyEFAASRzT39AAEBNnRrM4xhCU7rdKPkHoRMaSgAAfifnc4AAuocaxupaTBIkVJ0fX92qJ4BAAMCAAN5AAM9BA",
+     "AgACAgIAAyEFAASRzT39AAEBNnVrM4xhRRwu6uz0mc4tz04_jv-6yAAC6xxrG6lpMEgasViMGCz7XwEAAwIAA3kAAz0E",
+     "AgACAgIAAyEFAASRzT39AAEBNnZrM4xhrXdMkYDUWZZ1Wy0DVY939QAC7BxrG6lpMEjLNIk29Q3UHQEAAwIAA3kAAz0E",
+     "AgACAgIAAyEFAASRzT39AAEBNndrM4xh2a2VqraFENc_CUbdH8Q6DgAC8hxrG6lpMEjsPUKG3-D1yQEAAwIAA3kAAz0E",
+     "AgACAgIAAyEFAASRzT39AAEBNnhrM4xhlrdr2af8LRGtjyR_9TOeMwAC7hxrG6lpMEhzwyRatp44QAEAAwIAA3kAAz0E",
+     "AgACAgIAAyEFAASRzT39AAEBNnlrM4xhWfyz5qFXXIY2WtCzWLPRUgAC7RxrG6lpMEgqoblQxQE8nAEAAwIAA3kAAz0E"
+    ],
+    "videos": [],
+    "hashtagBrand": false,
+    "textId": 79475
+   },
+   "79482": {
+    "id": 79482,
+    "url": "https://t.me/eurostockmoscow/79482",
+    "date": 1798540379,
+    "text": "Подарочный набор #Rituals ✔️✔️✔️✔️✔️\n\nНабор: пенка для душа, крем для тела, диффузор, свеча\n▪️10000₽\n\nКупить в ТГ - @tatianamoseuro\nКупить в MAX - +7 963 994 7535",
+    "photos": [
+     "AgACAgIAAyEFAASRzT39AAEBNntrM4xhqLSKNZ4QEzjTIK6lWE4BjQACuiNrG5GUUUgXrU245PC-XQEAAwIAA3kAAz0E"
+    ],
+    "videos": [
+     "BAACAgIAAyEFAASRzT39AAEBNnprM4xhQuifS-xrjfrDxjmnL26ckgACpNEAApGUUUg8yO5VOqqwtz0E"
+    ],
+    "hashtagBrand": true,
+    "textId": 79482
+   },
+   "79484": {
+    "id": 79484,
+    "url": "https://t.me/eurostockmoscow/79484",
+    "date": 1798540380,
+    "text": "Подарочный набор #Rituals ✔️✔️✔️✔️✔️\n\nНабор: скраб, пенка для душа, крем для тела, свеча\n▪️9500₽\n\nКупить в ТГ - @tatianamoseuro\nКупить в MAX - +7 963 994 7535",
+    "photos": [
+     "AgACAgIAAyEFAASRzT39AAEBNn1rM4xhGrktHlpA44vCi7LgMt7NpwACvCNrG5GUUUh-nG6zU_UPqQEAAwIAA3kAAz0E",
+     "AgACAgIAAyEFAASRzT39AAEBNn5rM4xhTcCNg1mpuAO6gw1LmLTowAACvSNrG5GUUUgUEJD0Ve7CoAEAAwIAA3kAAz0E"
+    ],
+    "videos": [
+     "BAACAgIAAyEFAASRzT39AAEBNnxrM4xh9cnNI8-FTyoVePWrUlOFWgACqdEAApGUUUiiigkCS-gkYz0E"
+    ],
+    "hashtagBrand": true,
+    "textId": 79484
+   },
+   "79487": {
+    "id": 79487,
+    "url": "https://t.me/eurostockmoscow/79487",
+    "date": 1798540380,
+    "text": "Браслет #Valentino ✔️✔️✔️✔️✔️\n\n▪️25900₽\n\nКупить",
+    "photos": [
+     "AgACAgIAAyEFAASRzT39AAEBNn9rM4xhRsoV5PmlNzbc0r9R-woNwQACovoxG3E1IUjqD3DeujSgPAEAAwIAA3kAAz0E",
+     "AgACAgIAAyEFAASRzT39AAEBNoBrM4xhNW5wWw-lTMFmszFNazkPLAACo_oxG3E1IUjSmhVCRGtqOQEAAwIAA3kAAz0E",
+     "AgACAgIAAyEFAASRzT39AAEBNoFrM4xhKwryIg3VFfafkvxfHcQlzgACpPoxG3E1IUht_CKdVJiR-gEAAwIAA3kAAz0E"
+    ],
+    "videos": [],
+    "hashtagBrand": true,
+    "textId": 79487
+   },
+   "79490": {
+    "id": 79490,
+    "url": "https://t.me/eurostockmoscow/79490",
+    "date": 1798540380,
+    "text": "Серьги #Valentino ✔️✔️✔️✔️✔️\n\n▪️33900₽\n\nКупить",
+    "photos": [
+     "AgACAgIAAyEFAASRzT39AAEBNoJrM4xhcc8dHaIBXnJ8L4YTuuTejAACp_oxG3E1IUgSxWbR3QvziAEAAwIAA3kAAz0E",
+     "AgACAgIAAyEFAASRzT39AAEBNoNrM4xhm1LAGxDgzPW-TYsHAcH2VgACqPoxG3E1IUgvacjjiBnKCwEAAwIAA3kAAz0E",
+     "AgACAgIAAyEFAASRzT39AAEBNoRrM4xhRosiG_y4jc48J3_kpgftSgACqfoxG3E1IUh9mUHeWeVUFAEAAwIAA3kAAz0E"
+    ],
+    "videos": [],
+    "hashtagBrand": true,
+    "textId": 79490
+   },
+   "79493": {
+    "id": 79493,
+    "url": "https://t.me/eurostockmoscow/79493",
+    "date": 1798540380,
+    "text": "Часы #JustCavalli 🕙\n✔️✔️✔️✔️✔️\n\n▪️16500₽\n\nКупить",
+    "photos": [
+     "AgACAgIAAyEFAASRzT39AAEBNodrM4xhgnyDkWfZpWeiC2NHpN_s1gACNR1rG5tx4EtejdbPsPioegEAAwIAA3kAAz0E",
+     "AgACAgIAAyEFAASRzT39AAEBNohrM4xhSyogLnI8e9b1qG9MFIyXVAACNh1rG5tx4EvRaZ1mgUNhxgEAAwIAA3kAAz0E",
+     "AgACAgIAAyEFAASRzT39AAEBNolrM4xhuxB2dvum8d6YIQwsJYnb8wACOB1rG5tx4EulcZFGWfy0ewEAAwIAA3kAAz0E",
+     "AgACAgIAAyEFAASRzT39AAEBNoprM4xhEJQVl0v-ZvSAJdnsjzKibwACOR1rG5tx4Ev0NQz7mpgUJwEAAwIAA3kAAz0E",
+     "AgACAgIAAyEFAASRzT39AAEBNotrM4xhR8oPZInHu2-BnkLa16HL5gACNx1rG5tx4EtVEokniLJl1wEAAwIAA3kAAz0E"
+    ],
+    "videos": [
+     "BAACAgIAAyEFAASRzT39AAEBNoVrM4xhnV2X4jKYg6-S6oXUsRsykwACNKUAAptx4EtMptbs3_-THD0E",
+     "BAACAgIAAyEFAASRzT39AAEBNoZrM4xheHDyRCXYI9LhvGFvDV0bHQACNaUAAptx4EudbTTFuBi5Fz0E"
+    ],
+    "hashtagBrand": true,
+    "textId": 79493
+   },
+   "79500": {
+    "id": 79500,
+    "url": "https://t.me/eurostockmoscow/79500",
+    "date": 1798540381,
+    "text": "Часы #Burker Diana Gold✨ \n✔️✔️✔️✔️✔️\n\nПоследние! 🔥\nБраслет в подарок 🎁\n🌟11500₽\n\nИдеально на подарок!\n\nКупить - @tatianamoseuro",
+    "photos": [
+     "AgACAgIAAyEFAASRzT39AAEBNo1rM4xhXWA3Oug1V31oJsk2R6OSFAACqx9rG97iaEudu5HepjY_NwEAAwIAA3kAAz0E",
+     "AgACAgIAAyEFAASRzT39AAEBNo5rM4xh7czEuW0zWEG7E39MdSrbWwACrB9rG97iaEsrnrBE704u8gEAAwIAA3kAAz0E",
+     "AgACAgIAAyEFAASRzT39AAEBNo9rM4xhqCyTnckfcOiZMnP2GTskEgACrR9rG97iaEuO65dRrARWLwEAAwIAA3gAAz0E"
+    ],
+    "videos": [
+     "BAACAgIAAyEFAASRzT39AAEBNoxrM4xhjcc9kSbap0FImJBcHdiu1AAC1q4AAt7iaEuvj8SJGJnftj0E"
+    ],
+    "hashtagBrand": true,
+    "textId": 79500
+   },
+   "79504": {
+    "id": 79504,
+    "url": "https://t.me/eurostockmoscow/79504",
+    "date": 1798540381,
+    "text": "✔️✔️✔️✔️✔️ в Москве\n\nБраслет #Dior 🎀\n💬Полный комплект: коробка, пыльник, пакет \n◾️59000₽\n\nКупить",
+    "photos": [
+     "AgACAgIAAyEFAASRzT39AAEBNpBrM4xh-qV7HgPmF4mrINCbe-_yGAAC0fAxGzzysUt8yp_OYJ-ElgEAAwIAA3kAAz0E",
+     "AgACAgIAAyEFAASRzT39AAEBNpJrM4xhsTiC5zvTxC1W_OUcgV5ZfwAC1vAxGzzysUtKiTpBrzXmRAEAAwIAA3kAAz0E"
+    ],
+    "videos": [
+     "BAACAgIAAyEFAASRzT39AAEBNpFrM4xhNVuV1PvspqKahHO1TfZCUgACnGUAAjzysUvQ824kUyEjkD0E"
+    ],
+    "hashtagBrand": true,
+    "textId": 79504
+   },
+   "79507": {
+    "id": 79507,
+    "url": "https://t.me/eurostockmoscow/79507",
+    "date": 1798540382,
+    "text": "Часы #Burker Diana Gold Brown✨ \n✔️✔️✔️✔️✔️\n\nПоследние! 🔥\nБраслет в подарок 🎁\n🌟11500₽\n\nИдеально на подарок!\n\nКупить - @tatianamoseuro",
+    "photos": [
+     "AgACAgIAAyEFAASRzT39AAEBNpNrM4xhBsdBVlx2ZCPJTwxlxBRP9gAC_CxrGxA1SEn_nmCn377U7AEAAwIAA3gAAz0E",
+     "AgACAgIAAyEFAASRzT39AAEBNpRrM4xhScuXjCcvn2uosi7qiKQ9ZAAC_SxrGxA1SEmyI07FOnaQSQEAAwIAA3kAAz0E",
+     "AgACAgIAAyEFAASRzT39AAEBNpVrM4xhcQVDTJ7xDoCFeV9HJ7JZ7AAC_ixrGxA1SEm1hUyMzitlFgEAAwIAA3kAAz0E",
+     "AgACAgIAAyEFAASRzT39AAEBNpZrM4xhyq0bY7WDLih6ruH9yoZRlQAC_yxrGxA1SEk5KcHyXTYmaQEAAwIAA3kAAz0E"
+    ],
+    "videos": [],
+    "hashtagBrand": true,
+    "textId": 79507
+   },
+   "79511": {
+    "id": 79511,
+    "url": "https://t.me/eurostockmoscow/79511",
+    "date": 1798540382,
+    "text": "Часы #Burker Macy Petite Gold✨ \n✔️✔️✔️✔️✔️\n\n🌟8500₽\n\nИдеально на подарок!\n\nКупить - @tatianamoseuro",
+    "photos": [
+     "AgACAgIAAyEFAASRzT39AAEBNpdrM4xhixZLmVp-NTkDKci-Hfl-rgADLWsbEDVISTQfEMriEgobAQADAgADeQADPQQ",
+     "AgACAgIAAyEFAASRzT39AAEBNphrM4xh_0q2RYNa-KDRWbUaIswqtQACAS1rGxA1SElmunvztb0qPAEAAwIAA3gAAz0E",
+     "AgACAgIAAyEFAASRzT39AAEBNplrM4xhK6HFv8ehRbZU41ylKLN0TgACAi1rGxA1SEnr26Oec2CJAgEAAwIAA3kAAz0E",
+     "AgACAgIAAyEFAASRzT39AAEBNpprM4xhp-Lv8ZW1xFN2WcybIvDw7gACAy1rGxA1SEnD87YF6DLDVAEAAwIAA3gAAz0E",
+     "AgACAgIAAyEFAASRzT39AAEBNptrM4xhAUC0cUaRkFSzgwMpVmEbtQACBC1rGxA1SEn74H-hc7IybgEAAwIAA3kAAz0E",
+     "AgACAgIAAyEFAASRzT39AAEBNpxrM4xhob_TB8L4dIh7eoVIVEA4TAACBS1rGxA1SEkculza24bCFQEAAwIAA3gAAz0E",
+     "AgACAgIAAyEFAASRzT39AAEBNp1rM4xhQ4Mpg3bMNw1nH87u8JmUswACBi1rGxA1SEn73W4XUgjyAQEAAwIAA3kAAz0E",
+     "AgACAgIAAyEFAASRzT39AAEBNp5rM4xhRqIrIf3isTs9IqMMNWBkaAACBy1rGxA1SEktNQVac94l-gEAAwIAA3kAAz0E"
+    ],
+    "videos": [],
+    "hashtagBrand": true,
+    "textId": 79511
+   },
+   "79519": {
+    "id": 79519,
+    "url": "https://t.me/eurostockmoscow/79519",
+    "date": 1798540385,
+    "text": "Часы #Burker Macy Petite Silver✨ \n✔️✔️✔️✔️✔️\n\n🌟8500₽\n\nИдеально на подарок!\n\nКупить - @tatianamoseuro",
+    "photos": [
+     "AgACAgIAAyEFAASRzT39AAEBNp9rM4xhrQhJOwABWjDqWEQtBBaO-t8AAgstaxsQNUhJwXHheSeygk0BAAMCAAN5AAM9BA",
+     "AgACAgIAAyEFAASRzT39AAEBNqBrM4xhyhDg6KSNjM5nDoqwijRWWQACDC1rGxA1SEkPD11Fa_fPQAEAAwIAA3gAAz0E",
+     "AgACAgIAAyEFAASRzT39AAEBNqFrM4xhvMsRNJM0d-qjeESMX3P-IQACDS1rGxA1SElkx2P55aIdRQEAAwIAA3gAAz0E"
+    ],
+    "videos": [],
+    "hashtagBrand": true,
+    "textId": 79519
+   },
+   "79522": {
+    "id": 79522,
+    "url": "https://t.me/eurostockmoscow/79522",
+    "date": 1798540385,
+    "text": "Браслеты #Burker ✔️✔️✔️✔️✔️\n\nПри покупке часов - 1000₽\nОтдельно - 2500₽\n\nИдеально на подарок!\n\nКупить - @tatianamoseuro",
+    "photos": [
+     "AgACAgIAAyEFAASRzT39AAEBNqJrM4xh4WMaDucmjDMM-_UC2heLrAACIi1rGxA1SElqG736bPjjggEAAwIAA3kAAz0E",
+     "AgACAgIAAyEFAASRzT39AAEBNqNrM4xhbOpwPnrWzlxCzViiukmOGAACIy1rGxA1SEn8zJA1bcfQkgEAAwIAA3gAAz0E",
+     "AgACAgIAAyEFAASRzT39AAEBNqRrM4xhmp4eBo_a3KarS1uhziJX6wACJC1rGxA1SEnV5_QffcM05QEAAwIAA3kAAz0E",
+     "AgACAgIAAyEFAASRzT39AAEBNqVrM4xhx_BePbtx1grwTSrs0Czf-AACJS1rGxA1SEn3kTLucWhh6gEAAwIAA3gAAz0E"
+    ],
+    "videos": [],
+    "hashtagBrand": true,
+    "textId": 79522
+   },
+   "79526": {
+    "id": 79526,
+    "url": "https://t.me/eurostockmoscow/79526",
+    "date": 1798540385,
+    "text": "Блокнот #LouisVuitton ✔️✔️✔️✔️✔️\n\nИдеальный статусный подарок 💄\n▪️12500₽\n\nКупить",
+    "photos": [
+     "AgACAgIAAyEFAASRzT39AAEBNqZrM4xhTh5YutRNJvaASBh2B-UevwACfAxrGz_9KUjV_rDQeSoJZgEAAwIAA3kAAz0E",
+     "AgACAgIAAyEFAASRzT39AAEBNqdrM4xhcXb-VJb8RVFkyD-MxUg91gACfQxrGz_9KUjZTeK3hln9SgEAAwIAA3kAAz0E",
+     "AgACAgIAAyEFAASRzT39AAEBNqhrM4xhX7jEBX9t-jR24Rg3CW7V6QACfgxrGz_9KUjf8QYWiJmZdgEAAwIAA3kAAz0E",
+     "AgACAgIAAyEFAASRzT39AAEBNqlrM4xhIhZ9xYmukhTNEO5NCo9u-gACfwxrGz_9KUgTAAHoDSZBwi8BAAMCAAN5AAM9BA"
+    ],
+    "videos": [],
+    "hashtagBrand": true,
+    "textId": 79526
    }
   },
   "groups": {
@@ -29569,7 +29871,22 @@
    "14388308374539330": 79450,
    "14388308374539338": 79454,
    "14388308374539346": 79460,
-   "14388308374539354": 79463
+   "14388308374539354": 79463,
+   "14388321801039706": 79470,
+   "14388321801039714": 79472,
+   "14388323029859458": 79475,
+   "14388323029859466": 79482,
+   "14388323029859474": 79484,
+   "14388323029859482": 79487,
+   "14388323029859490": 79490,
+   "14388323029859498": 79493,
+   "14388323029859506": 79500,
+   "14388323029859514": 79504,
+   "14388323029859522": 79507,
+   "14388323029859530": 79511,
+   "14388323029859538": 79519,
+   "14388323029859546": 79522,
+   "14388323029859554": 79526
   }
  }
 }
