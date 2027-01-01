@@ -21,7 +21,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798796122314,
+   "checkedAt": 1798800329089,
    "deleted": true
   },
   "221": {
@@ -46,7 +46,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798796122180
+   "checkedAt": 1798800328953
   },
   "224": {
    "id": 224,
@@ -70,7 +70,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798796121804
+   "checkedAt": 1798800328564
   },
   "233": {
    "id": 233,
@@ -94,7 +94,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798796121408
+   "checkedAt": 1798800328185
   },
   "302": {
    "id": 302,
@@ -116,7 +116,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798795529219
+   "checkedAt": 1798800327777
   },
   "324": {
    "id": 324,
@@ -138,7 +138,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798795529044
+   "checkedAt": 1798800327538
   },
   "446": {
    "id": 446,
@@ -156,7 +156,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798795528890
+   "checkedAt": 1798800327348
   },
   "573": {
    "id": 573,
@@ -198,7 +198,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798795528740
+   "checkedAt": 1798800327156
   },
   "957": {
    "id": 957,
@@ -222,7 +222,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798795528579
+   "checkedAt": 1798800326961
   },
   "1079": {
    "id": 1079,
@@ -247,7 +247,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798795528407
+   "checkedAt": 1798800326739
   },
   "1193": {
    "id": 1193,
@@ -271,7 +271,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798795528246
+   "checkedAt": 1798800326526
   },
   "1279": {
    "id": 1279,
@@ -5538,7 +5538,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798796130245,
+   "checkedAt": 1798800337165,
    "deleted": true
   },
   "8111": {
@@ -5577,7 +5577,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798796130110
+   "checkedAt": 1798800337032
   },
   "8126": {
    "id": 8126,
@@ -5599,7 +5599,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798796129889,
+   "checkedAt": 1798800336800,
    "deleted": true
   },
   "8134": {
@@ -5622,7 +5622,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798796129755
+   "checkedAt": 1798800336667
   },
   "8141": {
    "id": 8141,
@@ -5644,7 +5644,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798796129552
+   "checkedAt": 1798800336443
   },
   "8147": {
    "id": 8147,
@@ -5677,7 +5677,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798796129360,
+   "checkedAt": 1798800336244,
    "group": "14330919863532690",
    "caption_id": 8147
   },
@@ -5701,7 +5701,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798796129138,
+   "checkedAt": 1798800336029,
    "deleted": true
   },
   "8157": {
@@ -5724,7 +5724,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798796128863
+   "checkedAt": 1798800335762
   },
   "8165": {
    "id": 8165,
@@ -5748,7 +5748,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798796127720,
+   "checkedAt": 1798800334627,
    "deleted": true
   },
   "8174": {
@@ -5771,7 +5771,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798796127448,
+   "checkedAt": 1798800334358,
    "deleted": true
   },
   "8179": {
@@ -5794,7 +5794,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798796127315,
+   "checkedAt": 1798800334226,
    "deleted": true
   },
   "8183": {
@@ -5812,7 +5812,7 @@
    ],
    "group": "14332626508165538",
    "caption_id": 8183,
-   "checkedAt": 1798796127178,
+   "checkedAt": 1798800334080,
    "deleted": true
   },
   "8199": {
@@ -5835,7 +5835,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798796127042,
+   "checkedAt": 1798800333943,
    "deleted": true
   },
   "8204": {
@@ -5854,7 +5854,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798796126906
+   "checkedAt": 1798800333808
   },
   "8208": {
    "id": 8208,
@@ -5876,7 +5876,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798796126719
+   "checkedAt": 1798800333618
   },
   "8212": {
    "id": 8212,
@@ -5898,7 +5898,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798796126538
+   "checkedAt": 1798800333427
   },
   "8217": {
    "id": 8217,
@@ -5920,7 +5920,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798796126353
+   "checkedAt": 1798800333234
   },
   "8222": {
    "id": 8222,
@@ -5938,7 +5938,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798796126156
+   "checkedAt": 1798800332914
   },
   "8227": {
    "id": 8227,
@@ -5979,7 +5979,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798796125941
+   "checkedAt": 1798800332704
   },
   "8241": {
    "id": 8241,
@@ -6001,7 +6001,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798796125736
+   "checkedAt": 1798800332494
   },
   "8246": {
    "id": 8246,
@@ -6025,7 +6025,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798796125541,
+   "checkedAt": 1798800332297,
    "deleted": true
   },
   "8251": {
@@ -6066,7 +6066,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798796125406
+   "checkedAt": 1798800332159
   },
   "8258": {
    "id": 8258,
@@ -6088,7 +6088,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798796125208
+   "checkedAt": 1798800331935
   },
   "8263": {
    "id": 8263,
@@ -6110,7 +6110,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798796125012
+   "checkedAt": 1798800331746
   },
   "8273": {
    "id": 8273,
@@ -6154,7 +6154,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798796124819,
+   "checkedAt": 1798800331544,
    "deleted": true
   },
   "8291": {
@@ -6188,7 +6188,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798796124679,
+   "checkedAt": 1798800331410,
    "group": "14336001467150162",
    "caption_id": 8291,
    "deleted": true
@@ -6200,7 +6200,7 @@
    "struck": [],
    "media": [],
    "source": "web-import",
-   "checkedAt": 1798796124544,
+   "checkedAt": 1798800331276,
    "deleted": true
   },
   "8308": {
@@ -6244,7 +6244,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798796124259,
+   "checkedAt": 1798800331010,
    "group": "14340755013744842",
    "caption_id": 8320,
    "deleted": true
@@ -6265,7 +6265,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798796123928,
+   "checkedAt": 1798800330687,
    "deleted": true
   },
   "8326": {
@@ -6290,7 +6290,7 @@
     }
    ],
    "source": "web-import",
-   "checkedAt": 1798796123786,
+   "checkedAt": 1798800330550,
    "deleted": true
   },
   "8330": {
@@ -7404,7 +7404,7 @@
    ],
    "group": "14349071454385466",
    "caption_id": 8459,
-   "checkedAt": 1798796128997,
+   "checkedAt": 1798800335896,
    "deleted": true
   },
   "8467": {
@@ -8228,7 +8228,7 @@
    ],
    "group": "14356636677588330",
    "caption_id": 8560,
-   "checkedAt": 1798796124123
+   "checkedAt": 1798800330875
   },
   "8563": {
    "id": 8563,
@@ -8315,7 +8315,7 @@
    ],
    "group": "14357264465881194",
    "caption_id": 8569,
-   "checkedAt": 1798796123501
+   "checkedAt": 1798800330275
   },
   "8572": {
    "id": 8572,
@@ -8344,7 +8344,7 @@
    ],
    "group": "14357267243140738",
    "caption_id": 8572,
-   "checkedAt": 1798796122500
+   "checkedAt": 1798800329269
   },
   "8575": {
    "id": 8575,
@@ -8387,7 +8387,7 @@
    ],
    "group": "14357269709215674",
    "caption_id": 8575,
-   "checkedAt": 1798796127587,
+   "checkedAt": 1798800334492,
    "deleted": true
   },
   "8580": {
@@ -9374,7 +9374,7 @@
    ],
    "group": "14369870779255234",
    "caption_id": 8690,
-   "checkedAt": 1798796121596
+   "checkedAt": 1798800328371
   },
   "8692": {
    "id": 8692,
@@ -9451,7 +9451,7 @@
    ],
    "group": "14370511621632410",
    "caption_id": 8696,
-   "checkedAt": 1798796123635,
+   "checkedAt": 1798800330408,
    "deleted": true
   },
   "8700": {
@@ -9757,7 +9757,7 @@
    ],
    "group": "14373886886781930",
    "caption_id": 8731,
-   "checkedAt": 1798796128538
+   "checkedAt": 1798800335438
   },
   "8738": {
    "id": 8738,
@@ -9929,7 +9929,7 @@
    ],
    "group": "14373887411919402",
    "caption_id": 8751,
-   "checkedAt": 1798796127977
+   "checkedAt": 1798800334866
   },
   "8759": {
    "id": 8759,
@@ -10084,7 +10084,7 @@
    ],
    "group": "14373888922452754",
    "caption_id": 8771,
-   "checkedAt": 1798796123330
+   "checkedAt": 1798800330085
   },
   "8777": {
    "id": 8777,
@@ -10267,7 +10267,7 @@
    ],
    "group": "14373889255539698",
    "caption_id": 8793,
-   "checkedAt": 1798796123136
+   "checkedAt": 1798800329872
   },
   "8798": {
    "id": 8798,
@@ -11219,7 +11219,7 @@
    ],
    "group": "14380930759839802",
    "caption_id": 8904,
-   "checkedAt": 1798796122922
+   "checkedAt": 1798800329671
   },
   "8911": {
    "id": 8911,
@@ -11260,7 +11260,7 @@
    ],
    "group": "14380932395570794",
    "caption_id": 8911,
-   "checkedAt": 1798796122706
+   "checkedAt": 1798800329461
   },
   "8916": {
    "id": 8916,
@@ -11660,7 +11660,7 @@
    ],
    "group": "14382985329747322",
    "caption_id": 8956,
-   "checkedAt": 1798795529325,
+   "checkedAt": 1798800327917,
    "deleted": true
   },
   "8963": {
@@ -12009,7 +12009,7 @@
    ],
    "group": "14383021686193226",
    "caption_id": 8998,
-   "checkedAt": 1798796124395,
+   "checkedAt": 1798800331144,
    "deleted": true
   },
   "9004": {
@@ -12475,7 +12475,7 @@
    ],
    "group": "14383563413747842",
    "caption_id": 9057,
-   "checkedAt": 1798796128673,
+   "checkedAt": 1798800335578,
    "deleted": true
   },
   "9060": {
@@ -12724,7 +12724,7 @@
    ],
    "group": "14385176589336250",
    "caption_id": 9081,
-   "checkedAt": 1798796128324
+   "checkedAt": 1798800335225
   },
   "9086": {
    "id": 9086,
@@ -12759,7 +12759,7 @@
    ],
    "group": "14385177179745882",
    "caption_id": 9086,
-   "checkedAt": 1798796128150
+   "checkedAt": 1798800335050
   },
   "9090": {
    "id": 9090,
@@ -12951,7 +12951,7 @@
    ],
    "group": "14387749765961786",
    "caption_id": 9111,
-   "checkedAt": 1798796121996
+   "checkedAt": 1798800328769
   },
   "9114": {
    "id": 9114,
@@ -20433,212 +20433,9 @@
   "3195": "skip"
  },
  "digestCommandsSet": true,
- "digestOffset": 383325885,
+ "digestOffset": 383325886,
  "feed": {
   "items": {
-   "77447": {
-    "id": 77447,
-    "url": "https://t.me/eurostockmoscow/77447",
-    "date": 1797582851,
-    "text": "Чёрная пятница в #MassimoDutti закончилась, но мы успели ухватить для вас некоторые позиции со скидкой🤍\n\nВЫКУПЛЕНО! Скоро будет в Москве! \nРазмеры: XS\n▪️9500₽ вместо 11500₽\n\nЗабронировать - @tatianamoseuro",
-    "photos": [
-     "AgACAgIAAyEFAASRzT39AAEBLodrJPADX2UdZPT0aN9uFriSLgABGDoAAiIkaxvaeOFICgn9gsOdUvgBAAMCAAN5AAM9BA",
-     "AgACAgIAAyEFAASRzT39AAEBLohrJPADN0mQ3ZSKMOCKoXvHiHY4xgACIyRrG9p44Uh77jx03_ZKzAEAAwIAA3kAAz0E",
-     "AgACAgIAAyEFAASRzT39AAEBLolrJPADzHhNa1_17bEI8oRGYQQXJwACJCRrG9p44UhulZD9tp5yygEAAwIAA3kAAz0E",
-     "AgACAgIAAyEFAASRzT39AAEBLoprJPADARLHEKlNgWafTuM9Rj_FzAACJSRrG9p44UjUC0ZrEEW1UgEAAwIAA3kAAz0E",
-     "AgACAgIAAyEFAASRzT39AAEBLotrJPADyQU5pdiw7BXMrP2owIyjrgACJiRrG9p44UiJZzRbT0vWnAEAAwIAA3kAAz0E"
-    ],
-    "videos": [],
-    "hashtagBrand": true,
-    "textId": 77447
-   },
-   "77452": {
-    "id": 77452,
-    "url": "https://t.me/eurostockmoscow/77452",
-    "date": 1797582851,
-    "text": "Чёрная пятница в #MassimoDutti закончилась, но мы успели ухватить для вас некоторые позиции со скидкой🤍\n\nВЫКУПЛЕНО! Скоро будет в Москве! \nРазмеры: М\n▪️10500₽ вместо 12900₽\n\nЗабронировать - @tatianamoseuro",
-    "photos": [
-     "AgACAgIAAyEFAASRzT39AAEBLoxrJPAD-uBca_gY7lKr2Bd5hVy8-wACTyRrG9p44Uhfer63r0uargEAAwIAA3kAAz0E",
-     "AgACAgIAAyEFAASRzT39AAEBLo1rJPADKAN62h6saifN6s2rwHZKKgACUCRrG9p44Ujoxz1sib7t-QEAAwIAA3kAAz0E",
-     "AgACAgIAAyEFAASRzT39AAEBLo5rJPAD6shW6A2zurW8jSgg3mIGhAACUSRrG9p44UhYWp5w5qhkvAEAAwIAA3kAAz0E",
-     "AgACAgIAAyEFAASRzT39AAEBLo9rJPADkH1WYYAlfxKbaDUSbQEc1AACUiRrG9p44UjTnqrFEHXp7wEAAwIAA3kAAz0E",
-     "AgACAgIAAyEFAASRzT39AAEBLpBrJPAD5UGORZR_0l08p9bf5Qt4nQACUyRrG9p44UiBrtxDz5CJXQEAAwIAA3kAAz0E"
-    ],
-    "videos": [],
-    "hashtagBrand": true,
-    "textId": 77452
-   },
-   "77457": {
-    "id": 77457,
-    "url": "https://t.me/eurostockmoscow/77457",
-    "date": 1797582852,
-    "text": "Чёрная пятница в #MassimoDutti закончилась, но мы успели ухватить для вас некоторые позиции со скидкой🤍\n\nВЫКУПЛЕНО! Скоро будет в Москве! \nРазмеры: М\n▪️10500₽ вместо 12900₽\n\nЗабронировать - @tatianamoseuro",
-    "photos": [
-     "AgACAgIAAyEFAASRzT39AAEBLpFrJPADTqUP_LY1GQUScJQ_PxWnDwACVSRrG9p44UgTkdBvepmlfQEAAwIAA3kAAz0E",
-     "AgACAgIAAyEFAASRzT39AAEBLpJrJPAD8i-ZyO3yKM1kLWaLyIiB_wACViRrG9p44UijyzyfdTdPOwEAAwIAA3kAAz0E",
-     "AgACAgIAAyEFAASRzT39AAEBLpNrJPADB0y7Y7Do7yRSrxrOk8XOqgACVyRrG9p44UgAAap3aojTMzEBAAMCAAN5AAM9BA",
-     "AgACAgIAAyEFAASRzT39AAEBLpRrJPADnoTzEhHo5lYnxGJeYr5Z8QACWCRrG9p44Uht2ls7IAOGsAEAAwIAA3kAAz0E",
-     "AgACAgIAAyEFAASRzT39AAEBLpVrJPADXpiOi4Py_rugrLl_pkMu2QACWSRrG9p44UjU_Fvn7lL24gEAAwIAA3kAAz0E"
-    ],
-    "videos": [],
-    "hashtagBrand": true,
-    "textId": 77457
-   },
-   "77462": {
-    "id": 77462,
-    "url": "https://t.me/eurostockmoscow/77462",
-    "date": 1797582852,
-    "text": "Чёрная пятница в #MassimoDutti закончилась, но мы успели ухватить для вас некоторые позиции со скидкой🤍\n\nВЫКУПЛЕНО! Скоро будет в Москве! \nРазмеры: XS, М\n▪️9500₽ вместо 11500₽\n\nЗабронировать - @tatianamoseuro",
-    "photos": [
-     "AgACAgIAAyEFAASRzT39AAEBLpZrJPADqWZ1zN5zVKMVHAiYGectzQACXiRrG9p44UjV15jZfIlovwEAAwIAA3kAAz0E",
-     "AgACAgIAAyEFAASRzT39AAEBLpdrJPADTOC1YLm123Fa4lzcgYDtQwACXyRrG9p44UiFUVVbxeCfnAEAAwIAA3kAAz0E",
-     "AgACAgIAAyEFAASRzT39AAEBLphrJPAD0Z5N0nBBLZv6yHwWdaD4SQACYCRrG9p44UjkdBselbln2QEAAwIAA3kAAz0E",
-     "AgACAgIAAyEFAASRzT39AAEBLplrJPAD9GoS2aWt87cYBZd2kCVZQwACYSRrG9p44UjVvnGriuvjaQEAAwIAA3kAAz0E",
-     "AgACAgIAAyEFAASRzT39AAEBLpprJPAD3pByl6jBzTTgFrCavyrj1gACYiRrG9p44UgtEG_KEuRPfQEAAwIAA3kAAz0E"
-    ],
-    "videos": [],
-    "hashtagBrand": true,
-    "textId": 77462
-   },
-   "77467": {
-    "id": 77467,
-    "url": "https://t.me/eurostockmoscow/77467",
-    "date": 1797582852,
-    "text": "Чёрная пятница в #MassimoDutti закончилась, но мы успели ухватить для вас некоторые позиции со скидкой🤍\n\nВЫКУПЛЕНО! Скоро будет в Москве! \nРазмеры: М\n▪️3500₽ вместо 4900₽\n\nЗабронировать - @tatianamoseuro",
-    "photos": [
-     "AgACAgIAAyEFAASRzT39AAEBLptrJPADARfAHat5WmzgKyrnCVo3NgACZCRrG9p44Ugs5wwG_auERAEAAwIAA3kAAz0E",
-     "AgACAgIAAyEFAASRzT39AAEBLpxrJPADq63baHB6xNGwv40tn6FFLgACZSRrG9p44UihtqYNOOb2EwEAAwIAA3kAAz0E",
-     "AgACAgIAAyEFAASRzT39AAEBLp1rJPADk8ccGDVBxnOqWiUk0IwhBwACZiRrG9p44UjV6r0l2WqwzAEAAwIAA3kAAz0E",
-     "AgACAgIAAyEFAASRzT39AAEBLp5rJPADeyVfrF_WlgHsMBxa0dGyFAACZyRrG9p44UiiRiBZMje0pgEAAwIAA3kAAz0E",
-     "AgACAgIAAyEFAASRzT39AAEBLp9rJPADbqLgSXgOSboIpp6orODHoQACaCRrG9p44UiE3XqQ3_mm4QEAAwIAA3kAAz0E"
-    ],
-    "videos": [],
-    "hashtagBrand": true,
-    "textId": 77467
-   },
-   "77472": {
-    "id": 77472,
-    "url": "https://t.me/eurostockmoscow/77472",
-    "date": 1797582853,
-    "text": "Чёрная пятница в #MassimoDutti закончилась, но мы успели ухватить для вас некоторые позиции со скидкой🤍\n\nВЫКУПЛЕНО! Скоро будет в Москве! \nРазмеры: М\n▪️10500₽ вместо 12900₽\n\nЗабронировать - @tatianamoseuro",
-    "photos": [
-     "AgACAgIAAyEFAASRzT39AAEBLqBrJPADWo1RMLRhCZRgeaXRs8kUEQACbCRrG9p44UiGesK8SrcnGwEAAwIAA3kAAz0E",
-     "AgACAgIAAyEFAASRzT39AAEBLqFrJPADta--7Fm21o_koTK_iSM-gAACbSRrG9p44UjkuAclfxwlzwEAAwIAA3kAAz0E",
-     "AgACAgIAAyEFAASRzT39AAEBLqJrJPAD3DPiPQ1fSfWxnCG3OrKw1AACbiRrG9p44UgKls8t1WYTiAEAAwIAA3kAAz0E",
-     "AgACAgIAAyEFAASRzT39AAEBLqNrJPADDb2usnMuIfqKAAF3QVUu9DwAAm8kaxvaeOFIrE_1kBTUvpcBAAMCAAN5AAM9BA",
-     "AgACAgIAAyEFAASRzT39AAEBLqRrJPADdU-hw9Q9kM6Ug-YAAWJHZRkAAnAkaxvaeOFItlnfM6SwThcBAAMCAAN5AAM9BA"
-    ],
-    "videos": [],
-    "hashtagBrand": true,
-    "textId": 77472
-   },
-   "77477": {
-    "id": 77477,
-    "url": "https://t.me/eurostockmoscow/77477",
-    "date": 1797582853,
-    "text": "Чёрная пятница в #MassimoDutti закончилась, но мы успели ухватить для вас некоторые позиции со скидкой🤍\n\nВЫКУПЛЕНО! Скоро будет в Москве! \nРазмеры: S, М\n▪️12900₽ вместо 15500₽\n\nЗабронировать - @tatianamoseuro",
-    "photos": [
-     "AgACAgIAAyEFAASRzT39AAEBLqVrJPAD9jKyI-RoR82zna3MVejZMwACdCRrG9p44UhxxoLjaPuqXQEAAwIAA3kAAz0E",
-     "AgACAgIAAyEFAASRzT39AAEBLqZrJPADjp9u125Y0XnEfdX1sVsVZgACdSRrG9p44Uj4Ii-J-4OoQAEAAwIAA3kAAz0E",
-     "AgACAgIAAyEFAASRzT39AAEBLqdrJPADIFHdqEyfqUklcuXKUL53jgACdiRrG9p44UilnfgV-G2cZwEAAwIAA3kAAz0E",
-     "AgACAgIAAyEFAASRzT39AAEBLqhrJPADK5EWNd18hHVlYDVQN8s7VQACdyRrG9p44Ug8TmQpODDffAEAAwIAA3kAAz0E",
-     "AgACAgIAAyEFAASRzT39AAEBLqlrJPADdpkNCHmUCcKerBigrhHJFAACeCRrG9p44UgS869G1xTmLwEAAwIAA3kAAz0E"
-    ],
-    "videos": [],
-    "hashtagBrand": true,
-    "textId": 77477
-   },
-   "77482": {
-    "id": 77482,
-    "url": "https://t.me/eurostockmoscow/77482",
-    "date": 1797582853,
-    "text": "Новая коллекция #MassimoDutti 🤍\n\nВЫКУПЛЕНО! Скоро будет в Москве! \nРазмеры: S\n▪️14500₽\n\nЗабронировать - @tatianamoseuro",
-    "photos": [
-     "AgACAgIAAyEFAASRzT39AAEBLqprJPADOFBhiBJcf3UWfrg-v41ICwACfSRrG9p44UgEfuGBJFP5UgEAAwIAA3kAAz0E",
-     "AgACAgIAAyEFAASRzT39AAEBLqtrJPADG7Y-6CcYJHZxErC8JbicZgACfiRrG9p44UgUqtlQ-vtDJAEAAwIAA3kAAz0E",
-     "AgACAgIAAyEFAASRzT39AAEBLqxrJPADzN4JyQABlio-e38aggJBtvsAAn8kaxvaeOFIDX4-eoABsZcBAAMCAAN5AAM9BA",
-     "AgACAgIAAyEFAASRzT39AAEBLq1rJPADKdRDYjQhHWPiw7EEw53d2wACeyRrG9p44Ui0gbUXoKgZigEAAwIAA3kAAz0E",
-     "AgACAgIAAyEFAASRzT39AAEBLq5rJPAD4n6puJYO-kXuIi2OQNFxBwACfCRrG9p44Uix4cqbK8RkKgEAAwIAA3kAAz0E"
-    ],
-    "videos": [],
-    "hashtagBrand": true,
-    "textId": 77482
-   },
-   "77487": {
-    "id": 77487,
-    "url": "https://t.me/eurostockmoscow/77487",
-    "date": 1797582853,
-    "text": "Новая коллекция #MassimoDutti 🤍\n\nВЫКУПЛЕНО! Скоро будет в Москве! \nРазмеры: S\n▪️14500₽\n\nЗабронировать - @tatianamoseuro",
-    "photos": [
-     "AgACAgIAAyEFAASRzT39AAEBLq9rJPADeF3kQ-QRufbYdEQkKxQUpgACgSRrG9p44Uhq9t0f7tEnOwEAAwIAA3kAAz0E",
-     "AgACAgIAAyEFAASRzT39AAEBLrBrJPADHpL8oB2dljrlPrsce9AK3AACgiRrG9p44Ujc93QmO2TlAwEAAwIAA3kAAz0E",
-     "AgACAgIAAyEFAASRzT39AAEBLrFrJPAD_l1TWsEdM0zeLnn5khwpBQACgyRrG9p44Ug1q_Q3PdreFAEAAwIAA3kAAz0E",
-     "AgACAgIAAyEFAASRzT39AAEBLrJrJPADE5nhNRZX2R2rlgNy241dPQAChCRrG9p44UjDPxPa7sjTvgEAAwIAA3kAAz0E",
-     "AgACAgIAAyEFAASRzT39AAEBLrNrJPADnXTpXC6ljGdnU9mOusyvyQAChSRrG9p44Uhcv_M0HmeNOQEAAwIAA3kAAz0E"
-    ],
-    "videos": [],
-    "hashtagBrand": true,
-    "textId": 77487
-   },
-   "77492": {
-    "id": 77492,
-    "url": "https://t.me/eurostockmoscow/77492",
-    "date": 1797582854,
-    "text": "#MassimoDutti для наших мужчин🤍\n\nВЫКУПЛЕНО! Скоро будет в Москве! \nРазмеры: М\n▪️6500₽\n\nЗабронировать - @tatianamoseuro",
-    "photos": [
-     "AgACAgIAAyEFAASRzT39AAEBLrRrJPADAAERXwK-PGY95SuuDa1zaLsAAponaxtnrBBJcpr5rbBvfLoBAAMCAAN5AAM9BA",
-     "AgACAgIAAyEFAASRzT39AAEBLrVrJPADbtnHm8evZYoNdMVbL_-5JAACmydrG2esEEk_nleJXRlScgEAAwIAA3kAAz0E",
-     "AgACAgIAAyEFAASRzT39AAEBLrZrJPADCnOqAv9zfPNBSSYVF_7uVwACnCdrG2esEEmYlCc3TwpuXQEAAwIAA3kAAz0E",
-     "AgACAgIAAyEFAASRzT39AAEBLrdrJPADiubfS2mUcPAytz-1shQajgACnSdrG2esEEn56ANLu8MC-gEAAwIAA3kAAz0E"
-    ],
-    "videos": [],
-    "hashtagBrand": true,
-    "textId": 77492
-   },
-   "77496": {
-    "id": 77496,
-    "url": "https://t.me/eurostockmoscow/77496",
-    "date": 1797582854,
-    "text": "#MassimoDutti для наших мужчин🤍\n\nВЫКУПЛЕНО! Скоро будет в Москве! \nРазмеры: L\n▪️9000₽\n\nЗабронировать - @tatianamoseuro",
-    "photos": [
-     "AgACAgIAAyEFAASRzT39AAEBLrhrJPADM9PaNx8JXfvw5emqdxuxeQACoidrG2esEEn83h2FgFkcKAEAAwIAA3kAAz0E",
-     "AgACAgIAAyEFAASRzT39AAEBLrlrJPADzw-W0OHqY9EDJlHNVX6ucwACoydrG2esEEnUA-p7I514hQEAAwIAA3kAAz0E",
-     "AgACAgIAAyEFAASRzT39AAEBLrprJPADMv1iefF7AYAap-6pjy6lsgACpCdrG2esEEn8CgUmwbyCowEAAwIAA3kAAz0E",
-     "AgACAgIAAyEFAASRzT39AAEBLrtrJPAD0_nECpFn3sisl4mOnqVw1AACpSdrG2esEEmoQlVmbpUmDwEAAwIAA3kAAz0E"
-    ],
-    "videos": [],
-    "hashtagBrand": true,
-    "textId": 77496
-   },
-   "77500": {
-    "id": 77500,
-    "url": "https://t.me/eurostockmoscow/77500",
-    "date": 1797582854,
-    "text": "#MassimoDutti для наших мужчин🤍\n\nВЫКУПЛЕНО! Скоро будет в Москве! \nРазмеры: L\n▪️6500₽\n\nЗабронировать - @tatianamoseuro",
-    "photos": [
-     "AgACAgIAAyEFAASRzT39AAEBLrxrJPADsSXcXP0O6ZAibyswbk8d1AACqSdrG2esEElEJT7kOYxU4AEAAwIAA3kAAz0E",
-     "AgACAgIAAyEFAASRzT39AAEBLr1rJPADne60RoVqyMAuZ-6wlHIxLQACqidrG2esEElQwrUiUk6INwEAAwIAA3kAAz0E",
-     "AgACAgIAAyEFAASRzT39AAEBLrdrJPADiubfS2mUcPAytz-1shQajgACnSdrG2esEEn56ANLu8MC-gEAAwIAA3kAAz0E"
-    ],
-    "videos": [],
-    "hashtagBrand": true,
-    "textId": 77500
-   },
-   "77503": {
-    "id": 77503,
-    "url": "https://t.me/eurostockmoscow/77503",
-    "date": 1797582854,
-    "text": "#MassimoDutti для наших мужчин🤍\n\nВЫКУПЛЕНО! Скоро будет в Москве! \nРазмеры: XL\n▪️6500₽\n\nЗабронировать - @tatianamoseuro",
-    "photos": [
-     "AgACAgIAAyEFAASRzT39AAEBLr9rJPADJFgZoVYfQPgH2S2EENrrFgACrSdrG2esEEkq2W9eiPj2xwEAAwIAA3kAAz0E",
-     "AgACAgIAAyEFAASRzT39AAEBLsBrJPAD4pIZCfsWENwZbexfIRkCGwACridrG2esEEk6gZsoq6Q7ZwEAAwIAA3kAAz0E",
-     "AgACAgIAAyEFAASRzT39AAEBLsFrJPADZf1RVLMLGVaaRJez6b2xqgACrydrG2esEEmL6MIklqi9uQEAAwIAA3kAAz0E",
-     "AgACAgIAAyEFAASRzT39AAEBLrVrJPADbtnHm8evZYoNdMVbL_-5JAACmydrG2esEEk_nleJXRlScgEAAwIAA3kAAz0E"
-    ],
-    "videos": [],
-    "hashtagBrand": true,
-    "textId": 77503
-   },
    "77507": {
     "id": 77507,
     "url": "https://t.me/eurostockmoscow/77507",
@@ -29117,7 +28914,8 @@
      "AgACAgIAAyEFAASRzT39AAEBN_trNhvW1Knc78ezAbjsyqxuhgLT4gACPSdrGwh4WEkwLWEKAwIZFQEAAwIAA3gAAz0E"
     ],
     "videos": [
-     "BAACAgIAAyEFAASRzT39AAEBN_lrNhvWz6XEWMFkgUv2CY6XiPVkGgACpq8AAgh4WEmHUqhX4tOTxj0E"
+     "BAACAgIAAyEFAASRzT39AAEBN_lrNhvWz6XEWMFkgUv2CY6XiPVkGgACpq8AAgh4WEmHUqhX4tOTxj0E",
+     "BAACAgIAAyEFAASRzT39AAEBN_lrN4MPYt0uN3rHKXvYXj_LF99P2AACpq8AAgh4WEmHUqhX4tOTxj0E"
     ],
     "hashtagBrand": true,
     "textId": 79865
@@ -29337,19 +29135,6 @@
    }
   },
   "groups": {
-   "14380662812148354": 77447,
-   "14380662812148362": 77452,
-   "14380662812148370": 77457,
-   "14380662812148378": 77462,
-   "14380662812148386": 77467,
-   "14380662812148394": 77472,
-   "14380662812148402": 77477,
-   "14380662812148410": 77482,
-   "14380662812148418": 77487,
-   "14380662812148426": 77492,
-   "14380662812148434": 77496,
-   "14380662812148442": 77500,
-   "14380662812148450": 77503,
    "14380727807698770": 77507,
    "14380728031730706": 77512,
    "14380728031730714": 77518,
